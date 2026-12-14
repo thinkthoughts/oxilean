@@ -1,0 +1,308 @@
+{
+ "entries": [
+  {
+   "id": "U-CongruenceFirst",
+   "path": "oxilean:tests/fixtures/lean4export/CongruenceFirst.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "6accd4ddc9a4001cd5704b43500e0eecd50982cab37f109d24469c54fc1803c6"
+  },
+  {
+   "id": "U-CtorListLie",
+   "path": "oxilean:tests/fixtures/lean4export/CtorListLie.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "4c67963332799ad566b93a3223c16964d876b701dcc053a95fd9882bd719a2ec"
+  },
+  {
+   "id": "U-DeepTerm",
+   "path": "oxilean:tests/fixtures/lean4export/DeepTerm.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "83ba9f0e02f0622e6fdbf3ad47aefa3ec8a594cbd34b1fc14f8fd1f95ff01cb7"
+  },
+  {
+   "id": "U-KGuardCollision",
+   "path": "oxilean:tests/fixtures/lean4export/KGuardCollision.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "1062a87d754d4bf39a064e2294819e7bf45beeaacd042befb10bbe1ad72efe9f"
+  },
+  {
+   "id": "U-Nat.add_succ",
+   "path": "oxilean:tests/fixtures/lean4export/Nat.add_succ.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "4ef6d64908b3b120c23fb383eea6a56b059efc51c87b01b39d1427e4e39bf49b"
+  },
+  {
+   "id": "U-NestedReduction",
+   "path": "oxilean:tests/fixtures/lean4export/NestedReduction.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "e11271fff06caf6c197b182384d31a95a16b4a383c51b7aee873834389d76e38"
+  },
+  {
+   "id": "U-Parity.isEven",
+   "path": "oxilean:tests/fixtures/lean4export/Parity.isEven.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "d8008edad0a944ea3df030e859c3ce7e9634493bf5f9643fe22fad32ab738968"
+  },
+  {
+   "id": "U-ProjOutOfProp",
+   "path": "oxilean:tests/fixtures/lean4export/ProjOutOfProp.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "ed7c545acc77f3cff50be3377a4bbff971384122d7a7bc7898cbcb5ef4dd0a22"
+  },
+  {
+   "id": "U-ProjRecIndexed",
+   "path": "oxilean:tests/fixtures/lean4export/ProjRecIndexed.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b"
+  },
+  {
+   "id": "U-QuotPartialApp",
+   "path": "oxilean:tests/fixtures/lean4export/QuotPartialApp.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "1bd921918ec04e8a9b30facc9f4fea1ce51a5482c9f6820d15b90b7cae2213a2"
+  },
+  {
+   "id": "U-RecNameFlat",
+   "path": "oxilean:tests/fixtures/lean4export/RecNameFlat.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "a7fcb06a69cb6616821d990d769c36b7e8f11a4489a1f68aca1698aac9893cc9"
+  },
+  {
+   "id": "U-RecNameMixedStyle",
+   "path": "oxilean:tests/fixtures/lean4export/RecNameMixedStyle.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "0df8e3d31665a47128aa6da412df065936637a8ae4cafe623e37a3fb06d908cf"
+  },
+  {
+   "id": "U-RecNameMixedStyleTruth",
+   "path": "oxilean:tests/fixtures/lean4export/RecNameMixedStyleTruth.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0"
+  },
+  {
+   "id": "U-RecRuleControl",
+   "path": "oxilean:tests/fixtures/lean4export/RecRuleControl.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "1ab47077e7aa6400eaf11bf02cd8800ef770392bbd846e04a5298f219aa1d919"
+  },
+  {
+   "id": "U-RecRuleJunk",
+   "path": "oxilean:tests/fixtures/lean4export/RecRuleJunk.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "9f88927a96df3c7b439b1d6441e199b0f9e1504a9d8d7a29dad468b0bd3cc8a9"
+  },
+  {
+   "id": "U-RecRuleTruth",
+   "path": "oxilean:tests/fixtures/lean4export/RecRuleTruth.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "eaf3c38c0638fe1b2d6b42b5a38eb5ebe9136dcc39fc07bfa0e33057db81d63a"
+  },
+  {
+   "id": "U-ReductionChain",
+   "path": "oxilean:tests/fixtures/lean4export/ReductionChain.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+  },
+  {
+   "id": "U-SharedSubterms",
+   "path": "oxilean:tests/fixtures/lean4export/SharedSubterms.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "b2330cfaef509d81f17aef1f17b244904d11ae5af3392f608709d3a7a6b4eb10"
+  },
+  {
+   "id": "U-Syntax",
+   "path": "oxilean:tests/fixtures/lean4export/Syntax.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "82059d8cbd794a397c74146ad859fe2936805a5d7cf3134a7269c0c1a3bcac46"
+  },
+  {
+   "id": "U-Tree_Forest",
+   "path": "oxilean:tests/fixtures/lean4export/Tree_Forest.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "7faf7634b945eb0ba7901aa92dfd94d882eb87f4cebe88f0642a01e7b0e5c453"
+  },
+  {
+   "id": "U-Tree_Forest_full",
+   "path": "oxilean:tests/fixtures/lean4export/Tree_Forest_full.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "3bf3e6a8497fa6aabe0b882a734ed187c392d6826bc906634a2438990db5678b"
+  },
+  {
+   "id": "U-point_swap_swap",
+   "path": "oxilean:tests/fixtures/lean4export/point_swap_swap.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "e0812d025d9fc8d55243fd93f0f897e2e440aebc3eaa9a01b36024fe3a6a5b25"
+  },
+  {
+   "id": "U-simple_add",
+   "path": "oxilean:tests/fixtures/lean4export/simple_add.ndjson",
+   "role": "upstream fixture (cool-japan/oxilean 906967a9)",
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+  },
+  {
+   "id": "U-init-2000",
+   "path": "oxilean:verify/differential/slices/init-2000.ndjson",
+   "role": "upstream differential slice: 2,000 Init declarations with dependencies",
+   "sha256": "d763ebfbee17bd455aadecd47526b01a07a9bb91f52ba8ce451b38e2b68962dc"
+  },
+  {
+   "id": "N-NC01-wrong-statement-challenge",
+   "path": "controls:NC01-wrong-statement/challenge.ndjson",
+   "role": "RLT-OXI-001 control NC01-wrong-statement (challenge)",
+   "sha256": "c92cf057c78f8b00fb6a5671b7b42168573a17ded4f869f95fded291d20597dd"
+  },
+  {
+   "id": "N-NC01-wrong-statement-solution",
+   "path": "controls:NC01-wrong-statement/solution.ndjson",
+   "role": "RLT-OXI-001 control NC01-wrong-statement (solution)",
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+  },
+  {
+   "id": "N-NC02-matching-challenge-challenge",
+   "path": "controls:NC02-matching-challenge/challenge.ndjson",
+   "role": "RLT-OXI-001 control NC02-matching-challenge (challenge)",
+   "sha256": "6e241bbcfc6290b2d5a16e491d8d2ca12ef1cee11ee1a8fc827c5784986ecac6"
+  },
+  {
+   "id": "N-NC02-matching-challenge-solution",
+   "path": "controls:NC02-matching-challenge/solution.ndjson",
+   "role": "RLT-OXI-001 control NC02-matching-challenge (solution)",
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+  },
+  {
+   "id": "N-NC03-redefined-dependency-challenge",
+   "path": "controls:NC03-redefined-dependency/challenge.ndjson",
+   "role": "RLT-OXI-001 control NC03-redefined-dependency (challenge)",
+   "sha256": "c3fa59dfaf6d768692c6464c6504c53b210d303b98376e879b1da86f79ebe1ba"
+  },
+  {
+   "id": "N-NC03-redefined-dependency-solution",
+   "path": "controls:NC03-redefined-dependency/solution.ndjson",
+   "role": "RLT-OXI-001 control NC03-redefined-dependency (solution)",
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+  },
+  {
+   "id": "N-NC04-invalid-proof-term-export",
+   "path": "controls:NC04-invalid-proof-term/export.ndjson",
+   "role": "RLT-OXI-001 control NC04-invalid-proof-term (export)",
+   "sha256": "602b8f1d89fd185a650c1f5689e9b252130a7ed569d224353d9fce1dc1a2ce34"
+  },
+  {
+   "id": "N-NC05-admitted-proof-export",
+   "path": "controls:NC05-admitted-proof/export.ndjson",
+   "role": "RLT-OXI-001 control NC05-admitted-proof (export)",
+   "sha256": "6e241bbcfc6290b2d5a16e491d8d2ca12ef1cee11ee1a8fc827c5784986ecac6"
+  },
+  {
+   "id": "N-NC06-unexpected-axiom-export",
+   "path": "controls:NC06-unexpected-axiom/export.ndjson",
+   "role": "RLT-OXI-001 control NC06-unexpected-axiom (export)",
+   "sha256": "516db80b44015dc4507605fffecca0e94e59516a28b0d177c688bd0552c98a24"
+  },
+  {
+   "id": "N-NC07-missing-target-export",
+   "path": "controls:NC07-missing-target/export.ndjson",
+   "role": "RLT-OXI-001 control NC07-missing-target (export)",
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+  },
+  {
+   "id": "N-NC08-missing-dependency-export",
+   "path": "controls:NC08-missing-dependency/export.ndjson",
+   "role": "RLT-OXI-001 control NC08-missing-dependency (export)",
+   "sha256": "3853b6bf913b3125eb715ec2cc2da88119b99f83316a82ec97cc1a9be08ce0dc"
+  },
+  {
+   "id": "N-NC09-depends-on-rejected-export",
+   "path": "controls:NC09-depends-on-rejected/export.ndjson",
+   "role": "RLT-OXI-001 control NC09-depends-on-rejected (export)",
+   "sha256": "66453f68d54f14aaea828d74ec2e01e81d2b6431c83e99411945010dd459d480"
+  },
+  {
+   "id": "N-NC10-fuel-exhaustion-export",
+   "oxilean_args": [
+    "--decl-fuel",
+    "2^12"
+   ],
+   "path": "controls:NC10-fuel-exhaustion/export.ndjson",
+   "role": "RLT-OXI-001 control NC10-fuel-exhaustion (export)",
+   "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+  },
+  {
+   "id": "N-NC11-depends-on-unsupported-export",
+   "oxilean_args": [
+    "--decl-fuel",
+    "2^12"
+   ],
+   "path": "controls:NC11-depends-on-unsupported/export.ndjson",
+   "role": "RLT-OXI-001 control NC11-depends-on-unsupported (export)",
+   "sha256": "d2184eec78935f04fef803812510ef598254ef0df00ef72d371b5f11398388d5"
+  },
+  {
+   "id": "N-NC12-deadline-export",
+   "oxilean_args": [
+    "--decl-fuel",
+    "2^62",
+    "--decl-timeout",
+    "2"
+   ],
+   "path": "controls:NC12-deadline/export.ndjson",
+   "role": "RLT-OXI-001 control NC12-deadline (export)",
+   "sha256": "5cfb84ab9ce8ea130b0ee860b184bd31bdad6684fb1ef4314b67c0e8b3d3d2a0"
+  },
+  {
+   "id": "N-NC13-unsafe-export",
+   "path": "controls:NC13-unsafe/export.ndjson",
+   "role": "RLT-OXI-001 control NC13-unsafe (export)",
+   "sha256": "ad74e5e49ebd1a2e64086e0785648fddc9a31eb2b548e16bfb36196cc47ac80c"
+  },
+  {
+   "id": "N-NC14-duplicate-declaration-export",
+   "path": "controls:NC14-duplicate-declaration/export.ndjson",
+   "role": "RLT-OXI-001 control NC14-duplicate-declaration (export)",
+   "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0"
+  },
+  {
+   "id": "N-NC16-duplicate-records-export",
+   "path": "controls:NC16-duplicate-records/export.ndjson",
+   "role": "RLT-OXI-001 control NC16-duplicate-records (export)",
+   "sha256": "7a36f62ba83b9421fa968636e5576642f40994fd5d77b173a2e280a3bbb8e908"
+  },
+  {
+   "id": "N-NC15-malformed-export-a-truncated",
+   "path": "controls:NC15-malformed-export/a-truncated.ndjson",
+   "role": "RLT-OXI-001 control NC15a-malformed-export (export)",
+   "sha256": "f0e7b3d83f6cfe4422f0bbd75c9d0765882c224589c5205e6cb14c50764108da"
+  },
+  {
+   "id": "N-NC15-malformed-export-b-dangling-expr",
+   "path": "controls:NC15-malformed-export/b-dangling-expr.ndjson",
+   "role": "RLT-OXI-001 control NC15b-malformed-export (export)",
+   "sha256": "f1a4c2c162f32aa0d03e49cb6cf502eb0096c2508e6267b96a34d23adfd04f5a"
+  },
+  {
+   "id": "N-NC15-malformed-export-c-duplicate-index",
+   "path": "controls:NC15-malformed-export/c-duplicate-index.ndjson",
+   "role": "RLT-OXI-001 control NC15c-malformed-export (export)",
+   "sha256": "61701e5749760d19e57022da1096bc5b6bed5e17a6167df8326be684274e501d"
+  },
+  {
+   "id": "N-NC15-malformed-export-d-no-meta",
+   "path": "controls:NC15-malformed-export/d-no-meta.ndjson",
+   "role": "RLT-OXI-001 control NC15d-malformed-export (export)",
+   "sha256": "a078f7d9fce099b3c1543f013d1d826b56fe5991e5523e9853c583b47ca81ba0"
+  },
+  {
+   "id": "N-NC15-malformed-export-e-format-major",
+   "path": "controls:NC15-malformed-export/e-format-major.ndjson",
+   "role": "RLT-OXI-001 control NC15e-malformed-export (export)",
+   "sha256": "d7ba64d50b120efff22ba93ecea195819304ca9292dc3ec5c3deedabba578717"
+  },
+  {
+   "id": "N-NC15-malformed-export-f-not-json",
+   "path": "controls:NC15-malformed-export/f-not-json.ndjson",
+   "role": "RLT-OXI-001 control NC15f-malformed-export (export)",
+   "sha256": "b8b2385fc49b455d40d5206f0d63e5198666931d5c207f95d31ee3d759ec04e6"
+  }
+ ],
+ "format": "rlt-oxi-001/corpus/1",
+ "note": "Bounded initial corpus (fits a 2-core / 8 GB VPS). Roots: oxilean = the thinkthoughts/oxilean checkout; controls = output of tools/make_controls.py; rltlean = exports of RLT Lean replay artifacts (tools/export_rlt_lean.sh)."
+}
