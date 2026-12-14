@@ -4,7 +4,7 @@ This directory, the generated `Cargo.lock`, and nothing else distinguish branch 
 from the upstream tree `906967a92fe89636fbf6c03b4baba748c0d30345` (cool-japan/oxilean 0.1.7).
 The adapter and SDK integration live in thinkthoughts/rlt-rv, branch `rlt-oxi-001`.
 
-**Results and limitations: [REPORT.md](REPORT.md). Replay: `rlt-oxi-001/replay.sh OUT_DIR`.**
+**Start with [SUMMARY.md](SUMMARY.md); full record: [REPRODUCTION.md](REPRODUCTION.md). Replay: `rlt-oxi-001/replay.sh OUT_DIR`.**
 
 | Path | Contents |
 |---|---|

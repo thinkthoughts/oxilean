@@ -2,7 +2,7 @@
 # RLT-OXI-001 — one consolidated independent replay.
 #
 #   git clone https://github.com/thinkthoughts/oxilean && cd oxilean
-#   git checkout <rlt-oxi-001 commit>          # see rlt-oxi-001/REPORT.md
+#   git checkout <rlt-oxi-001 commit>          # see rlt-oxi-001/REPRODUCTION.md
 #   rlt-oxi-001/replay.sh OUT_DIR              # optional: LEAN_PREFIX=/path/to/lean-v4.37.0-rc1
 #
 # Re-derives every RLT-OXI-001 result from source on this machine and compares it with the
@@ -130,7 +130,7 @@ unset RLT_SDK_OXILEAN_VERIFY RLT_SDK_OXILEAN_PROVENANCE RLT_SDK_NANODA_PERDECL
 (cd "$RV" && env PATH="$OUT/venv/bin:/usr/bin:/bin" python -m unittest discover -s sdk/tests -t sdk/tests) > "$OUT/e-without.log" 2>&1 \
   && required E-sdk-tests-without PASS "$(grep -E '^Ran|OK' "$OUT/e-without.log" | tr '\n' ' ') (OxiLean absent)" || required E-sdk-tests-without FAIL "see $OUT/e-without.log"
 (cd "$RV" && env PATH="$OUT/venv/bin:/usr/bin:/bin" python -m unittest discover -s tests -t .) > "$OUT/d-full.log" 2>&1
-step D-rlt-rv-full-suite "$( [ $? -eq 0 ] && echo PASS || echo NOTE )" "$(grep -E '^Ran|^OK|^FAILED' "$OUT/d-full.log" | tr '\n' ' ') (baseline environment notes in REPORT.md)"
+step D-rlt-rv-full-suite "$( [ $? -eq 0 ] && echo PASS || echo NOTE )" "$(grep -E '^Ran|^OK|^FAILED' "$OUT/d-full.log" | tr '\n' ' ') (baseline environment notes in REPRODUCTION.md)"
 
 # ---- L: Lean (optional) --------------------------------------------------------------------
 if [ -n "${LEAN_PREFIX:-}" ] && [ -x "$LEAN_PREFIX/bin/lean" ]; then

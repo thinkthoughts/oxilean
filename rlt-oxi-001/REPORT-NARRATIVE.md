@@ -1,4 +1,4 @@
-# RLT-OXI-001 — Independent Verification Backend: report
+<!-- Hand-written narrative of RLT-OXI-001, included verbatim as section 7 of REPRODUCTION.md. Numbers here are cross-checked against the generated sections; the generated sections and evidence/ are authoritative. -->
 
 Independent RLT software engineering: OxiLean (`oxilean-verify`) investigated and implemented
 as an optional verification backend for RLT-RV and the RLT SDK. Branch `rlt-oxi-001` of
@@ -6,7 +6,7 @@ thinkthoughts/oxilean holds the research harness and evidence; branch `rlt-oxi-0
 thinkthoughts/rlt-rv holds the adapter and the SDK integration. Default branches stay as they
 were; no upstream PR, package publication or release tag.
 
-## Identities
+### Identities
 
 | What | Identity |
 |---|---|
@@ -24,7 +24,7 @@ were; no upstream PR, package publication or release tag.
 
 `evidence/provenance.json` records all of these, the environment, and the SHA-256 of every evidence file.
 
-## A. Baseline reproduction
+### A. Baseline reproduction
 
 `baseline.sh` builds the release `oxilean-verify` with `--locked`, writes
 `evidence/build-provenance.json`, runs upstream's trusted-computing-base gates and the tests of
@@ -46,7 +46,7 @@ the three crates.
 Total 4,071 passed, 0 failed. Resources: release build 56 s / 988 MiB peak; kernel tests 2.7 min /
 1.37 GiB; export 0.3 min; verify 0.1 min (`evidence/resources/`).
 
-## B. Negative controls
+### B. Negative controls
 
 Three layers, all run by `tools/run_controls.py` (`evidence/controls-results.json`):
 
@@ -92,9 +92,9 @@ Exit status zero is treated as necessary at most: NC05, NC06, NC10–NC12 and NC
 Proof rejection is reported as PROOF_REJECTED with the note "proof rejection, not mathematical
 refutation"; the rlt-rv engine maps it to BLOCKED unless a check opts into `reject_as: FAIL`.
 
-## C. Comparative verification
+### C. Comparative verification
 
-### Registered outcome vocabulary (before comparative execution)
+#### Registered outcome vocabulary (before comparative execution)
 
 Every comparison uses one declaration-level vocabulary with identical definitions for Lean,
 Nanoda and OxiLean, each cell keeping the checker's native verdict and diagnostic:
@@ -129,7 +129,7 @@ differences, export failures, execution errors and resource limitations.
   renders `evidence/comparative/` and refuses r1 (which records the study registry, not a spec
   identity), so neither can be re-read under different rules.
 
-### Registered corpus and result
+#### Registered corpus and result
 
 58 exports, 15,516 declaration records: the 23 upstream fixtures, upstream's 2,000-declaration
 Init slice, the 24 distinct control files (`corpus/corpus.json`), and 10 RLT Lean replay
@@ -196,7 +196,7 @@ fatal runti |
 | R-RLT006BGP212 | resource_limitation | resource | 1 | `BGP212.Challenge.h45_omits_below_213._proof_1_1`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/resource_limit |
 | R-RLT006BGP212 | coverage_difference | coverage | 4 | `BGP212.Challenge.h45_omits_below_213`: lean PASS, nanoda PASS, oxilean UNSUPPORTED/dependency |
 
-### Disagreement register (all entries in `evidence/comparative/disagreements.json`)
+#### Disagreement register (all entries in `evidence/comparative/disagreements.json`)
 
 **No kernel disagreement** on any of the 15,516 records. Every other difference is classed:
 
@@ -215,7 +215,7 @@ fatal runti |
 | R11 | NC12 report text | observation | OxiLean reports a deadline expiry with the fuel reason text ("per-declaration clone-fuel budget"), as documented in `engine.rs`; the verdict is the safe `unsupported`. |
 | R12 | NC12 without a deadline | observation | With `--decl-fuel 2^62 --decl-timeout none` `oxilean-verify` grew to 5.5 GB in 62 s (OOM-killed); the adapter's address-space limit contains it (NC12b). |
 
-### Init
+#### Init
 
 `lean/init_replay.sh`: Lean v4.37.0-rc1's `leanexport --export-mdata Init` (every safe constant;
 372 MB) replayed with `--limits corpus`: **61,002 verified · 0 unsupported · 0 rejected**, exit 0,
@@ -228,7 +228,7 @@ The 59,710 upstream mutation comparisons are a separate reproduction obligation 
 claimed; the bounded negative-control subset (B1, B2, and the four planted mutations of the
 replay gate, environment-gated) is the starting point.
 
-## D. RLT-RV backend
+### D. RLT-RV backend
 
 `src/rlt_rv/backends/` in rlt-rv (`docs/RLT-OXI-001.md` there): an independent lean4export
 reader (dependency closure, axioms, `sorryAx`, Merkle statement and record digests), the
@@ -243,7 +243,7 @@ and gives every declaration its common outcome beside the typed one. Regression 
 captured reports, 2 live) and `tests/test_outcome_spec.py` (14). The RLT mathematical kernel is
 untouched.
 
-## E. SDK integration
+### E. SDK integration
 
 `rlt_sdk.lean_backends` (optional, imported lazily), `rlt-sdk lean status | verify | digest |
 compare | demo`, an always-OK optional line in `rlt-sdk doctor`, new `OXILEAN_*` pins beside
@@ -258,7 +258,7 @@ same on both — `test_replay` step 8/8 (RV-004 isolated execution), where this 
 sandbox probe reports isolation unavailable. The VPS, where isolation works, is the place to
 confirm it.
 
-## F. Acceptance and evidence
+### F. Acceptance and evidence
 
 | Deliverable | Where |
 |---|---|
@@ -272,7 +272,7 @@ confirm it.
 | Machine-readable provenance | `evidence/provenance.json` |
 | One consolidated independent replay command | `rlt-oxi-001/replay.sh OUT_DIR` (optionally `LEAN_PREFIX=…`) |
 
-### Replay
+#### Replay
 
 ```sh
 git clone https://github.com/thinkthoughts/oxilean && cd oxilean
@@ -285,7 +285,7 @@ controls (byte-identical registry required), runs all expectations, rebuilds the
 (identical `matrix.tsv` required), and runs the adapter and SDK tests with and without OxiLean
 plus the demo. `replay-summary.json` lists every step.
 
-## Limitations
+### Limitations
 
 * **Environment of this run.** A 2-CPU, 8 GB cloud container. Independent acceptance is the
   VPS replay; this report makes no claim of independence for its own run.
@@ -309,7 +309,7 @@ plus the demo. `replay-summary.json` lists every step.
 * **Corpus scale.** Bounded to the VPS; Mathlib-scale and RH/GRH benchmark reproduction, and the
   59,710 mutation comparisons, are later milestones.
 
-## Qualification
+### Qualification
 
 **OxiLean qualifies as a candidate backend** for RLT-RV and the RLT SDK, optional and held to
 account by the adapter:

@@ -63,6 +63,7 @@
   "logs/tests-oxilean-export.log": "2af7def04936363331a72c8133c0a08a75ae41ba24f45575b1ee7775bf725c60",
   "logs/tests-oxilean-kernel.log.gz": "e664c948d2ac417afea1cc4a9add9b32b6d52dac40f86596131020537e6a6c57",
   "logs/tests-oxilean-verify.log": "ae62b5d9441309cd88ac79a0f9ce6860fba966b233ab4408889bdef5afa287de",
+  "replay-selfcheck.json": "3725cdf9fe81781644fa4b3da50e15e4e0c0fc96fcde0d9197520f9284be4a93",
   "reports/NC01-wrong-statement.json": "174bd7269c73015c7eaeddbe5c4e9f01db82fe1121e93a3f86b92afb45c8a09b",
   "reports/NC02-matching-challenge.json": "2dd78611f30c0e9b4316583619a35911a2673f26536d8102871b69ff7080d3ff",
   "reports/NC03-redefined-dependency.json": "c1cca5a3517ba00d156a3026b3650f991367072a552f926259334d4e3f141c64",
