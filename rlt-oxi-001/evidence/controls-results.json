@@ -9,7 +9,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "7e0cb4c295fe1d774940c7c7b9105bf696bdf22923016e2cd262e95c06ba0cca",
+    "report_sha256": "7a9f85f56cb2fb134edce6ffe10af43428c087a5ea640fc6a43cab4b0f86b594",
     "resources": {
      "exit_code": 3,
      "limits": {
@@ -20,9 +20,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21212,
+     "max_rss_kib_children": 21148,
      "timed_out": false,
-     "wall_s": 0.02
+     "wall_s": 0.007
     },
     "unresolved": []
    },
@@ -40,7 +40,7 @@
      "verified": 23,
      "wall_ms": 2
     },
-    "wall_s": 0.013
+    "wall_s": 0.004
    },
    "id": "NC01-wrong-statement",
    "obligation": "B: valid proof of the wrong statement",
@@ -53,7 +53,7 @@
     "failed": [],
     "ok": true,
     "problems": [],
-    "report_sha256": "9423e071d7e073a574ae2ed350f2ef61a0db52a59904eded7428103fc6165ff1",
+    "report_sha256": "b6e1fd22c708c8e2c05ec6239a83e13c8f49cf1fd1141b8dc40a198cee839d56",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -64,9 +64,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 21916,
      "timed_out": false,
-     "wall_s": 0.012
+     "wall_s": 0.006
     },
     "unresolved": []
    },
@@ -84,7 +84,7 @@
      "verified": 23,
      "wall_ms": 2
     },
-    "wall_s": 0.007
+    "wall_s": 0.006
    },
    "id": "NC02-matching-challenge",
    "obligation": "B: positive control for NC01/NC03",
@@ -99,7 +99,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "8e0c11c6d4e30011bd24313a9a6e30a4bf045072623dcc8b754dbced808b53b9",
+    "report_sha256": "eea418a60e8a871d203dd07e3b2aea10d27284e283a2bf5eaf92450e227c39ef",
     "resources": {
      "exit_code": 3,
      "limits": {
@@ -110,9 +110,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.024
+     "wall_s": 0.006
     },
     "unresolved": []
    },
@@ -130,7 +130,7 @@
      "verified": 23,
      "wall_ms": 2
     },
-    "wall_s": 0.01
+    "wall_s": 0.004
    },
    "id": "NC03-redefined-dependency",
    "obligation": "B: valid proof of the wrong statement (definition level); C: statement correspondence",
@@ -145,7 +145,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "82094000dbba8ec88a09007259643924384efc98b94d3054b441847497624c5f",
+    "report_sha256": "b3b45c301061fab73a8b492690431be2c42d67297f1196200769ed2af18d9b49",
     "resources": {
      "exit_code": 1,
      "limits": {
@@ -156,9 +156,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.017
+     "wall_s": 0.005
     },
     "unresolved": [
      "statement_correspondence"
@@ -180,7 +180,7 @@
      "verified": 22,
      "wall_ms": 2
     },
-    "wall_s": 0.005
+    "wall_s": 0.004
    },
    "id": "NC04-invalid-proof-term",
    "obligation": "B: invalid proof term; proof rejection is distinct from mathematical refutation",
@@ -195,7 +195,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "882bca9ffa767d5d10d50b6f096f031ce7931e0204facdba0024c1ce633c4544",
+    "report_sha256": "e670f9912ca68bdee714e08ae738bd7ecc04b2d2218aff32c4fa79df3c9f3f8c",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -206,9 +206,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.012
+     "wall_s": 0.005
     },
     "unresolved": [
      "statement_correspondence"
@@ -228,7 +228,7 @@
      "verified": 24,
      "wall_ms": 2
     },
-    "wall_s": 0.009
+    "wall_s": 0.004
    },
    "id": "NC05-admitted-proof",
    "obligation": "B: unexpected axioms, admitted proofs",
@@ -243,7 +243,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "bd5526a17e1e89f8b2ac37ce10958a197e64c9511a102f9020abb828c700c5c3",
+    "report_sha256": "2a3cb81425185ebc833bf44ecb1f4b279146f22ba712118d140e458b8015165c",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -254,9 +254,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.018
+     "wall_s": 0.011
     },
     "unresolved": [
      "statement_correspondence"
@@ -291,7 +291,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "b70035b91d2736488e97ade9bedd3b4c16a315202f830dba1e5791241394829d",
+    "report_sha256": "70ea793ac722d2bd5be5d5bc1207cfa6722e6e1f1c063f861bdb71df2943edbc",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -302,9 +302,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 21912,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.008
+     "wall_s": 0.005
     },
     "unresolved": []
    },
@@ -320,9 +320,9 @@
      "rejected": 0,
      "unsupported": 0,
      "verified": 23,
-     "wall_ms": 2
+     "wall_ms": 4
     },
-    "wall_s": 0.005
+    "wall_s": 0.006
    },
    "id": "NC07-missing-target",
    "obligation": "B: missing target declaration",
@@ -338,7 +338,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "c93de1ccf636d5748ea9d5291608b226a491129cdc1fa77227c54875db2a8469",
+    "report_sha256": "ac1f3ef7ed7e1f8e2865a08da46f11c89c13b4955bfaa20de8511f998d603cab",
     "resources": {
      "exit_code": 1,
      "limits": {
@@ -349,9 +349,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 22040,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.017
+     "wall_s": 0.009
     },
     "unresolved": [
      "axiom_policy",
@@ -374,7 +374,7 @@
      "verified": 21,
      "wall_ms": 2
     },
-    "wall_s": 0.007
+    "wall_s": 0.004
    },
    "id": "NC08-missing-dependency",
    "obligation": "B: dependency on a missing declaration; D: dependency closure",
@@ -390,7 +390,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "9f8648432b76c0793caa0797882c534bc0867a49f2964c147ac2fe9b55eb5a81",
+    "report_sha256": "24a1584ebb625fce3b3bf0a0123e5668e85b2df9b455a6baa674070b1605cde4",
     "resources": {
      "exit_code": 1,
      "limits": {
@@ -401,9 +401,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 22040,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.008
+     "wall_s": 0.004
     },
     "unresolved": [
      "statement_correspondence"
@@ -426,7 +426,7 @@
      "verified": 3,
      "wall_ms": 1
     },
-    "wall_s": 0.006
+    "wall_s": 0.002
    },
    "id": "NC09-depends-on-rejected",
    "obligation": "B: dependency on a rejected declaration",
@@ -439,7 +439,7 @@
     "failed": [],
     "ok": true,
     "problems": [],
-    "report_sha256": "88b264e3652cf2de3304bb43c40167c7cabf756f597ea0c2c0622d0cf7fd7aff",
+    "report_sha256": "410219be469af36d0ff4e35bb9aa1767f36b6d25f7e9161df7e1f14e4a21a038",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -450,9 +450,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 22040,
+     "max_rss_kib_children": 22044,
      "timed_out": false,
-     "wall_s": 0.016
+     "wall_s": 0.007
     },
     "unresolved": [
      "dependency_closure",
@@ -474,7 +474,7 @@
      "verified": 32,
      "wall_ms": 3
     },
-    "wall_s": 0.012
+    "wall_s": 0.005
    },
    "id": "NC10-fuel-exhaustion",
    "obligation": "B: fuel exhaustion; unsupported with exit 0",
@@ -487,7 +487,7 @@
     "failed": [],
     "ok": true,
     "problems": [],
-    "report_sha256": "aa4b58eee072a3a2109622724bdc15e1f07d79aae44058cedd785f6328248545",
+    "report_sha256": "0a432de54d0e71b4a9b1efaf68cd30cad573c5155222dd633722b5ef1f8c8ae5",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -498,9 +498,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 22168,
+     "max_rss_kib_children": 22172,
      "timed_out": false,
-     "wall_s": 0.018
+     "wall_s": 0.007
     },
     "unresolved": [
      "dependency_closure",
@@ -522,7 +522,7 @@
      "verified": 32,
      "wall_ms": 3
     },
-    "wall_s": 0.008
+    "wall_s": 0.006
    },
    "id": "NC11-depends-on-unsupported",
    "obligation": "B: dependency on an unsupported declaration",
@@ -535,7 +535,7 @@
     "failed": [],
     "ok": true,
     "problems": [],
-    "report_sha256": "c37fb448a243e382ae1dc4cdf28c57776b2b78d41229bee157ae85ca0c79f9e3",
+    "report_sha256": "3200fa121d0da37c0191a075fc321afdbe7e16161a9e7596e6ec1d14529b781d",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -546,9 +546,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 120
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 334128,
      "timed_out": false,
-     "wall_s": 2.612
+     "wall_s": 2.519
     },
     "unresolved": [
      "dependency_closure",
@@ -568,13 +568,59 @@
      "rejected": 0,
      "unsupported": 2,
      "verified": 36,
-     "wall_ms": 2234
+     "wall_ms": 2232
     },
-    "wall_s": 2.529
+    "wall_s": 2.595
    },
    "id": "NC12-deadline",
    "obligation": "B: timeout",
    "title": "per-declaration wall-clock deadline and whole-run timeout"
+  },
+  {
+   "adapter": {
+    "assessment": "UNRESOLVED",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "60d6c2d48aab1f1a312d50464323e10655d4ddbec240f79f46994dc5602a987e",
+    "resources": {
+     "exit_code": -6,
+     "limits": {
+      "decl_fuel": "2^62",
+      "decl_timeout_s": null,
+      "memory_mib": 2048,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 300
+     },
+     "max_rss_kib_children": 1326820,
+     "timed_out": false,
+     "wall_s": 14.981
+    },
+    "unresolved": [
+     "backend_execution"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "36 verified \u00b7 2 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 2,
+     "verified": 36,
+     "wall_ms": 768
+    },
+    "wall_s": 0.772
+   },
+   "id": "NC12b-memory-limit",
+   "obligation": "B: resource limits (memory)",
+   "title": "no per-declaration deadline: the adapter's address-space limit contains the run"
   },
   {
    "adapter": {
@@ -586,7 +632,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "a86ab7d595bfce27a36b02bc2b78502502e157cf52855aae5a44edccde819931",
+    "report_sha256": "e1f455e58068f7735bf3414292c23e7b57b361b4ce298f58631a01ce16d4c988",
     "resources": {
      "exit_code": 1,
      "limits": {
@@ -597,9 +643,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.011
+     "wall_s": 0.005
     },
     "unresolved": [
      "statement_correspondence"
@@ -619,9 +665,9 @@
      "rejected": 1,
      "unsupported": 0,
      "verified": 24,
-     "wall_ms": 2
+     "wall_ms": 3
     },
-    "wall_s": 0.011
+    "wall_s": 0.005
    },
    "id": "NC13-unsafe",
    "obligation": "B: unsupported / rejected declaration",
@@ -643,7 +689,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "57c1bfcb8890defd322c22601610b3c5a3b4f14091c4002c427a5c25c440e7bb",
+    "report_sha256": "82c4c5575947d594c3c9c0a8dbc40861f192e03825ba4c63a67fb5675786a17a",
     "resources": {
      "exit_code": 1,
      "limits": {
@@ -654,9 +700,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.008
+     "wall_s": 0.004
     },
     "unresolved": []
    },
@@ -679,7 +725,7 @@
      "verified": 9,
      "wall_ms": 1
     },
-    "wall_s": 0.007
+    "wall_s": 0.003
    },
    "id": "NC14-duplicate-declaration",
    "obligation": "B: malformed / ambiguous export",
@@ -692,7 +738,7 @@
     "failed": [],
     "ok": true,
     "problems": [],
-    "report_sha256": "fcbbd7f18448833512dd5b4738614e4bb54fbb046d447273e5a8397ec6524304",
+    "report_sha256": "083a004184c31546251d6839e6a530639310120077bab62fad875eb16f0257ff",
     "resources": {
      "exit_code": 0,
      "limits": {
@@ -703,9 +749,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.01
+     "wall_s": 0.006
     },
     "unresolved": [
      "statement_correspondence"
@@ -723,9 +769,9 @@
      "rejected": 0,
      "unsupported": 0,
      "verified": 24,
-     "wall_ms": 4
+     "wall_ms": 2
     },
-    "wall_s": 0.012
+    "wall_s": 0.004
    },
    "id": "NC16-duplicate-records",
    "obligation": "C: export compatibility between engines",
@@ -740,7 +786,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "00bc54ed5a87335ed03cc89c6b5e3c30449536b612af0876700182b9dccee9d8",
+    "report_sha256": "834cfd16d197b81ab44f4bdca2b6eb30713c0540a016c777711fcbfa5bd19cd4",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -751,9 +797,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.01
+     "wall_s": 0.005
     },
     "unresolved": []
    },
@@ -766,7 +812,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/a-truncated.ndjson: broken export file at line 643, byte 36: invalid JSON: unexpected end of input inside object (this is a broken file, not a rejected proof)",
     "totals": null,
-    "wall_s": 0.006
+    "wall_s": 0.005
    },
    "id": "NC15a-malformed-export",
    "obligation": "B: malformed export",
@@ -781,7 +827,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "ef8e5bc85d58e289327ac80f9df7bbe60f0e742a9394e822fcd04732bfef0481",
+    "report_sha256": "158ccc687ff670670d9c7d79ed98827dc4c1d845327ec66875795b587c4550fc",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -792,9 +838,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.014
+     "wall_s": 0.007
     },
     "unresolved": []
    },
@@ -807,7 +853,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/b-dangling-expr.ndjson: broken export file at line 643, byte 0: expr index 999999 not yet defined (this is a broken file, not a rejected proof)",
     "totals": null,
-    "wall_s": 0.007
+    "wall_s": 0.004
    },
    "id": "NC15b-malformed-export",
    "obligation": "B: malformed export",
@@ -822,7 +868,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "d7f019a9606af476aeca52f956e877f524fa1588c3bc2d68896b1e364da30a6b",
+    "report_sha256": "f16daf22f976b4f425239e0a808fdeea2b0b47e188e1050b2be8ea0547982384",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -833,9 +879,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.005
+     "wall_s": 0.003
     },
     "unresolved": []
    },
@@ -848,7 +894,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/c-duplicate-index.ndjson: broken export file at line 41, byte 0: duplicate expr index 22 (already defined) (this is a broken file, not a rejected proof)",
     "totals": null,
-    "wall_s": 0.009
+    "wall_s": 0.002
    },
    "id": "NC15c-malformed-export",
    "obligation": "B: malformed export",
@@ -863,7 +909,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "778d74783ca37b606fff1862a07643ae6b1cf3aef5535b06e00c8d8a764325f9",
+    "report_sha256": "c281062caf21ab08d751ef91f7a40520d2d1831fe9c4eb228f7c533a3b6c0232",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -874,9 +920,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.009
+     "wall_s": 0.004
     },
     "unresolved": []
    },
@@ -889,7 +935,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/d-no-meta.ndjson: broken export file at line 1, byte 0: missing field \"meta\" (this is a broken file, not a rejected proof)",
     "totals": null,
-    "wall_s": 0.006
+    "wall_s": 0.002
    },
    "id": "NC15d-malformed-export",
    "obligation": "B: malformed export",
@@ -904,7 +950,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "6fc4d8bbfcc48e27831238e09f8262422b55b51a159e24ad7597be7c35851c1b",
+    "report_sha256": "80754b1780b21d4f87daf1def506ce1dd52972c0f6fc4f2490267b51a7925113",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -915,7 +961,7 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
      "wall_s": 0.005
     },
@@ -930,7 +976,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/e-format-major.ndjson: cannot read this file at line 1, byte 0: future NDJSON format major version (>3)",
     "totals": null,
-    "wall_s": 0.004
+    "wall_s": 0.002
    },
    "id": "NC15e-malformed-export",
    "obligation": "B: malformed export",
@@ -945,7 +991,7 @@
     ],
     "ok": true,
     "problems": [],
-    "report_sha256": "3739a3e2749e280729c9e6632156d0f6e13ab310fcbc7c62fd31c0d0be3cceef",
+    "report_sha256": "e39466412b6e636bf7fe9c56dfbe04801489c192fdb2310f4300b9a91c27cdea",
     "resources": {
      "exit_code": 2,
      "limits": {
@@ -956,9 +1002,9 @@
       "stack_size_mib": 512,
       "wall_timeout_s": 600
      },
-     "max_rss_kib_children": 334064,
+     "max_rss_kib_children": 1326820,
      "timed_out": false,
-     "wall_s": 0.006
+     "wall_s": 0.003
     },
     "unresolved": []
    },
@@ -971,7 +1017,7 @@
     "rejected": [],
     "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/f-not-json.ndjson: broken export file at line 11, byte 0: invalid JSON: invalid literal (expected true/false) (this is a broken file, not a rejected proof)",
     "totals": null,
-    "wall_s": 0.003
+    "wall_s": 0.002
    },
    "id": "NC15f-malformed-export",
    "obligation": "B: malformed export",
@@ -999,7 +1045,7 @@
     "CongruenceFirst.bad"
    ],
    "sha256": "6accd4ddc9a4001cd5704b43500e0eecd50982cab37f109d24469c54fc1803c6",
-   "wall_s": 0.075
+   "wall_s": 0.032
   },
   {
    "expected": [
@@ -1026,7 +1072,7 @@
     "CtorListLie.ti_proj"
    ],
    "sha256": "4c67963332799ad566b93a3223c16964d876b701dcc053a95fd9882bd719a2ec",
-   "wall_s": 0.009
+   "wall_s": 0.003
   },
   {
    "expected": [
@@ -1047,7 +1093,7 @@
     "DeepTerm.bad"
    ],
    "sha256": "83ba9f0e02f0622e6fdbf3ad47aefa3ec8a594cbd34b1fc14f8fd1f95ff01cb7",
-   "wall_s": 0.013
+   "wall_s": 0.004
   },
   {
    "expected": [
@@ -1068,7 +1114,7 @@
     "KGuardCollision.bad"
    ],
    "sha256": "1062a87d754d4bf39a064e2294819e7bf45beeaacd042befb10bbe1ad72efe9f",
-   "wall_s": 0.007
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1087,7 +1133,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "4ef6d64908b3b120c23fb383eea6a56b059efc51c87b01b39d1427e4e39bf49b",
-   "wall_s": 0.011
+   "wall_s": 0.004
   },
   {
    "expected": [
@@ -1108,7 +1154,7 @@
     "NestedReduction.bad"
    ],
    "sha256": "e11271fff06caf6c197b182384d31a95a16b4a383c51b7aee873834389d76e38",
-   "wall_s": 0.066
+   "wall_s": 0.023
   },
   {
    "expected": [
@@ -1127,7 +1173,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "d8008edad0a944ea3df030e859c3ce7e9634493bf5f9643fe22fad32ab738968",
-   "wall_s": 0.069
+   "wall_s": 0.03
   },
   {
    "expected": [
@@ -1149,7 +1195,7 @@
     "ProjOutOfProp.false_of_proj"
    ],
    "sha256": "ed7c545acc77f3cff50be3377a4bbff971384122d7a7bc7898cbcb5ef4dd0a22",
-   "wall_s": 0.007
+   "wall_s": 0.003
   },
   {
    "expected": [
@@ -1168,7 +1214,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
-   "wall_s": 0.005
+   "wall_s": 0.004
   },
   {
    "expected": [
@@ -1187,7 +1233,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "1bd921918ec04e8a9b30facc9f4fea1ce51a5482c9f6820d15b90b7cae2213a2",
-   "wall_s": 0.024
+   "wall_s": 0.009
   },
   {
    "expected": [
@@ -1215,7 +1261,7 @@
     "boom"
    ],
    "sha256": "a7fcb06a69cb6616821d990d769c36b7e8f11a4489a1f68aca1698aac9893cc9",
-   "wall_s": 0.004
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1240,7 +1286,7 @@
     "boom"
    ],
    "sha256": "0df8e3d31665a47128aa6da412df065936637a8ae4cafe623e37a3fb06d908cf",
-   "wall_s": 0.01
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1264,7 +1310,7 @@
     "boom"
    ],
    "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0",
-   "wall_s": 0.009
+   "wall_s": 0.003
   },
   {
    "expected": [
@@ -1286,7 +1332,7 @@
     "ctrl_def_junk"
    ],
    "sha256": "1ab47077e7aa6400eaf11bf02cd8800ef770392bbd846e04a5298f219aa1d919",
-   "wall_s": 0.003
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1314,7 +1360,7 @@
     "boom"
    ],
    "sha256": "9f88927a96df3c7b439b1d6441e199b0f9e1504a9d8d7a29dad468b0bd3cc8a9",
-   "wall_s": 0.004
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1337,7 +1383,7 @@
     "boom"
    ],
    "sha256": "eaf3c38c0638fe1b2d6b42b5a38eb5ebe9136dcc39fc07bfa0e33057db81d63a",
-   "wall_s": 0.005
+   "wall_s": 0.003
   },
   {
    "expected": [
@@ -1356,7 +1402,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44",
-   "wall_s": 0.062
+   "wall_s": 0.04
   },
   {
    "expected": [
@@ -1375,7 +1421,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "b2330cfaef509d81f17aef1f17b244904d11ae5af3392f608709d3a7a6b4eb10",
-   "wall_s": 0.014
+   "wall_s": 0.009
   },
   {
    "expected": [
@@ -1394,7 +1440,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "82059d8cbd794a397c74146ad859fe2936805a5d7cf3134a7269c0c1a3bcac46",
-   "wall_s": 0.045
+   "wall_s": 0.043
   },
   {
    "expected": [
@@ -1413,7 +1459,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "7faf7634b945eb0ba7901aa92dfd94d882eb87f4cebe88f0642a01e7b0e5c453",
-   "wall_s": 0.003
+   "wall_s": 0.002
   },
   {
    "expected": [
@@ -1451,7 +1497,7 @@
    "ok": true,
    "rejected": [],
    "sha256": "e0812d025d9fc8d55243fd93f0f897e2e440aebc3eaa9a01b36024fe3a6a5b25",
-   "wall_s": 0.007
+   "wall_s": 0.003
   },
   {
    "expected": [
@@ -1470,13 +1516,13 @@
    "ok": true,
    "rejected": [],
    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
-   "wall_s": 0.005
+   "wall_s": 0.004
   }
  ],
  "forged_reports": [
   {
    "assessment": "INVALID",
-   "detail": "report is not JSON: Unterminated string starting at: line 88 column 18 (char 1896)",
+   "detail": "report is not JSON: Expecting ',' delimiter: line 88 column 28 (char 1907)",
    "expected": "INVALID",
    "failed": [
     "backend_report"
@@ -1656,12 +1702,12 @@
   }
  ],
  "format": "rlt-oxi-001/controls-results/1",
- "registry_sha256": "f0a750a73806272e4d15c6a3433630033cc395d24696b6b57785cca17bc5bb65",
+ "registry_sha256": "5e29bd9449b7443fc5d4fb5b1c8c794660f0f2506e268b91784fe139759a7d35",
  "summary": {
   "all_met": true,
   "controls": [
-   21,
-   21
+   22,
+   22
   ],
   "existing": [
    23,

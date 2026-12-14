@@ -569,6 +569,54 @@
   },
   {
    "derived_from": {
+    "fixture": "tests/fixtures/lean4export/ReductionChain.ndjson",
+    "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "UNRESOLVED",
+     "unresolved": [
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "decls_not": {
+      "ReductionChain.chain_big": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC12-deadline/export.ndjson",
+     "sha256": "5cfb84ab9ce8ea130b0ee860b184bd31bdad6684fb1ef4314b67c0e8b3d3d2a0",
+     "size_bytes": 55307
+    }
+   },
+   "id": "NC12b-memory-limit",
+   "note": "without a deadline oxilean-verify's memory grows without bound on chain 4000000000 (observed: OOM-killed at 5.5 GB after 62 s); under the adapter's 2 GiB address-space limit it aborts and the run is UNRESOLVED. The CLI-level run uses the default fuel (2^24), which ends it at once",
+   "obligation": "B: resource limits (memory)",
+   "request": {
+    "export": "export",
+    "limits": {
+     "decl_fuel": "2^62",
+     "decl_timeout_s": null,
+     "memory_mib": 2048,
+     "wall_timeout_s": 300
+    },
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "ReductionChain.chain_big"
+    ]
+   },
+   "title": "no per-declaration deadline: the adapter's address-space limit contains the run"
+  },
+  {
+   "derived_from": {
     "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
     "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
    },

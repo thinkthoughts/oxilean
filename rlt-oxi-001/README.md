@@ -13,7 +13,8 @@ The adapter and SDK integration live in thinkthoughts/rlt-rv, branch `rlt-oxi-00
 | `tools/ndjson_edit.py`, `tools/make_controls.py` | Deterministic, hash-consing surgery on lean4export files; the registered controls |
 | `tools/run_controls.py`, `tools/fake_backend.py` | Controls at CLI and adapter level; damaged-report controls |
 | `harness/nanoda-perdecl/` | Per-declaration verdicts from nanoda_lib `7aa17cf6` (own workspace and lockfile) |
-| `tools/comparative.py`, `corpus/corpus.json` | Declaration-level comparison of the engines over the registered corpus |
+| `registry/outcomes.json` | Study registration of the outcome vocabulary and engine profiles (commit f0a3e76, before the registered run); the reusable vocabulary is rlt-rv `spec/verification-outcomes.json` 1.0.0 |
+| `tools/comparative.py`, `corpus/*.json` | Registered declaration-level comparison of OxiLean, Nanoda and Lean under that specification |
 | `lean/` | Native Lean checks and exports of RLT's Lean replay artifacts (Lean v4.37.0-rc1) |
 | `tools/measure.py`, `tools/test_counts.py`, `tools/write_provenance.py` | Resource records, test counts, provenance |
 | `evidence/` | Every result, with `provenance.json` holding the digest of each file |

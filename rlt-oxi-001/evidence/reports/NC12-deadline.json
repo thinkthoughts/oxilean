@@ -13,12 +13,16 @@
  "declarations_in_closure": {
   "ReductionChain.chain_big": {
    "ReductionChain.chain_big": {
+    "common": "UNSUPPORTED",
     "detail": "dependency on an unsupported declaration",
+    "native_verdict": "unsupported",
     "outcome": "UNSUPPORTED_DEPENDENCY",
     "record": "ReductionChain.chain_big"
    },
    "ReductionChain.chain_big._proof": {
+    "common": "UNSUPPORTED",
     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+    "native_verdict": "unsupported",
     "outcome": "RESOURCE_LIMIT",
     "record": "ReductionChain.chain_big._proof"
    }
@@ -54,7 +58,12 @@
    "wall_timeout_s": 120
   }
  },
- "report_sha256": "c37fb448a243e382ae1dc4cdf28c57776b2b78d41229bee157ae85ca0c79f9e3",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "3200fa121d0da37c0191a075fc321afdbe7e16161a9e7596e6ec1d14529b781d",
  "request_sha256": "933869a7b821c4510960fa7804387eaddeabdd52c62de4f9ec06f8d11a152005",
  "requirements": {
   "backend_execution": {
@@ -98,9 +107,9 @@
    "stack_size_mib": 512,
    "wall_timeout_s": 120
   },
-  "max_rss_kib_children": 334064,
+  "max_rss_kib_children": 334128,
   "timed_out": false,
-  "wall_s": 2.612
+  "wall_s": 2.519
  },
  "targets": {
   "ReductionChain.chain_big": {

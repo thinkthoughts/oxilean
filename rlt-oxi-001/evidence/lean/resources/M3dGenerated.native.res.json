@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/lean",
+  "/home/claude/work/rltlean2/build/M3dGenerated.lean"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.538,
+ "user_s": 0.555,
+ "sys_s": 0.073,
+ "max_rss_kib": 378604
+}

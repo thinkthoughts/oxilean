@@ -1,0 +1,4290 @@
+{
+ "cell_outcomes": {
+  "lean": {
+   "NOT_RUN": 15248,
+   "PASS": 268
+  },
+  "nanoda": {
+   "ERROR": 80,
+   "FAIL": 23,
+   "NOT_RUN": 1,
+   "PASS": 15411,
+   "UNSUPPORTED": 1
+  },
+  "oxilean": {
+   "FAIL": 44,
+   "PASS": 15456,
+   "UNSUPPORTED": 16
+  }
+ },
+ "corpora": {
+  "corpus-rlt-lean.json": "4fc55a9ec3c267d197563bb38a695a9cab60e4e3682d28e158dbfa0426e522d2",
+  "corpus.json": "e80e011dce6b3bdf771efd8ea00b59e89fce83889800a9b2b22a90d3f9239091"
+ },
+ "engines": [
+  "lean",
+  "nanoda",
+  "oxilean"
+ ],
+ "entries": 58,
+ "format": "rlt-oxi-001/comparative/2",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "records": 15516,
+ "register": [
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "Nat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "InvalidInductive(\"constructor 'CtorListLie.Two.nil' is not listed by inductive 'CtorListLie.Two'\")",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "CtorListLie.Two"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'CtorListLie.Two'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "record": "CtorListLie.two_proj"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "Eq"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'CtorListLie.Two'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "thm",
+   "record": "CtorListLie.two_eta"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "InvalidInductive(\"constructor 'CtorListLie.L2.nil' is not listed by inductive 'CtorListLie.L2'\")",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "CtorListLie.L2"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'CtorListLie.L2'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "record": "CtorListLie.l2_proj"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "Bool"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "InvalidInductive(\"constructor 'CtorListLie.TI.b' is not listed by inductive 'CtorListLie.TI'\")",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "record": "CtorListLie.TI"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'CtorListLie.TI'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "record": "CtorListLie.ti_proj"
+  },
+  {
+   "class": "engine_run",
+   "detail": "nanoda refused: rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+   "engine": "nanoda",
+   "entry": "U-CtorListLie",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "Nat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "Eq"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "outParam"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "HAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "HAdd.hAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "Add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Add.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "instHAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "PUnit"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "record": "PProd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.below"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.brecOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.casesOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.add.match_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "Nat.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "instAddNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "record": "rfl"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "thm",
+   "record": "Nat.add_succ"
+  },
+  {
+   "class": "engine_run",
+   "detail": "nanoda refused: rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+   "engine": "nanoda",
+   "entry": "U-Nat.add_succ",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "ProjRecIndexed.Tagged.val: internal panic 'called `Option::unwrap()` on a `None` value' at /root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+     "native_verdict": "error",
+     "outcome": "ERROR",
+     "subkind": "execution_failure"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "execution_error",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "execution_failure"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "def",
+   "record": "ProjRecIndexed.Tagged.val"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "ProjRecIndexed.Tagged.tag: internal panic 'called `Option::unwrap()` on a `None` value' at /root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+     "native_verdict": "error",
+     "outcome": "ERROR",
+     "subkind": "execution_failure"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "execution_error",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "execution_failure"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "def",
+   "record": "ProjRecIndexed.Tagged.tag"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "execution_error",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "execution_failure"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "thm",
+   "record": "ProjRecIndexed.proj_mk"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'bad_f_eq_t'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecNameFlat",
+   "kind": "thm",
+   "record": "boom"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'C.rec'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "def",
+   "record": "X"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'X'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "record": "get_X_is_f"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'X'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "record": "bad_f_eq_t"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'bad_f_eq_t'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "record": "boom"
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): duplicate declaration 'A.rec'",
+   "entry": "U-RecNameMixedStyleTruth",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'T'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "def",
+   "record": "val"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'T'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "def",
+   "record": "fst"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'T'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "record": "val_eq"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'val'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "record": "bad_val_is_f"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'val_eq'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "record": "bad_f_eq_t"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'bad_f_eq_t'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "record": "boom"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'bad_f_eq_t'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "U-RecRuleTruth",
+   "kind": "thm",
+   "record": "boom"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "depends on rejected declaration 'KGuardCollision.bad'",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "dependency_propagation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "FAIL"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "N-NC09-depends-on-rejected-export",
+   "kind": "thm",
+   "record": "KGuardCollision.uses_bad"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_1000._proof_1_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_1000"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_20000._proof_1_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_20000"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_1000._proof_1_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_1000"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_20000._proof_1_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_20000"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "record": "ReductionChain.uses_chain"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "thread '<unknown>' (11096) has overflowed its stack\nfatal runtime error: stack overflow, aborting",
+     "native_verdict": "exit -6",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_big._proof"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "after the process stopped",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "after_abort"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "record": "ReductionChain.chain_big"
+  },
+  {
+   "class": "engine_run",
+   "detail": "nanoda aborted: exit -6 after 52 declarations: thread '<unknown>' (11096) has overflowed its stack\nfatal runtime error: stack overflow, aborting",
+   "engine": "nanoda",
+   "entry": "N-NC12-deadline-export",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "Eq"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "Nat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "outParam"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "HAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "HAdd.hAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "Add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Add.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "instHAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "PUnit"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "PProd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.below"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.brecOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.casesOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.add.match_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.add._f"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "Nat.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "instAddNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "record": "OfNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "OfNat.ofNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "instOfNatNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "rfl"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "RLT.unsafeAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": "Other(\"invalid declaration 'RLT.safeUsesUnsafe': it uses unsafe declaration 'RLT.unsafeAdd'\")",
+     "native_verdict": "rejected",
+     "outcome": "FAIL"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "FAIL"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "record": "RLT.safeUsesUnsafe"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "unsafe and partial definitions not supported; found Unsafe",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "thm",
+   "record": "simple_add"
+  },
+  {
+   "class": "engine_run",
+   "detail": "nanoda refused: unsafe and partial definitions not supported; found Unsafe",
+   "engine": "nanoda",
+   "entry": "N-NC13-unsafe-export",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): duplicate declaration 'A.rec'",
+   "entry": "N-NC14-duplicate-declaration-export",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "Eq"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "Nat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "outParam"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "HAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "HAdd.hAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "Add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Add.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "instHAdd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "PUnit"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "PProd"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.below"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.brecOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.casesOn"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.add.match_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.add._f"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "Nat.add"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "instAddNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "record": "OfNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "OfNat.ofNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "instOfNatNat"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "rfl"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "record": "RLT.natAgain"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "no registered source",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": "Attempted to insert duplicate Expr; not supported by this checker",
+     "native_verdict": "refused",
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    }
+   },
+   "class": "export_failure",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "ERROR",
+     "subkind": "export_incompatibility"
+    },
+    "oxilean": {
+     "outcome": "PASS"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "thm",
+   "record": "simple_add"
+  },
+  {
+   "class": "engine_run",
+   "detail": "nanoda refused: Attempted to insert duplicate Expr; not supported by this checker",
+   "engine": "nanoda",
+   "entry": "N-NC16-duplicate-records-export",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): line 643: invalid JSON (Expecting ',' delimiter: line 1 column 37 (char 36))",
+   "entry": "N-NC15-malformed-export-a-truncated",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): dangling expression index 999999",
+   "entry": "N-NC15-malformed-export-b-dangling-expr",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): line 41: malformed or duplicate expression record 22",
+   "entry": "N-NC15-malformed-export-c-duplicate-index",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): no meta record (not a lean4export file)",
+   "entry": "N-NC15-malformed-export-d-no-meta",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): unsupported export format version '4.0.0' (major 3 required)",
+   "entry": "N-NC15-malformed-export-e-format-major",
+   "record": null
+  },
+  {
+   "class": "export_failure",
+   "detail": "RLT's lean4export reader refuses the file (no record can be identified): line 11: invalid JSON (Expecting value: line 1 column 1 (char 0))",
+   "entry": "N-NC15-malformed-export-f-not-json",
+   "record": null
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "imported declaration (outside the module checked)",
+     "native_verdict": null,
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "resource limit exceeded: per-declaration clone-fuel budget",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "class": "resource_limitation",
+   "closure": {
+    "lean": {
+     "outcome": "NOT_RUN",
+     "subkind": "not_in_scope"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "resource_limit"
+    }
+   },
+   "entry": "R-RLT006BGP212",
+   "kind": "thm",
+   "record": "BGP212.Challenge.h45_omits_below_213._proof_1_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "RLT006BGP212.lean checked by Lean (source)",
+     "native_verdict": "lean exit 0",
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "R-RLT006BGP212",
+   "kind": "thm",
+   "record": "BGP212.Challenge.h45_omits_below_213"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "RLT006BGP212.lean checked by Lean (source)",
+     "native_verdict": "lean exit 0",
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "R-RLT006BGP212",
+   "kind": "thm",
+   "record": "BGP212.Challenge.h45_admissible"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "RLT006BGP212.lean checked by Lean (source)",
+     "native_verdict": "lean exit 0",
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "R-RLT006BGP212",
+   "kind": "thm",
+   "record": "BGP212.Challenge.lemma_12_1"
+  },
+  {
+   "cells": {
+    "lean": {
+     "diagnostic": "RLT006BGP212.lean checked by Lean (source)",
+     "native_verdict": "lean exit 0",
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "diagnostic": null,
+     "native_verdict": "verified",
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "diagnostic": "dependency on an unsupported declaration",
+     "native_verdict": "unsupported",
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "class": "coverage_difference",
+   "closure": {
+    "lean": {
+     "outcome": "PASS"
+    },
+    "nanoda": {
+     "outcome": "PASS"
+    },
+    "oxilean": {
+     "outcome": "UNSUPPORTED",
+     "subkind": "dependency"
+    }
+   },
+   "entry": "R-RLT006BGP212",
+   "kind": "thm",
+   "record": "RLT006BGP212.lemma_12_1_bgp212"
+  }
+ ],
+ "register_entries": 123,
+ "registry": {
+  "commit": "f0a3e76f140ce839593b000da255081e91867496",
+  "format": "rlt-oxi-001/outcome-registry/1",
+  "path": "rlt-oxi-001/registry/outcomes.json",
+  "sha256": "8952b0c49e0b925738b24c37b5b22b8e337514853e79722b5f01f7971f041cb2"
+ },
+ "row_classes": {
+  "agree_fail": 23,
+  "agree_pass": 15383,
+  "coverage_difference": 9,
+  "dependency_propagation": 13,
+  "execution_error": 3,
+  "export_failure": 78,
+  "kernel_disagreement": 0,
+  "not_run": 0,
+  "resource_limitation": 7
+ },
+ "status": "REGISTERED"
+}

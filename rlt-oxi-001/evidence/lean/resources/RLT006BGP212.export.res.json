@@ -1,0 +1,24 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "RLT006BGP212",
+  "--",
+  "BGP212.Challenge.h45_admissible",
+  "BGP212.Challenge.h45_card",
+  "BGP212.Challenge.h45_diameter",
+  "BGP212.Challenge.h45_omits_below_213",
+  "BGP212.Challenge.h45_omits_from_213",
+  "BGP212.Challenge.h45_omitted_table",
+  "BGP212.Challenge.lemma_12_1",
+  "RLT006BGP212.lemma_12_1_bgp212",
+  "RLT006BGP212.omit_iff",
+  "RLT006BGP212.omits_rlt_form",
+  "RLT006BGP212.same_table",
+  "RLT006BGP212.same_tuple"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.611,
+ "user_s": 0.432,
+ "sys_s": 0.177,
+ "max_rss_kib": 815760
+}

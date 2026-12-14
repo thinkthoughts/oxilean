@@ -1,0 +1,29 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "M3aGenerated",
+  "--",
+  "RLTGeneratedM3a.M3a_A01",
+  "RLTGeneratedM3a.M3a_A02",
+  "RLTGeneratedM3a.M3a_A03",
+  "RLTGeneratedM3a.M3a_A04",
+  "RLTGeneratedM3a.M3a_A05",
+  "RLTGeneratedM3a.M3a_A06",
+  "RLTGeneratedM3a.M3a_A07",
+  "RLTGeneratedM3a.M3a_A08",
+  "RLTGeneratedM3a.M3a_A09",
+  "RLTGeneratedM3a.M3a_A10",
+  "RLTGeneratedM3a.M3a_A11",
+  "RLTGeneratedM3a.M3a_A12a",
+  "RLTGeneratedM3a.M3a_A12b",
+  "RLTGeneratedM3a.M3a_A13",
+  "RLTGeneratedM3a.M3a_A14",
+  "RLTGeneratedM3a.M3a_A15",
+  "RLTGeneratedM3a.M3a_A16"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.696,
+ "user_s": 0.441,
+ "sys_s": 0.254,
+ "max_rss_kib": 815712
+}

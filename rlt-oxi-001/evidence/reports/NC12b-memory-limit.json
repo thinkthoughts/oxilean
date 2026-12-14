@@ -1,0 +1,86 @@
+{
+ "assessment": "UNRESOLVED",
+ "backend": "oxilean-verify",
+ "declarations": {},
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC12b-memory-limit",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^62",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^62",
+   "decl_timeout_s": null,
+   "memory_mib": 2048,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 300
+  }
+ },
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "60d6c2d48aab1f1a312d50464323e10655d4ddbec240f79f46994dc5602a987e",
+ "request_sha256": "9f878007bc188000d8ab2dc9da34051bb06994cd91c8a71e09e06acfc3465fb7",
+ "requirements": {
+  "backend_execution": {
+   "detail": "resource limit (exit -6): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "failure_class": "resource_limit",
+   "status": "UNRESOLVED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "38 records, 54 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": -6,
+  "limits": {
+   "decl_fuel": "2^62",
+   "decl_timeout_s": null,
+   "memory_mib": 2048,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 300
+  },
+  "max_rss_kib_children": 1326820,
+  "timed_out": false,
+  "wall_s": 14.981
+ },
+ "targets": {}
+}

@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "bash",
+  "-c",
+  "make -C build/release -j2 > /home/claude/logs/lean-build4.log 2>&1"
+ ],
+ "exit_code": 0,
+ "wall_s": 3232.636,
+ "user_s": 5819.951,
+ "sys_s": 286.343,
+ "max_rss_kib": 1507260
+}

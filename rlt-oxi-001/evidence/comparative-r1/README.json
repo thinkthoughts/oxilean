@@ -1,0 +1,2 @@
+{"status": "REGISTERED (first registered run)", "rules": "rlt-oxi-001/registry/outcomes.json, SHA-256 8952b0c49e0b925738b24c37b5b22b8e337514853e79722b5f01f7971f041cb2, commit f0a3e76f140ce839593b000da255081e91867496",
+ "note": "Run before the vocabulary was moved into the RLT-RV specification; kept unchanged under the rules it was registered with. evidence/comparative (under rlt-rv/verification-outcomes 1.0.0, same definitions) reproduces its matrix.tsv byte for byte."}

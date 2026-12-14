@@ -12,7 +12,9 @@
  "declarations_in_closure": {
   "simple_add": {
    "simple_add": {
+    "common": "FAIL",
     "detail": "UnknownConstant(Name(Str(Name(Anonymous), \"instAddNat\")))",
+    "native_verdict": "rejected",
     "outcome": "REJECTED",
     "record": "simple_add"
    }
@@ -48,7 +50,12 @@
    "wall_timeout_s": 600
   }
  },
- "report_sha256": "c93de1ccf636d5748ea9d5291608b226a491129cdc1fa77227c54875db2a8469",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "ac1f3ef7ed7e1f8e2865a08da46f11c89c13b4955bfaa20de8511f998d603cab",
  "request_sha256": "279e421b6d0101801d76b9bd3cb4ddaa74ff522480a56efffcad3e4b638c7cd6",
  "requirements": {
   "backend_execution": {
@@ -92,9 +99,9 @@
    "stack_size_mib": 512,
    "wall_timeout_s": 600
   },
-  "max_rss_kib_children": 22040,
+  "max_rss_kib_children": 22044,
   "timed_out": false,
-  "wall_s": 0.017
+  "wall_s": 0.009
  },
  "targets": {
   "simple_add": {

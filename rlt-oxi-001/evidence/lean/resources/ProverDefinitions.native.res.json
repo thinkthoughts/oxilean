@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/lean",
+  "/home/claude/work/rltlean2/build/ProverDefinitions.lean"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.22,
+ "user_s": 0.192,
+ "sys_s": 0.058,
+ "max_rss_kib": 355768
+}

@@ -13,12 +13,16 @@
  "declarations_in_closure": {
   "KGuardCollision.uses_bad": {
    "KGuardCollision.bad": {
+    "common": "FAIL",
     "detail": "TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"c\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"h\")), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(3))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"Eq\")), \"rec\")), [Level(Succ(Level(Zero))), Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(5))))), Lam(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"KGuardCollision\")), 3997464330)), \"_hygCtx\")), \"_hyg\")), 55)), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), [])))), Lam(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"KGuardCollision\")), 3997464330)), \"_hygCtx\")), \"_hyg\")), 57)), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(6))))), BVar(0)), Const(Name(Str(Name(Anonymous), \"Nat\")), [])))), BVar(0)), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), BVar(1))), BVar(0))))), got: Pi(Default, Name(Str(Name(Anonymous), \"c\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"h\")), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(3))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), BVar(0)), BVar(0))))), context: \"checking (\u03bb c : KGuardCollision.A, (\u03bb h : (((Eq.{1} (KGuardCollision.A \u2192 (KGuardCollision.A \u2192 (KGuardCollision.A \u2192 KGuardCollision.A)))) (\u03bb y1 : KGuardCollision.A, (\u03bb y2 : KGuardCollision.A, (\u03bb y3 : KGuardCollision.A, #3)))) (\u03bb y1 : KGuardCollision.A, (\u03bb y2 : KGuardCollision.A, (\u03bb y3 : KGuardCollision.A, #0)))), (\u03bb m : Nat, ((Eq.refl.{1} Nat) #0))))\" }",
+    "native_verdict": "rejected",
     "outcome": "REJECTED",
     "record": "KGuardCollision.bad"
    },
    "KGuardCollision.uses_bad": {
+    "common": "FAIL",
     "detail": "depends on rejected declaration 'KGuardCollision.bad'",
+    "native_verdict": "rejected",
     "outcome": "REJECTED_DEPENDENCY",
     "record": "KGuardCollision.uses_bad"
    }
@@ -54,7 +58,12 @@
    "wall_timeout_s": 600
   }
  },
- "report_sha256": "9f8648432b76c0793caa0797882c534bc0867a49f2964c147ac2fe9b55eb5a81",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "24a1584ebb625fce3b3bf0a0123e5668e85b2df9b455a6baa674070b1605cde4",
  "request_sha256": "864a9231fd338ce70688cc871dc61380a19e96fe472fc798d116463123b5944a",
  "requirements": {
   "backend_execution": {
@@ -98,9 +107,9 @@
    "stack_size_mib": 512,
    "wall_timeout_s": 600
   },
-  "max_rss_kib_children": 22040,
+  "max_rss_kib_children": 22044,
   "timed_out": false,
-  "wall_s": 0.008
+  "wall_s": 0.004
  },
  "targets": {
   "KGuardCollision.uses_bad": {

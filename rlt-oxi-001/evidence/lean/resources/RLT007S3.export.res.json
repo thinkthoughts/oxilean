@@ -1,0 +1,22 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "RLT007S3",
+  "--",
+  "RLT007S3.bound_210_fails",
+  "RLT007S3.bound_211_holds",
+  "RLT007S3.h45_eq",
+  "RLT007S3.int_class_iff",
+  "RLT007S3.key",
+  "RLT007S3.lt_iff",
+  "RLT007S3.one_mod_iff",
+  "RLT007S3.small",
+  "RLT007S3.tail",
+  "RLT007S3.tail_mod"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.728,
+ "user_s": 0.472,
+ "sys_s": 0.247,
+ "max_rss_kib": 817896
+}

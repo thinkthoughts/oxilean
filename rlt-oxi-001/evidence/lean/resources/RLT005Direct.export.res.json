@@ -1,0 +1,23 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "RLT005Direct",
+  "--",
+  "RLT005Direct.bounded_none",
+  "RLT005Direct.cop_iff_gcd",
+  "RLT005Direct.divisors_eight",
+  "RLT005Direct.dvd_iff_rlt",
+  "RLT005Direct.lt_iff_rlt",
+  "RLT005Direct.matchable_not_8",
+  "RLT005Direct.matchable_not_8_checked",
+  "RLT005Direct.mem_partners",
+  "RLT005Direct.no_assignment",
+  "RLT005Direct.nonvacuous",
+  "RLT005Direct.partners_four"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.797,
+ "user_s": 0.536,
+ "sys_s": 0.26,
+ "max_rss_kib": 815912
+}

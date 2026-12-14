@@ -1,0 +1,17 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "M3dGenerated",
+  "--",
+  "RLTGeneratedM3d.M3d_DA01",
+  "RLTGeneratedM3d.M3d_DA02",
+  "RLTGeneratedM3d.M3d_DA03",
+  "RLTGeneratedM3d.M3d_DA04",
+  "RLTGeneratedM3d.M3d_DA05"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.753,
+ "user_s": 0.51,
+ "sys_s": 0.243,
+ "max_rss_kib": 822832
+}

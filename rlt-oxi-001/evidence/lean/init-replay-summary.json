@@ -1,0 +1,50 @@
+{
+ "export_sha256": "ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9",
+ "export_lean": "4.37.0",
+ "export_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+ "observed": [
+  61002,
+  0,
+  0
+ ],
+ "documented": [
+  67292,
+  0,
+  0
+ ],
+ "exit_code": 0,
+ "export_resources": {
+  "argv": [
+   "sh",
+   "-c",
+   "\"/home/claude/ext/lean4/build/release/stage1/bin/leanexport\" --export-mdata Init > \"/home/claude/work/init/Init.ndjson\""
+  ],
+  "exit_code": 0,
+  "wall_s": 20.29,
+  "user_s": 18.705,
+  "sys_s": 1.01,
+  "max_rss_kib": 1033704
+ },
+ "replay_resources": {
+  "argv": [
+   "/home/claude/work/baseline/oxilean-verify",
+   "--no-color",
+   "--quiet",
+   "--limits",
+   "corpus",
+   "--json",
+   "/home/claude/work/init/init-replay.json",
+   "/home/claude/work/init/Init.ndjson"
+  ],
+  "exit_code": 0,
+  "wall_s": 108.529,
+  "user_s": 106.729,
+  "sys_s": 1.159,
+  "max_rss_kib": 986324
+ },
+ "unsupported_features": [],
+ "rejected": [],
+ "reproduced": false,
+ "status": "PARTIALLY REPRODUCED",
+ "interpretation": "oxilean-verify --limits corpus on Lean v4.37.0-rc1's own `leanexport --export-mdata Init` (every safe constant) gives 61,002 verified, 0 unsupported, 0 rejected (exit 0). Upstream documents 67,292 verified, 0, 0 for its export written through tools/lean-library-dump (a different constant selection and counting per declaration event). The zero-unsupported, zero-rejected outcome reproduces; the count is a property of the export's constant selection and is registered as a difference, not a disagreement."
+}

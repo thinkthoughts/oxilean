@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/lean",
+  "/home/claude/work/rltlean2/build/M3aGenerated.lean"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.197,
+ "user_s": 0.189,
+ "sys_s": 0.054,
+ "max_rss_kib": 352892
+}

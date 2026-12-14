@@ -12,7 +12,9 @@
  "declarations_in_closure": {
   "simple_add": {
    "simple_add": {
+    "common": "FAIL",
     "detail": "TypeMismatch { expected: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(2)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(2)))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(3)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(3))))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(5)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(5)))))), got: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(6)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(6)))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(6)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(6)))))), context: \"checking ((rfl.{1} Nat) (((OfNat.ofNat.{0} Nat) 6) (instOfNatNat 6)))\" }",
+    "native_verdict": "rejected",
     "outcome": "REJECTED",
     "record": "simple_add"
    }
@@ -48,7 +50,12 @@
    "wall_timeout_s": 600
   }
  },
- "report_sha256": "82094000dbba8ec88a09007259643924384efc98b94d3054b441847497624c5f",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "b3b45c301061fab73a8b492690431be2c42d67297f1196200769ed2af18d9b49",
  "request_sha256": "bd5d2140f3564e652da11d1d33e1e2511cc4a64b5f9a54e2e1f13848cbd7782f",
  "requirements": {
   "backend_execution": {
@@ -92,9 +99,9 @@
    "stack_size_mib": 512,
    "wall_timeout_s": 600
   },
-  "max_rss_kib_children": 21912,
+  "max_rss_kib_children": 22044,
   "timed_out": false,
-  "wall_s": 0.017
+  "wall_s": 0.005
  },
  "targets": {
   "simple_add": {

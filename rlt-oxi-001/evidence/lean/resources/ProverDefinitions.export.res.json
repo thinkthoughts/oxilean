@@ -1,0 +1,29 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "ProverDefinitions",
+  "--",
+  "RLTProverDefinitions.F1_holds",
+  "RLTProverDefinitions.F1_unfolds",
+  "RLTProverDefinitions.F2_holds",
+  "RLTProverDefinitions.F2_unfolds",
+  "RLTProverDefinitions.F3_holds",
+  "RLTProverDefinitions.F3_unfolds",
+  "RLTProverDefinitions.F4_holds",
+  "RLTProverDefinitions.F4_unfolds",
+  "RLTProverDefinitions.F5_holds",
+  "RLTProverDefinitions.F5_unfolds",
+  "RLTProverDefinitions.F6_holds",
+  "RLTProverDefinitions.F6_unfolds",
+  "RLTProverDefinitions.F7_holds",
+  "RLTProverDefinitions.F7_unfolds",
+  "RLTProverDefinitions.G1_holds",
+  "RLTProverDefinitions.G2_holds",
+  "RLTProverDefinitions.quadruple_body"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.656,
+ "user_s": 0.388,
+ "sys_s": 0.268,
+ "max_rss_kib": 815576
+}

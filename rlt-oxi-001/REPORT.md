@@ -16,10 +16,11 @@ were; no upstream PR, package publication or release tag.
 | Toolchain | rustc 1.97.0 (2d8144b78 2026-07-07), cargo 1.97.0, Linux x86_64 |
 | `oxilean-verify` release executable | SHA-256 `f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0` (path-remapped build; identical with and without remapping here) |
 | Exporter pin reported by the binary | lean4export `0b77e12952ad39077d80d8bd6b66d601f225c321` (Lean v4.37.0-rc1 `bin/leanexport`), NDJSON 3.1.0 |
-| RLT-RV / SDK | thinkthoughts/rlt-rv `rlt-oxi-001` @ `2a5ced5e6e0eb64cc3120380aac70df24cb5926f`, from `rlt-sdk-001` @ `dc997548d93013376939a6ce8a2f42f8f5f94557` |
+| RLT-RV / SDK | thinkthoughts/rlt-rv `rlt-oxi-001` @ `bed8f4335e4bbd95603f865224b0bc66dcfa3f6f`, from `rlt-sdk-001` @ `dc997548d93013376939a6ce8a2f42f8f5f94557` |
+| Outcome specification | `rlt-rv/verification-outcomes` 1.0.0 (rlt-rv `spec/verification-outcomes.json`), SHA-256 `dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c`; study registration `registry/outcomes.json` @ `f0a3e76f` |
 | RLT pins (all preserved) | RV-003 formalization kernel `58f1d40b…`; RV-004 audit engine `5b89f97a…`; RLT-SDK-001 installed executable `06763c72…` |
 | Nanoda | ammkrn/nanoda_lib `7aa17cf6d5aca6a298db935f5a317076db2d1e25` (0.4.33) through `harness/nanoda-perdecl` |
-| Lean | leanprover/lean4 v4.37.0-rc1 `0b77e129…`, built from source here (see section C) |
+| Lean | leanprover/lean4 v4.37.0-rc1 `0b77e129…`, built from source here (54 min; static libuv v1.51.0 `5152db2c`, since the host's libuv 1.48 lacks `UV_ENOEXEC`) |
 
 `evidence/provenance.json` records all of these, the environment, and the SHA-256 of every evidence file.
 
@@ -93,51 +94,139 @@ refutation"; the rlt-rv engine maps it to BLOCKED unless a check opts into `reje
 
 ## C. Comparative verification
 
-`tools/comparative.py` replays the registered corpus (`corpus/corpus.json`, 48 exports: the 23
-upstream fixtures, upstream's 2,000-declaration Init slice, and the 24 distinct control files)
-through OxiLean and Nanoda, joins them per declaration record with closure verdicts computed by
-RLT, and writes `evidence/comparative/` (`matrix.json`, `matrix.tsv`, `disagreements.json`,
-`resources.json`). The whole corpus runs in about 10 s.
+### Registered outcome vocabulary (before comparative execution)
 
-| Class | Records |
-|---|---|
-| agree_verified | 3,328 |
-| agree_rejected | 23 |
-| dependency_propagation | 14 |
-| resource_limit | 47 |
-| export_compatibility | 78 |
-| execution_error | 2 |
-| possible_kernel_disagreement | **0** |
+Every comparison uses one declaration-level vocabulary with identical definitions for Lean,
+Nanoda and OxiLean, each cell keeping the checker's native verdict and diagnostic:
+**PASS** (the exact registered declaration and proof are accepted), **FAIL** (the checker
+explicitly rejects the proof), **UNSUPPORTED** (unsupported feature or deterministic resource
+limit), **TIMEOUT** (registered wall-clock limit exceeded), **ERROR** (malformed input, export
+incompatibility or execution failure), **NOT_RUN** (not attempted). A process exit is never
+evidence of PASS: a declaration without a declaration-level verdict is ERROR/missing_evidence
+or NOT_RUN/after_abort. Row classes keep **kernel disagreements** apart from coverage
+differences, export failures, execution errors and resource limitations.
 
-### Disagreement register (all 154 entries, grouped; full list in `disagreements.json`)
+* **Registration.** First registered for this study in `registry/outcomes.json` (with the
+  engine profiles: how each checker's native verdicts map onto the outcomes), commit
+  `f0a3e76f140ce839593b000da255081e91867496`, pushed before any registered run.
+* **Reusable RLT-RV specification.** The same definitions, engine-neutral and versioned, are
+  `spec/verification-outcomes.json` in thinkthoughts/rlt-rv — `rlt-rv/verification-outcomes`
+  **1.0.0**, SHA-256 `dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c`. The
+  engine comparison, the OxiLean adapter and the report generator
+  (`python -m rlt_rv.outcome_report`) load that file through `rlt_rv.outcomes.load_spec`, which
+  refuses an unpublished version, a changed byte, an unknown or missing outcome, subkind,
+  definition or row class; every assessment records `{spec, version, sha256}`. Published
+  versions are immutable (`spec/history/`); evidence is read under the version it records. A
+  frozen copy is in `evidence/spec/`. Regression tests: rlt-rv `tests/test_outcome_spec.py`.
+* **Exploratory runs.** Comparative runs made before registration used an ad-hoc vocabulary;
+  they are identified in `evidence/exploratory/README.json` and kept in
+  `evidence/exploratory/comparative-pre-registration/`. Every tool change they prompted
+  (hash-consed controls, Nanoda internal panics apart from rejections, stack overflow as a
+  resource limit) was made before registration.
+* **Registered runs.** `evidence/comparative-r1/`: the first registered run, under
+  `registry/outcomes.json`. `evidence/comparative/`: the same comparison under
+  `rlt-rv/verification-outcomes` 1.0.0 — `matrix.tsv` byte-identical to r1. The report generator
+  renders `evidence/comparative/` and refuses r1 (which records the study registry, not a spec
+  identity), so neither can be re-read under different rules.
+
+### Registered corpus and result
+
+58 exports, 15,516 declaration records: the 23 upstream fixtures, upstream's 2,000-declaration
+Init slice, the 24 distinct control files (`corpus/corpus.json`), and 10 RLT Lean replay
+artifacts (`corpus/corpus-rlt-lean.json`: `lean/*.lean` of thinkthoughts/rlt at the SDK pin
+`06763c72`, theorems exported with Lean v4.37.0-rc1's `leanexport`; exports byte-deterministic
+across runs). Lean's column is its native source check (`lean FILE`: all 10 files PASS),
+joined on the declarations each module declares and kept distinct from replay of the export;
+for every other record Lean is NOT_RUN/not_in_scope. The full run takes 37 s.
+
+Generated by `python -m rlt_rv.outcome_report evidence/comparative/disagreements.json` — outcome specification: `rlt-rv/verification-outcomes` 1.0.0 (SHA-256 `dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c`)
+
+| Row class | Kind | Records | Definition |
+|---|---|---|---|
+| kernel_disagreement | contradiction | 0 | two engines with genuine verdicts disagree: one closure PASS, another closure FAIL |
+| agree_pass | agreement | 15,383 | every engine with an outcome reports local PASS and closure PASS (at least two engines) |
+| agree_fail | agreement | 23 | every engine with an outcome reports closure FAIL and the same local outcome (at least two engines) |
+| dependency_propagation | agreement | 13 | closure outcomes agree (all PASS or all FAIL) and local outcomes differ |
+| export_failure | export | 78 | an engine reports ERROR with subkind malformed_input or export_incompatibility |
+| execution_error | execution | 3 | an engine reports ERROR with subkind execution_failure or missing_evidence |
+| resource_limitation | resource | 7 | an engine reports TIMEOUT, or UNSUPPORTED with subkind resource_limit, in the cell or its closure |
+| coverage_difference | coverage | 9 | an engine reports UNSUPPORTED (feature or dependency) where another reports PASS or FAIL |
+| not_run | incomplete | 0 | fewer than two engines produced a declaration-level outcome (cell and closure) for the declaration |
+
+Kernel disagreements: **0**
+
+
+| Engine | PASS | FAIL | UNSUPPORTED | TIMEOUT | ERROR | NOT_RUN |
+|---|---|---|---|---|---|---|
+| lean | 268 | 0 | 0 | 0 | 0 | 15,248 |
+| nanoda | 15,411 | 23 | 1 | 0 | 80 | 1 |
+| oxilean | 15,456 | 44 | 16 | 0 | 0 | 0 |
+
+| Entry | Class | Kind | Rows | Example |
+|---|---|---|---|---|
+| U-CtorListLie | export_failure | export | 10 | `Nat`: lean NOT_RUN/not_in_scope, nanoda ERROR/export_incompatibility, oxilean PASS |
+| U-CtorListLie | engine_run | engine run | 1 | nanoda refused: rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must l |
+| U-Nat.add_succ | export_failure | export | 19 | `Nat`: lean NOT_RUN/not_in_scope, nanoda ERROR/export_incompatibility, oxilean PASS |
+| U-Nat.add_succ | engine_run | engine run | 1 | nanoda refused: rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supporte |
+| U-ProjRecIndexed | execution_error | execution | 3 | `ProjRecIndexed.Tagged.val`: lean NOT_RUN/not_in_scope, nanoda ERROR/execution_failure, oxilean PASS |
+| U-RecNameFlat | dependency_propagation | agreement | 1 | `boom`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean FAIL |
+| U-RecNameMixedStyle | dependency_propagation | agreement | 4 | `X`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean FAIL |
+| U-RecNameMixedStyleTruth | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): duplicate declaration 'A.rec' |
+| U-RecRuleJunk | dependency_propagation | agreement | 6 | `val`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean FAIL |
+| U-RecRuleTruth | dependency_propagation | agreement | 1 | `boom`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean FAIL |
+| N-NC09-depends-on-rejected-export | dependency_propagation | agreement | 1 | `KGuardCollision.uses_bad`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean FAIL |
+| N-NC10-fuel-exhaustion-export | resource_limitation | resource | 2 | `ReductionChain.chain_1000._proof_1_1`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/resource_limit |
+| N-NC10-fuel-exhaustion-export | coverage_difference | coverage | 2 | `ReductionChain.chain_1000`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/dependency |
+| N-NC11-depends-on-unsupported-export | resource_limitation | resource | 2 | `ReductionChain.chain_1000._proof_1_1`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/resource_limit |
+| N-NC11-depends-on-unsupported-export | coverage_difference | coverage | 3 | `ReductionChain.chain_1000`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/dependency |
+| N-NC12-deadline-export | resource_limitation | resource | 2 | `ReductionChain.chain_big._proof`: lean NOT_RUN/not_in_scope, nanoda UNSUPPORTED/resource_limit, oxilean UNSUPPORTED/resource_limit |
+| N-NC12-deadline-export | engine_run | engine run | 1 | nanoda aborted: exit -6 after 52 declarations: thread '<unknown>' (11096) has overflowed its stack
+fatal runti |
+| N-NC13-unsafe-export | export_failure | export | 25 | `Eq`: lean NOT_RUN/not_in_scope, nanoda ERROR/export_incompatibility, oxilean PASS |
+| N-NC13-unsafe-export | engine_run | engine run | 1 | nanoda refused: unsafe and partial definitions not supported; found Unsafe |
+| N-NC14-duplicate-declaration-export | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): duplicate declaration 'A.rec' |
+| N-NC16-duplicate-records-export | export_failure | export | 24 | `Eq`: lean NOT_RUN/not_in_scope, nanoda ERROR/export_incompatibility, oxilean PASS |
+| N-NC16-duplicate-records-export | engine_run | engine run | 1 | nanoda refused: Attempted to insert duplicate Expr; not supported by this checker |
+| N-NC15-malformed-export-a-truncated | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): line 643: invalid JSON (Expecting ',' |
+| N-NC15-malformed-export-b-dangling-expr | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): dangling expression index 999999 |
+| N-NC15-malformed-export-c-duplicate-index | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): line 41: malformed or duplicate expre |
+| N-NC15-malformed-export-d-no-meta | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): no meta record (not a lean4export fil |
+| N-NC15-malformed-export-e-format-major | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): unsupported export format version '4. |
+| N-NC15-malformed-export-f-not-json | export_failure | export | 1 | RLT's lean4export reader refuses the file (no record can be identified): line 11: invalid JSON (Expecting valu |
+| R-RLT006BGP212 | resource_limitation | resource | 1 | `BGP212.Challenge.h45_omits_below_213._proof_1_1`: lean NOT_RUN/not_in_scope, nanoda PASS, oxilean UNSUPPORTED/resource_limit |
+| R-RLT006BGP212 | coverage_difference | coverage | 4 | `BGP212.Challenge.h45_omits_below_213`: lean PASS, nanoda PASS, oxilean UNSUPPORTED/dependency |
+
+### Disagreement register (all entries in `evidence/comparative/disagreements.json`)
+
+**No kernel disagreement** on any of the 15,516 records. Every other difference is classed:
 
 | # | Where | Class | Finding |
 |---|---|---|---|
-| R1 | ProjRecIndexed `Tagged.val`, `Tagged.tag` | execution_error | Nanoda panics (`Option::unwrap()` on `None`, `tc.rs:499`, `get_structure(…).unwrap()`) on a projection out of an *indexed* one-constructor family. Lean's kernel accepts these (upstream fixture provenance); OxiLean verifies them. Root cause: a missing feature in Nanoda surfaced as a panic. `proj_mk` follows as dependency propagation. |
-| R2 | RecRuleJunk, RecRuleTruth, RecNameFlat, RecNameMixedStyle, NC09 (13 records) | dependency_propagation | OxiLean refuses dependents of a rejected declaration itself; Nanoda checks each declaration against the full exported environment and verifies them locally. Closure verdicts agree on every one. With the junk recursor installed, Nanoda even rejects the honest `honest_val_is_t` and accepts `bad_val_is_f` locally — closure evaluation is what makes Nanoda's verdicts sound to use. |
-| R3 | Nat.add_succ (19) | export_compatibility | Nanoda requires format ≥ 3.1.0; this upstream fixture is lean4export 3.0.0 (OxiLean reads both). |
-| R4 | CtorListLie (10) | export_compatibility | Nanoda refuses the hand-edited bundle at load (whole file); OxiLean rejects the three bundles and their dependents record by record. Same conclusion, different granularity. |
-| R5 | NC13 (25) | export_compatibility | Nanoda refuses any file with an unsafe definition; OxiLean rejects the safe declaration that uses it. |
-| R6 | NC16 (24) | export_compatibility | Nanoda refuses structurally duplicate records ("not supported by this checker"); OxiLean accepts them. lean4export hash-conses, so real exports never contain them. (An earlier version of the control generator produced such records by accident; it now hash-conses every appended record.) |
-| R7 | RecNameMixedStyleTruth, NC14, NC15a–f | export_compatibility | RLT's reader refuses the file (duplicate declaration name; malformed input). OxiLean exits 2 on NC15 and processes NC14. |
-| R8 | NC10, NC11 (9) | resource_limit | OxiLean's fuel budget (2^12) ends `_proof_1_1`; Nanoda (no fuel) verifies. |
-| R9 | NC12 (38) | resource_limit | Nanoda overflows its 512 MiB stack on chain 4,000,000,000 (abort after 52 declarations); OxiLean's 2 s deadline yields unsupported. |
-| R10 | NC12 report text | observation | OxiLean reports a deadline expiry with the fuel reason text ("per-declaration clone-fuel budget"); this is documented (`engine.rs`: an over-time declaration "is degraded like a fuel-exhausted one"). The verdict is the safe `unsupported`; the report cannot tell deadline from fuel apart. |
-| R11 | NC12 without a deadline | observation | With `--decl-fuel 2^62 --decl-timeout none`, `oxilean-verify` grew to 5.5 GB in 62 s and was killed by the OOM killer. The adapter's address-space limit contains it (NC12b). Default fuel (2^24) ends the same declaration at once. |
+| R1 | RLT006BGP212 (`h45_omits_below_213._proof_1_1`; 4 dependents incl. `lemma_12_1_bgp212`) | resource_limitation; coverage_difference | OxiLean's default fuel (2^24) ends the kernel `decide` proof of H₄₅'s small-prime omissions (UNSUPPORTED/resource_limit); Lean (native) and Nanoda PASS. With OxiLean's `corpus` preset (2^26) or 2^30, all 1,630 records verify in 3 s (observation outside the registered run). |
+| R2 | ProjRecIndexed `Tagged.val`, `Tagged.tag` (+ `proj_mk`) | execution_error | Nanoda panics (`Option::unwrap()` on `None`, `tc.rs:499`, `get_structure(…).unwrap()`) on a projection out of an *indexed* one-constructor family; Lean's kernel accepts these (fixture provenance) and OxiLean PASSes. A missing Nanoda feature surfacing as a panic. |
+| R3 | RecRuleJunk, RecRuleTruth, RecNameFlat, RecNameMixedStyle, NC09 (13) | dependency_propagation | OxiLean FAILs dependents of a rejected declaration itself; Nanoda checks each against the full exported environment (local PASS); closure outcomes agree (FAIL). With the junk recursor installed Nanoda even FAILs the honest `honest_val_is_t` and PASSes `bad_val_is_f` locally: closure evaluation is what makes its verdicts usable. |
+| R4 | Nat.add_succ (19) | export_failure | Nanoda refuses format 3.0.0 (needs ≥ 3.1.0); OxiLean reads both. |
+| R5 | CtorListLie (10) | export_failure | Nanoda refuses the hand-edited bundle at load; OxiLean FAILs the three bundles and their dependents record by record. |
+| R6 | NC13 (25) | export_failure | Nanoda refuses any file with an unsafe definition; OxiLean FAILs the safe declaration that uses it. |
+| R7 | NC16 (24) | export_failure | Nanoda refuses structurally duplicate records; OxiLean accepts them. lean4export hash-conses, so real exports hold none. |
+| R8 | RecNameMixedStyleTruth, NC14, NC15a–f | export_failure | RLT's reader refuses the file (duplicate declaration name; malformed input): no record can be identified. |
+| R9 | NC10, NC11 | resource_limitation; coverage_difference | OxiLean's registered fuel (2^12) ends `_proof_1_1` (resource_limit) and its dependents (dependency); Nanoda PASSes. |
+| R10 | NC12 (chain 4,000,000,000) | resource_limitation | OxiLean's 2 s deadline → UNSUPPORTED/resource_limit; Nanoda overflows its 512 MiB stack on the same record (UNSUPPORTED/resource_limit; the records it checked before keep their PASS). |
+| R11 | NC12 report text | observation | OxiLean reports a deadline expiry with the fuel reason text ("per-declaration clone-fuel budget"), as documented in `engine.rs`; the verdict is the safe `unsupported`. |
+| R12 | NC12 without a deadline | observation | With `--decl-fuel 2^62 --decl-timeout none` `oxilean-verify` grew to 5.5 GB in 62 s (OOM-killed); the adapter's address-space limit contains it (NC12b). |
 
-No verified-versus-rejected contradiction remains between the engines on any record of the corpus.
+### Init
 
-### Lean
-
-Native Lean source checking (elaboration + kernel on a `.lean` file) and replay of exported
-declarations are kept distinct: the matrix's `lean_native` column marks records declared by a
-module whose source Lean accepted; it never stands in for an engine's replay verdict.
-
-*Lean section: see "C2. RLT Lean replay artifacts" below.*
+`lean/init_replay.sh`: Lean v4.37.0-rc1's `leanexport --export-mdata Init` (every safe constant;
+372 MB) replayed with `--limits corpus`: **61,002 verified · 0 unsupported · 0 rejected**, exit 0,
+109 s, 963 MiB. Upstream documents 67,292 · 0 · 0 for its export written through
+`tools/lean-library-dump` (a different constant selection and counting). Status: **partially
+reproduced** — the zero-unsupported, zero-rejected outcome reproduces; the count differs with the
+export's selection (`evidence/lean/init-replay-summary.json`).
 
 The 59,710 upstream mutation comparisons are a separate reproduction obligation and are not
-claimed; the bounded negative-control subset here (B1, B2, and the four planted mutations of
-the replay gate, environment-gated) is the starting point.
+claimed; the bounded negative-control subset (B1, B2, and the four planted mutations of the
+replay gate, environment-gated) is the starting point.
 
 ## D. RLT-RV backend
 
@@ -148,9 +237,11 @@ by challenge — OxiLean `--compare` and RLT's digests must agree — or by a re
 statement-closure digest, RLT-computed dependency closure, axiom policy, fuel/deadline/
 wall-time/address-space limits, typed per-declaration outcomes, deterministic report digest,
 strict schema with completeness and consistency checks), and an `oxilean` rlt-rv engine whose
-PASS requires `VERIFIED_PASS`. Regression tests: `tests/test_oxilean_backend.py` (24 tests; 22
-run without OxiLean via a stub that replays genuine captured reports, 2 live). The RLT
-mathematical kernel is untouched.
+PASS requires `VERIFIED_PASS`. Each adapter report records the outcome specification's identity
+and gives every declaration its common outcome beside the typed one. Regression tests:
+`tests/test_oxilean_backend.py` (27 tests; 25 run without OxiLean via a stub that replays genuine
+captured reports, 2 live) and `tests/test_outcome_spec.py` (14). The RLT mathematical kernel is
+untouched.
 
 ## E. SDK integration
 
@@ -162,7 +253,7 @@ declaration-level comparison. SDK tests: `sdk/tests/test_lean_backends.py` (9; 6
 OxiLean). Without OxiLean the SDK installs and verifies as before: `test_sdk.py` 16 tests OK
 (4 skipped) on both the baseline and the branch.
 
-rlt-rv full suite: baseline `dc99754` 128 tests, branch 152 tests; the single failure is the
+rlt-rv full suite: baseline `dc99754` 128 tests, branch 169 tests; the single failure is the
 same on both — `test_replay` step 8/8 (RV-004 isolated execution), where this container's
 sandbox probe reports isolation unavailable. The VPS, where isolation works, is the place to
 confirm it.
@@ -172,8 +263,10 @@ confirm it.
 | Deliverable | Where |
 |---|---|
 | Baseline and negative-control results | `evidence/build-provenance.json`, `tests.json`, `gates.txt`, `logs/`, `controls.json`, `controls-results.json`, `reports/` |
-| Comparative verification matrix | `evidence/comparative/matrix.json`, `matrix.tsv` |
-| Complete disagreement register | `evidence/comparative/disagreements.json` (154 entries) and the table above |
+| Registered vocabulary | rlt-rv `spec/verification-outcomes.json` 1.0.0 (frozen copy `evidence/spec/`), study registration `registry/outcomes.json`; exploratory runs in `evidence/exploratory/` |
+| Comparative verification matrix | `evidence/comparative/matrix.json`, `matrix.tsv`, `summary.json`, `report.md` (generated); first registered run `evidence/comparative-r1/` |
+| Complete disagreement register | `evidence/comparative/disagreements.json` and the table above |
+| Lean records | `evidence/lean/` (selection, native checks, export and Init resources, Init summary) |
 | Adapter implementation and regression tests | rlt-rv `rlt-oxi-001`: `src/rlt_rv/backends/`, `tests/test_oxilean_backend.py`, `sdk/…/lean_*.py`, `sdk/tests/test_lean_backends.py` |
 | Resource consumption records | `evidence/resources/`, `comparative/resources.json`, `resources` in every adapter report |
 | Machine-readable provenance | `evidence/provenance.json` |
@@ -199,7 +292,12 @@ plus the demo. `replay-summary.json` lists every step.
 * **Replay gate.** The asserting `replay_gate` (and its four planted mutations) needs upstream's
   `tools/lean-library-dump` pipeline; it is registered as environment-gated.
 * **Lean toolchain skew.** RLT registers its Lean files for v4.34.0-rc2; the Lean stage uses
-  v4.37.0-rc1, the toolchain of OxiLean's pinned exporter.
+  v4.37.0-rc1, the toolchain of OxiLean's pinned exporter (all 10 files check under it).
+* **Lean's column is native source checking.** Lean replay of the exported NDJSON (e.g. with the
+  bundled `leanchecker`, which reads `.olean` files) is not attempted; for records outside the
+  checked modules Lean is NOT_RUN.
+* **Init count.** 61,002 vs upstream's documented 67,292 (different export selection); zero
+  unsupported and zero rejected reproduce.
 * **Nanoda harness semantics.** Each declaration is checked against the environment of all
   exported declarations (as `nanoda_bin` does); RLT supplies the closure. Rust standard-library
   panics are classed as internal errors, nanoda's own assertions as rejections.
@@ -213,4 +311,22 @@ plus the demo. `replay-summary.json` lists every step.
 
 ## Qualification
 
-*See the closing section.*
+**OxiLean qualifies as a candidate backend** for RLT-RV and the RLT SDK, optional and held to
+account by the adapter:
+
+* its three-bucket report is precise enough to be checked completely: one verdict per record in
+  file order, matching RLT's independent reading of every one of 58 exports;
+* it reproduces every documented upstream split (23/23), catches every registered invalid proof,
+  and `--compare` establishes statement correspondence and dependency closure in agreement with
+  RLT's own digests on every control;
+* across 15,516 records it never contradicts Lean or Nanoda; its differences are its fuel limits
+  (default 2^24 is short for H₄₅'s `decide` proof; `corpus` suffices) and stricter export
+  handling, all classed;
+* the adapter turns its exit-0 cases (unsupported, admitted proofs, foreign axioms, missing
+  statements) into explicit UNRESOLVED / NOT_ESTABLISHED, and refuses every damaged report.
+
+Conditions of use: run it through the adapter, never on exit status; register a statement
+(challenge or digest) for every target; set a per-declaration deadline and the adapter's memory
+limit; choose fuel per corpus (`corpus` preset for kernel-evaluation proofs); and keep an
+independent engine (Nanoda, Lean) in the comparative layer, which is the check on the adapter's
+trust boundary. Promotion beyond candidate awaits the independent VPS replay.

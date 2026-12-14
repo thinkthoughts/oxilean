@@ -1,0 +1,17 @@
+{
+ "argv": [
+  "/home/claude/work/baseline/oxilean-verify",
+  "--no-color",
+  "--quiet",
+  "--limits",
+  "corpus",
+  "--json",
+  "/home/claude/work/init/init-replay.json",
+  "/home/claude/work/init/Init.ndjson"
+ ],
+ "exit_code": 0,
+ "wall_s": 108.529,
+ "user_s": 106.729,
+ "sys_s": 1.159,
+ "max_rss_kib": 986324
+}

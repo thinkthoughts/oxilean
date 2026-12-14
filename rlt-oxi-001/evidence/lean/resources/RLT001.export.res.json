@@ -1,0 +1,23 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "RLT001",
+  "--",
+  "RLT001.T1",
+  "RLT001.T1_steps",
+  "RLT001.T2_claim_false",
+  "RLT001.T3_statement_true",
+  "RLT001.T4",
+  "RLT001.T5a",
+  "RLT001.T5b_unconditional_false",
+  "RLT001.T5c",
+  "RLT001.T5d_unconditional_false",
+  "RLT001.math29_pairing",
+  "RLT001.math5_count"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.469,
+ "user_s": 0.222,
+ "sys_s": 0.242,
+ "max_rss_kib": 813328
+}

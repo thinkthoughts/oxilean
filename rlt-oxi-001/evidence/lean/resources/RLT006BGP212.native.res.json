@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/lean",
+  "/home/claude/work/rltlean2/build/RLT006BGP212.lean"
+ ],
+ "exit_code": 0,
+ "wall_s": 3.424,
+ "user_s": 3.363,
+ "sys_s": 0.164,
+ "max_rss_kib": 867268
+}

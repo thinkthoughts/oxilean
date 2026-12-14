@@ -38,7 +38,12 @@
    "wall_timeout_s": 600
   }
  },
- "report_sha256": "b70035b91d2736488e97ade9bedd3b4c16a315202f830dba1e5791241394829d",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "report_sha256": "70ea793ac722d2bd5be5d5bc1207cfa6722e6e1f1c063f861bdb71df2943edbc",
  "request_sha256": "2fd63888457e629756ef61d2bac4261a449271b636c623d35954c25d9207f4ef",
  "requirements": {
   "backend_execution": {
@@ -82,9 +87,9 @@
    "stack_size_mib": 512,
    "wall_timeout_s": 600
   },
-  "max_rss_kib_children": 21912,
+  "max_rss_kib_children": 22044,
   "timed_out": false,
-  "wall_s": 0.008
+  "wall_s": 0.005
  },
  "targets": {
   "simple_add_typo": {

@@ -1,0 +1,26 @@
+{
+ "argv": [
+  "/home/claude/ext/lean4/build/release/stage1/bin/leanexport",
+  "Generated",
+  "--",
+  "RLTGenerated.M1_comm_instance",
+  "RLTGenerated.M1_conditional",
+  "RLTGenerated.M1_six_five",
+  "RLTGenerated.M1_thirty",
+  "RLTGenerated.M1_two_three",
+  "RLTGenerated.M1_zero",
+  "RLTGenerated.R_math29_pairing",
+  "RLTGenerated.R_math5_count",
+  "RLTGenerated.T1_math5_pairing",
+  "RLTGenerated.T4_math0_pairing",
+  "RLTGenerated.T5a_math0_fiction_conditional",
+  "RLTGenerated.T5c_composition_conditional",
+  "RLTGenerated.T6_one_plus_one",
+  "RLTGenerated.T7_one_plus_two"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.604,
+ "user_s": 0.358,
+ "sys_s": 0.243,
+ "max_rss_kib": 815508
+}
