@@ -9,12 +9,13 @@
   ]
  },
  "rlt_rv_branch": {
-  "commit": "bed8f4335e4bbd95603f865224b0bc66dcfa3f6f",
   "ran": 169,
   "result": "FAILED (failures=1, skipped=27)",
   "failures": [
    "test_clean_tree_passes (tests.test_replay.ReplayPropagation.test_clean_tree_passes)"
-  ]
+  ],
+  "commit_tested": "bed8f4335e4bbd95603f865224b0bc66dcfa3f6f",
+  "note": "full suite run at bed8f43; d21905c changes only the SDK's provenance precedence (SDK tests rerun: 25 OK, both with and without OxiLean)"
  },
  "baseline_failure_cause": "tests.test_replay step 8/8 (RLT-RV-004 isolated execution) exits 2 instead of 3 in this container: rlt_rv.compare.sandbox.probe reports IsolationUnavailable as root here; identical on the unmodified baseline; the 152 regression tests inside the nested replay pass",
  "sdk_test_sdk_py_baseline_dc99754": "Ran 16 tests, OK (skipped=4)",

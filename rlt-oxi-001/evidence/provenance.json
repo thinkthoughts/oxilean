@@ -95,7 +95,7 @@
   "resources/tests-oxilean-export.res.json": "07344e1007f051a959a317ee6eb86471d202b301072bb7421a4651f40f1b93e8",
   "resources/tests-oxilean-kernel.res.json": "3f3aab83af6657f5a6c451af82e6b4ec183cce3f62711aca8c59fc78d2e4ee4c",
   "resources/tests-oxilean-verify.res.json": "ea7d33aa8190053cb5c83eca02f5056d32142d80ec6f647dd66b81efabbdc33b",
-  "rlt-rv-tests.json": "a7fb0416476f99d81694b08f5a051a840593cdbcaf8c4ca9b48fbf07131ffd81",
+  "rlt-rv-tests.json": "e61a1256a22c5cbea2fc018f450787c83e4c5df864cb861e2b34734906a948a4",
   "spec/verification-outcomes-1.0.0.json": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
   "tests.json": "916e46e2e01ec47b72cc4c8ba81fa114f326ecddbc37719ff7757888fd63cd4e"
  },
@@ -171,7 +171,7 @@
   "rlt-rv": {
    "base": "rlt-sdk-001 @ dc997548d93013376939a6ce8a2f42f8f5f94557",
    "branch": "rlt-oxi-001",
-   "commit": "bed8f4335e4bbd95603f865224b0bc66dcfa3f6f",
+   "commit": "d21905cbce43cba95ba9380fc659d448f199d8f5",
    "repository": "https://github.com/thinkthoughts/rlt-rv"
   }
  },

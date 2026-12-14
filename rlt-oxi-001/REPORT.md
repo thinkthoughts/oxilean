@@ -16,7 +16,7 @@ were; no upstream PR, package publication or release tag.
 | Toolchain | rustc 1.97.0 (2d8144b78 2026-07-07), cargo 1.97.0, Linux x86_64 |
 | `oxilean-verify` release executable | SHA-256 `f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0` (path-remapped build; identical with and without remapping here) |
 | Exporter pin reported by the binary | lean4export `0b77e12952ad39077d80d8bd6b66d601f225c321` (Lean v4.37.0-rc1 `bin/leanexport`), NDJSON 3.1.0 |
-| RLT-RV / SDK | thinkthoughts/rlt-rv `rlt-oxi-001` @ `bed8f4335e4bbd95603f865224b0bc66dcfa3f6f`, from `rlt-sdk-001` @ `dc997548d93013376939a6ce8a2f42f8f5f94557` |
+| RLT-RV / SDK | thinkthoughts/rlt-rv `rlt-oxi-001` @ `d21905cbce43cba95ba9380fc659d448f199d8f5`, from `rlt-sdk-001` @ `dc997548d93013376939a6ce8a2f42f8f5f94557` |
 | Outcome specification | `rlt-rv/verification-outcomes` 1.0.0 (rlt-rv `spec/verification-outcomes.json`), SHA-256 `dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c`; study registration `registry/outcomes.json` @ `f0a3e76f` |
 | RLT pins (all preserved) | RV-003 formalization kernel `58f1d40b…`; RV-004 audit engine `5b89f97a…`; RLT-SDK-001 installed executable `06763c72…` |
 | Nanoda | ammkrn/nanoda_lib `7aa17cf6d5aca6a298db935f5a317076db2d1e25` (0.4.33) through `harness/nanoda-perdecl` |
