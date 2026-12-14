@@ -1,0 +1,87 @@
+{
+ "assessment": "INVALID",
+ "backend": "oxilean-verify",
+ "declarations": {},
+ "disagreements": [
+  {
+   "backend": "exit 1",
+   "kind": "input_acceptance",
+   "rlt": "RLT reader: duplicate declaration 'A.rec'"
+  }
+ ],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC14-duplicate-declaration",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "57c1bfcb8890defd322c22601610b3c5a3b4f14091c4002c427a5c25c440e7bb",
+ "request_sha256": "c2e5981c853c4fa1b3c0ccc0b07dd8f2baf84bf1c0c1a85571461619d683437f",
+ "requirements": {
+  "backend_execution": {
+   "detail": "backend accepted an input RLT refuses (exit 1)",
+   "failure_class": "export_compatibility",
+   "status": "FAILED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "RLT reader: duplicate declaration 'A.rec'",
+   "status": "FAILED"
+  }
+ },
+ "resources": {
+  "exit_code": 1,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 334064,
+  "timed_out": false,
+  "wall_s": 0.008
+ },
+ "targets": {}
+}

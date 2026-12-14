@@ -1,0 +1,2709 @@
+{
+ "classes": {
+  "agree_rejected": 23,
+  "agree_verified": 3328,
+  "dependency_propagation": 14,
+  "execution_error": 2,
+  "export_compatibility": 78,
+  "resource_limit": 47
+ },
+ "corpus_sha256": "e80e011dce6b3bdf771efd8ea00b59e89fce83889800a9b2b22a90d3f9239091",
+ "engines": [
+  "nanoda",
+  "oxilean"
+ ],
+ "entries": 48,
+ "format": "rlt-oxi-001/comparative/1",
+ "records": 3492,
+ "register": [
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Nat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "InvalidInductive(\"constructor 'CtorListLie.Two.nil' is not listed by inductive 'CtorListLie.Two'\")",
+     "local": "rejected",
+     "outcome": "REJECTED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "CtorListLie.Two"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'CtorListLie.Two'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "lean_native": null,
+   "record": "CtorListLie.two_proj"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Eq"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'CtorListLie.Two'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "CtorListLie.two_eta"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "InvalidInductive(\"constructor 'CtorListLie.L2.nil' is not listed by inductive 'CtorListLie.L2'\")",
+     "local": "rejected",
+     "outcome": "REJECTED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "CtorListLie.L2"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'CtorListLie.L2'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "lean_native": null,
+   "record": "CtorListLie.l2_proj"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Bool"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "InvalidInductive(\"constructor 'CtorListLie.TI.b' is not listed by inductive 'CtorListLie.TI'\")",
+     "local": "rejected",
+     "outcome": "REJECTED"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "CtorListLie.TI"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'CtorListLie.TI'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-CtorListLie",
+   "kind": "def",
+   "lean_native": null,
+   "record": "CtorListLie.ti_proj"
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "nanoda refused: rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+   "engines": {},
+   "entry": "U-CtorListLie",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Nat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Eq"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "outParam"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "HAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "HAdd.hAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Add.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instHAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PUnit"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PProd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.below"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.casesOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add.match_1"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instAddNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "def",
+   "lean_native": null,
+   "record": "rfl"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-Nat.add_succ",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "Nat.add_succ"
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "nanoda refused: rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+   "engines": {},
+   "entry": "U-Nat.add_succ",
+   "record": null
+  },
+  {
+   "class": "execution_error",
+   "engines": {
+    "nanoda": {
+     "closure": "unresolved",
+     "detail": "ProjRecIndexed.Tagged.val: internal panic 'called `Option::unwrap()` on a `None` value' at /root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+     "local": "error",
+     "outcome": "EXECUTION_ERROR"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "def",
+   "lean_native": null,
+   "record": "ProjRecIndexed.Tagged.val"
+  },
+  {
+   "class": "execution_error",
+   "engines": {
+    "nanoda": {
+     "closure": "unresolved",
+     "detail": "ProjRecIndexed.Tagged.tag: internal panic 'called `Option::unwrap()` on a `None` value' at /root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+     "local": "error",
+     "outcome": "EXECUTION_ERROR"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "def",
+   "lean_native": null,
+   "record": "ProjRecIndexed.Tagged.tag"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "unresolved",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "U-ProjRecIndexed",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ProjRecIndexed.proj_mk"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'bad_f_eq_t'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecNameFlat",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "boom"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'C.rec'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "def",
+   "lean_native": null,
+   "record": "X"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'X'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "get_X_is_f"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'X'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "bad_f_eq_t"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'bad_f_eq_t'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecNameMixedStyle",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "boom"
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: duplicate declaration 'A.rec'",
+   "engines": {},
+   "entry": "U-RecNameMixedStyleTruth",
+   "record": null
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'T'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "def",
+   "lean_native": null,
+   "record": "val"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'T'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "def",
+   "lean_native": null,
+   "record": "fst"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'T'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "val_eq"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'val'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "bad_val_is_f"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'val_eq'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "bad_f_eq_t"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'bad_f_eq_t'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleJunk",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "boom"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'bad_f_eq_t'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "U-RecRuleTruth",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "boom"
+  },
+  {
+   "class": "dependency_propagation",
+   "engines": {
+    "nanoda": {
+     "closure": "rejected",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "depends on rejected declaration 'KGuardCollision.bad'",
+     "local": "rejected",
+     "outcome": "REJECTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC09-depends-on-rejected-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "KGuardCollision.uses_bad"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+     "local": "unsupported",
+     "outcome": "RESOURCE_LIMIT"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+     "local": "unsupported",
+     "outcome": "RESOURCE_LIMIT"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC10-fuel-exhaustion-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+     "local": "unsupported",
+     "outcome": "RESOURCE_LIMIT"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+     "local": "unsupported",
+     "outcome": "RESOURCE_LIMIT"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC11-depends-on-unsupported-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.uses_chain"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Eq"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Bool"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Nat"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "ReductionChain.chain"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "OfNat"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "OfNat.ofNat"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instOfNatNat"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "False"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Not"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Decidable"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Decidable.casesOn"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Decidable.decide"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "_private.Init.Prelude.0.of_decide_eq_true.match_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "absurd"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Bool.casesOn"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "_private.Init.Prelude.0.ne_true_of_eq_false.match_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Bool.noConfusionType"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Eq.ndrec"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Bool.noConfusion"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ne_true_of_eq_false"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "_private.Init.Prelude.0.decide_eq_false.match_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "rfl"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "decide_eq_false"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "of_decide_eq_true"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "DecidableEq"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PUnit"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Unit"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Unit.unit"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Bool.decEq.match_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Bool.decEq"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instDecidableEqBool"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "id"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_1000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000._proof_1_1"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_20000"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+     "local": "unsupported",
+     "outcome": "RESOURCE_LIMIT"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_big._proof"
+  },
+  {
+   "class": "resource_limit",
+   "engines": {
+    "nanoda": {
+     "closure": "resource_limit",
+     "local": "resource_limit"
+    },
+    "oxilean": {
+     "closure": "unresolved",
+     "detail": "dependency on an unsupported declaration",
+     "local": "unsupported",
+     "outcome": "UNSUPPORTED_DEPENDENCY"
+    }
+   },
+   "entry": "N-NC12-deadline-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "ReductionChain.chain_big"
+  },
+  {
+   "class": "resource_limit",
+   "detail": "nanoda resource_limit: exit -6 after 52 declarations: thread '<unknown>' (18753) has overflowed its stack\nfatal runtime error: stack overflow, aborting",
+   "engines": {},
+   "entry": "N-NC12-deadline-export",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Eq"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Nat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "outParam"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "HAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "HAdd.hAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Add.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instHAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PUnit"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PProd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.below"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.casesOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add.match_1"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add._f"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instAddNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "OfNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "OfNat.ofNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instOfNatNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "rfl"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "RLT.unsafeAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "rejected",
+     "detail": "Other(\"invalid declaration 'RLT.safeUsesUnsafe': it uses unsafe declaration 'RLT.unsafeAdd'\")",
+     "local": "rejected",
+     "outcome": "REJECTED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "RLT.safeUsesUnsafe"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC13-unsafe-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "simple_add"
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "nanoda refused: unsafe and partial definitions not supported; found Unsafe",
+   "engines": {},
+   "entry": "N-NC13-unsafe-export",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: duplicate declaration 'A.rec'",
+   "engines": {},
+   "entry": "N-NC14-duplicate-declaration-export",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Eq"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Nat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "outParam"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "HAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "HAdd.hAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "Add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Add.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instHAdd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PUnit"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "PProd"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.below"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn.go"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.brecOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.casesOn"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add.match_1"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add._f"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "Nat.add"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instAddNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "inductive",
+   "lean_native": null,
+   "record": "OfNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "OfNat.ofNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "instOfNatNat"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "rfl"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "def",
+   "lean_native": null,
+   "record": "RLT.natAgain"
+  },
+  {
+   "class": "export_compatibility",
+   "engines": {
+    "nanoda": {
+     "closure": "refused",
+     "local": "refused"
+    },
+    "oxilean": {
+     "closure": "verified",
+     "local": "verified",
+     "outcome": "VERIFIED"
+    }
+   },
+   "entry": "N-NC16-duplicate-records-export",
+   "kind": "thm",
+   "lean_native": null,
+   "record": "simple_add"
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "nanoda refused: Attempted to insert duplicate Expr; not supported by this checker",
+   "engines": {},
+   "entry": "N-NC16-duplicate-records-export",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: line 643: invalid JSON (Expecting ',' delimiter: line 1 column 37 (char 36))",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-a-truncated",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: dangling expression index 999999",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-b-dangling-expr",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: line 41: malformed or duplicate expression record 22",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-c-duplicate-index",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: no meta record (not a lean4export file)",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-d-no-meta",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: unsupported export format version '4.0.0' (major 3 required)",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-e-format-major",
+   "record": null
+  },
+  {
+   "class": "export_compatibility",
+   "detail": "RLT's reader refuses the file: line 11: invalid JSON (Expecting value: line 1 column 1 (char 0))",
+   "engines": {},
+   "entry": "N-NC15-malformed-export-f-not-json",
+   "record": null
+  }
+ ],
+ "register_entries": 154
+}

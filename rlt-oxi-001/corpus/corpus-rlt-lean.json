@@ -1,0 +1,96 @@
+{
+ "entries": [
+  {
+   "id": "R-Generated",
+   "path": "rltlean:Generated.ndjson",
+   "role": "RLT Lean replay artifact lean/Generated.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "dea0e990f3d8ead03ea66435917807983e53db7ab4c7e4d2544f6b2593575c20",
+   "source_sha256": "354e0162005f2890b1721816da8b2b1436a972fb7efed5816eb5a94944d94e90"
+  },
+  {
+   "id": "R-M2Generated",
+   "path": "rltlean:M2Generated.ndjson",
+   "role": "RLT Lean replay artifact lean/M2Generated.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "ab460a82093ba1188e0c71e5980e5fb07a144794e40072a0e836b673b6fddf19",
+   "source_sha256": "39d0bf3abf45b94f43b6d58d85b529f3b5a0ebb9870edc923e839d2860a0e776"
+  },
+  {
+   "id": "R-M3aGenerated",
+   "path": "rltlean:M3aGenerated.ndjson",
+   "role": "RLT Lean replay artifact lean/M3aGenerated.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "19ffc220345d7cf468a72bd94e8438a6c6451e833d2183de5768bbee4a892f09",
+   "source_sha256": "7b55f4913df29a2691bfd82565e9a1b94eb99ae2476d79aa79d83deeb8c2ed84"
+  },
+  {
+   "id": "R-M3dGenerated",
+   "path": "rltlean:M3dGenerated.ndjson",
+   "role": "RLT Lean replay artifact lean/M3dGenerated.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "ccff2ba6aa657bd9274d6eb27de9f186eaf0487495d038bea7c7750e79d9508d",
+   "source_sha256": "2264cb25150313f617d92f86c2e43f478232adb81e5515175ef883caf1f73725"
+  },
+  {
+   "id": "R-ProverDefinitions",
+   "path": "rltlean:ProverDefinitions.ndjson",
+   "role": "RLT Lean replay artifact lean/ProverDefinitions.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "9865897e17856e3b615223103397273ca94fad4a7b2262bdeb713cd5731454aa",
+   "source_sha256": "4a60fa4049d91ae4dbf9a6a826c43cd70905d1b656e8ecfadc2c5dd512275a9f"
+  },
+  {
+   "id": "R-RLT001",
+   "path": "rltlean:RLT001.ndjson",
+   "role": "RLT Lean replay artifact lean/RLT001.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "bf90cf3b890ce78eb0572e8366b300cc1559a09f6809c91d0f2fbfaa01454aab",
+   "source_sha256": "fe9c38866d93187c269bcfde6ec1481155d474f35d8afe93a89e789436a18d0a"
+  },
+  {
+   "id": "R-RLT005Direct",
+   "path": "rltlean:RLT005Direct.ndjson",
+   "role": "RLT Lean replay artifact lean/RLT005Direct.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "7873e41cc1ee9ba4adda31f3df490ee67f9778169907ec3e9a82b639c5c176b8",
+   "source_sha256": "9f45863aabe66f7729c5151328ed0d79614223076f99bbe9ad225d14746dc1e5"
+  },
+  {
+   "id": "R-RLT005Readings",
+   "path": "rltlean:RLT005Readings.ndjson",
+   "role": "RLT Lean replay artifact lean/RLT005Readings.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "a6af16ebef2eef34e69fffbe6ca972a3caca44ab2046c0e3a0eb162788b9a1db",
+   "source_sha256": "68e7b316f5f8a93cdc32ce2f77950df2ae0aac8bf606d207ae0d62dfb0c56261"
+  },
+  {
+   "id": "R-RLT006BGP212",
+   "path": "rltlean:RLT006BGP212.ndjson",
+   "role": "RLT Lean replay artifact lean/RLT006BGP212.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "bcf947d1b5e1cbead2761b03e8e6635aeb35deb371b2cceaa67ce89300ab0522",
+   "source_sha256": "d25c942817b2c924921ab48cf7c59e2b783e34e5e94f6199e21ff5b05a70257b"
+  },
+  {
+   "id": "R-RLT007S3",
+   "path": "rltlean:RLT007S3.ndjson",
+   "role": "RLT Lean replay artifact lean/RLT007S3.lean @ rlt 06763c72, theorems exported with leanexport (Lean v4.37.0-rc1)",
+   "sha256": "e1fdd81fd5f158741344076af63be34f72e7fd0fbcf6b186db7de5fd5e482f3b",
+   "source_sha256": "272301025aeebf6ee86fa318783e9dcf9138cc2f7066d7f67d39671c23ce672e"
+  }
+ ],
+ "format": "rlt-oxi-001/corpus/1",
+ "note": "Root rltlean = output of lean/export_rlt_lean.sh (exports byte-deterministic across runs here). Lean native outcomes join from that run's native.json.",
+ "selection": {
+  "files": [
+   "RLT001.lean",
+   "Generated.lean",
+   "M2Generated.lean",
+   "M3aGenerated.lean",
+   "M3dGenerated.lean",
+   "RLT005Direct.lean",
+   "RLT005Readings.lean",
+   "RLT006BGP212.lean",
+   "RLT007S3.lean",
+   "ProverDefinitions.lean"
+  ],
+  "format": "rlt-oxi-001/lean-selection/1",
+  "lean_used": "v4.37.0-rc1 (0b77e12952ad39077d80d8bd6b66d601f225c321), the toolchain of OxiLean's pinned bundled exporter",
+  "rlt_commit": "06763c72114953a9b1f2251b8e7d993aae9674a6",
+  "rlt_lean_toolchain": "leanprover/lean4:v4.34.0-rc2",
+  "selection_rule": "bounded: the 10 files of that list chosen by size (<= 15 KB) across the milestones RLT-001, M2, M3a, M3d, RLT-005, RLT-006, RLT-007, PROVER-002",
+  "source_list": "scripts/verify.sh lean_files at the SDK pin (24 files RLT checks natively with Lean)"
+ }
+}

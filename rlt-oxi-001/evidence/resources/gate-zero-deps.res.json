@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "bash",
+  "scripts/gate-zero-deps.sh",
+  "oxilean-kernel",
+  "oxilean-export",
+  "oxilean-verify"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.656,
+ "user_s": 0.212,
+ "sys_s": 0.122,
+ "max_rss_kib": 54092
+}

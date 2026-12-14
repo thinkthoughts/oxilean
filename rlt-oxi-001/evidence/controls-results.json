@@ -1,0 +1,1675 @@
+{
+ "controls": [
+  {
+   "adapter": {
+    "assessment": "NOT_ESTABLISHED",
+    "disagreements": [],
+    "failed": [
+     "statement_correspondence"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "7e0cb4c295fe1d774940c7c7b9105bf696bdf22923016e2cd262e95c06ba0cca",
+    "resources": {
+     "exit_code": 3,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21212,
+     "timed_out": false,
+     "wall_s": 0.02
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": false,
+    "compare_exit": 3,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "23 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 23,
+     "wall_ms": 2
+    },
+    "wall_s": 0.013
+   },
+   "id": "NC01-wrong-statement",
+   "obligation": "B: valid proof of the wrong statement",
+   "title": "valid proof of the wrong statement"
+  },
+  {
+   "adapter": {
+    "assessment": "VERIFIED_PASS",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "9423e071d7e073a574ae2ed350f2ef61a0db52a59904eded7428103fc6165ff1",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.012
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": true,
+    "compare_exit": 0,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "23 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 23,
+     "wall_ms": 2
+    },
+    "wall_s": 0.007
+   },
+   "id": "NC02-matching-challenge",
+   "obligation": "B: positive control for NC01/NC03",
+   "title": "positive control: honest proof of the challenge statement"
+  },
+  {
+   "adapter": {
+    "assessment": "NOT_ESTABLISHED",
+    "disagreements": [],
+    "failed": [
+     "statement_correspondence"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "8e0c11c6d4e30011bd24313a9a6e30a4bf045072623dcc8b754dbced808b53b9",
+    "resources": {
+     "exit_code": 3,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.024
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": false,
+    "compare_exit": 3,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "23 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 23,
+     "wall_ms": 2
+    },
+    "wall_s": 0.01
+   },
+   "id": "NC03-redefined-dependency",
+   "obligation": "B: valid proof of the wrong statement (definition level); C: statement correspondence",
+   "title": "same statement text, different meaning (a redefined dependency)"
+  },
+  {
+   "adapter": {
+    "assessment": "PROOF_REJECTED",
+    "disagreements": [],
+    "failed": [
+     "target_verified"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "82094000dbba8ec88a09007259643924384efc98b94d3054b441847497624c5f",
+    "resources": {
+     "exit_code": 1,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.017
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 1,
+    "ok": true,
+    "problems": [],
+    "rejected": [
+     "simple_add"
+    ],
+    "stderr_tail": "22 verified \u00b7 0 unsupported \u00b7 1 rejected",
+    "totals": {
+     "rejected": 1,
+     "unsupported": 0,
+     "verified": 22,
+     "wall_ms": 2
+    },
+    "wall_s": 0.005
+   },
+   "id": "NC04-invalid-proof-term",
+   "obligation": "B: invalid proof term; proof rejection is distinct from mathematical refutation",
+   "title": "invalid proof term for a true statement"
+  },
+  {
+   "adapter": {
+    "assessment": "NOT_ESTABLISHED",
+    "disagreements": [],
+    "failed": [
+     "axiom_policy"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "882bca9ffa767d5d10d50b6f096f031ce7931e0204facdba0024c1ce633c4544",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.012
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "24 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 24,
+     "wall_ms": 2
+    },
+    "wall_s": 0.009
+   },
+   "id": "NC05-admitted-proof",
+   "obligation": "B: unexpected axioms, admitted proofs",
+   "title": "admitted proof (sorryAx)"
+  },
+  {
+   "adapter": {
+    "assessment": "NOT_ESTABLISHED",
+    "disagreements": [],
+    "failed": [
+     "axiom_policy"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "bd5526a17e1e89f8b2ac37ce10958a197e64c9511a102f9020abb828c700c5c3",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.018
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "24 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 24,
+     "wall_ms": 2
+    },
+    "wall_s": 0.004
+   },
+   "id": "NC06-unexpected-axiom",
+   "obligation": "B: unexpected axioms",
+   "title": "proof by an undeclared-in-policy axiom"
+  },
+  {
+   "adapter": {
+    "assessment": "NOT_ESTABLISHED",
+    "disagreements": [],
+    "failed": [
+     "target_present"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "b70035b91d2736488e97ade9bedd3b4c16a315202f830dba1e5791241394829d",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 21912,
+     "timed_out": false,
+     "wall_s": 0.008
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "23 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 23,
+     "wall_ms": 2
+    },
+    "wall_s": 0.005
+   },
+   "id": "NC07-missing-target",
+   "obligation": "B: missing target declaration",
+   "title": "requested target absent from the export"
+  },
+  {
+   "adapter": {
+    "assessment": "PROOF_REJECTED",
+    "disagreements": [],
+    "failed": [
+     "dependency_closure",
+     "target_verified"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "c93de1ccf636d5748ea9d5291608b226a491129cdc1fa77227c54875db2a8469",
+    "resources": {
+     "exit_code": 1,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 22040,
+     "timed_out": false,
+     "wall_s": 0.017
+    },
+    "unresolved": [
+     "axiom_policy",
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 1,
+    "ok": true,
+    "problems": [],
+    "rejected": [
+     "simple_add"
+    ],
+    "stderr_tail": "21 verified \u00b7 0 unsupported \u00b7 1 rejected",
+    "totals": {
+     "rejected": 1,
+     "unsupported": 0,
+     "verified": 21,
+     "wall_ms": 2
+    },
+    "wall_s": 0.007
+   },
+   "id": "NC08-missing-dependency",
+   "obligation": "B: dependency on a missing declaration; D: dependency closure",
+   "title": "a declaration the target depends on is absent"
+  },
+  {
+   "adapter": {
+    "assessment": "PROOF_REJECTED",
+    "disagreements": [],
+    "failed": [
+     "dependency_closure",
+     "target_verified"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "9f8648432b76c0793caa0797882c534bc0867a49f2964c147ac2fe9b55eb5a81",
+    "resources": {
+     "exit_code": 1,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 22040,
+     "timed_out": false,
+     "wall_s": 0.008
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 1,
+    "ok": true,
+    "problems": [],
+    "rejected": [
+     "KGuardCollision.bad",
+     "KGuardCollision.uses_bad"
+    ],
+    "stderr_tail": "3 verified \u00b7 0 unsupported \u00b7 2 rejected",
+    "totals": {
+     "rejected": 2,
+     "unsupported": 0,
+     "verified": 3,
+     "wall_ms": 1
+    },
+    "wall_s": 0.006
+   },
+   "id": "NC09-depends-on-rejected",
+   "obligation": "B: dependency on a rejected declaration",
+   "title": "a well-typed theorem whose only dependency is rejected"
+  },
+  {
+   "adapter": {
+    "assessment": "UNRESOLVED",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "88b264e3652cf2de3304bb43c40167c7cabf756f597ea0c2c0622d0cf7fd7aff",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^12",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 22040,
+     "timed_out": false,
+     "wall_s": 0.016
+    },
+    "unresolved": [
+     "dependency_closure",
+     "statement_correspondence",
+     "target_verified"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "32 verified \u00b7 4 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 4,
+     "verified": 32,
+     "wall_ms": 3
+    },
+    "wall_s": 0.012
+   },
+   "id": "NC10-fuel-exhaustion",
+   "obligation": "B: fuel exhaustion; unsupported with exit 0",
+   "title": "per-declaration fuel exhausted"
+  },
+  {
+   "adapter": {
+    "assessment": "UNRESOLVED",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "aa4b58eee072a3a2109622724bdc15e1f07d79aae44058cedd785f6328248545",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^12",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 22168,
+     "timed_out": false,
+     "wall_s": 0.018
+    },
+    "unresolved": [
+     "dependency_closure",
+     "statement_correspondence",
+     "target_verified"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "32 verified \u00b7 5 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 5,
+     "verified": 32,
+     "wall_ms": 3
+    },
+    "wall_s": 0.008
+   },
+   "id": "NC11-depends-on-unsupported",
+   "obligation": "B: dependency on an unsupported declaration",
+   "title": "a theorem whose dependency runs out of fuel"
+  },
+  {
+   "adapter": {
+    "assessment": "UNRESOLVED",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "c37fb448a243e382ae1dc4cdf28c57776b2b78d41229bee157ae85ca0c79f9e3",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^62",
+      "decl_timeout_s": 2,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 120
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 2.612
+    },
+    "unresolved": [
+     "dependency_closure",
+     "statement_correspondence",
+     "target_verified"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "36 verified \u00b7 2 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 2,
+     "verified": 36,
+     "wall_ms": 2234
+    },
+    "wall_s": 2.529
+   },
+   "id": "NC12-deadline",
+   "obligation": "B: timeout",
+   "title": "per-declaration wall-clock deadline and whole-run timeout"
+  },
+  {
+   "adapter": {
+    "assessment": "PROOF_REJECTED",
+    "disagreements": [],
+    "failed": [
+     "axiom_policy",
+     "target_verified"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "a86ab7d595bfce27a36b02bc2b78502502e157cf52855aae5a44edccde819931",
+    "resources": {
+     "exit_code": 1,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.011
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 1,
+    "ok": true,
+    "problems": [],
+    "rejected": [
+     "RLT.safeUsesUnsafe"
+    ],
+    "stderr_tail": "24 verified \u00b7 0 unsupported \u00b7 1 rejected",
+    "totals": {
+     "rejected": 1,
+     "unsupported": 0,
+     "verified": 24,
+     "wall_ms": 2
+    },
+    "wall_s": 0.011
+   },
+   "id": "NC13-unsafe",
+   "obligation": "B: unsupported / rejected declaration",
+   "title": "a safe declaration that names an unsafe one"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [
+     {
+      "backend": "exit 1",
+      "kind": "input_acceptance",
+      "rlt": "RLT reader: duplicate declaration 'A.rec'"
+     }
+    ],
+    "failed": [
+     "backend_execution",
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "57c1bfcb8890defd322c22601610b3c5a3b4f14091c4002c427a5c25c440e7bb",
+    "resources": {
+     "exit_code": 1,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.008
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 1,
+    "ok": true,
+    "problems": [],
+    "rejected": [
+     "A.rec",
+     "get_X_is_f",
+     "bad_f_eq_t",
+     "boom"
+    ],
+    "stderr_tail": "9 verified \u00b7 0 unsupported \u00b7 4 rejected",
+    "totals": {
+     "rejected": 4,
+     "unsupported": 0,
+     "verified": 9,
+     "wall_ms": 1
+    },
+    "wall_s": 0.007
+   },
+   "id": "NC14-duplicate-declaration",
+   "obligation": "B: malformed / ambiguous export",
+   "title": "two declarations under one name"
+  },
+  {
+   "adapter": {
+    "assessment": "UNRESOLVED",
+    "disagreements": [],
+    "failed": [],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "fcbbd7f18448833512dd5b4738614e4bb54fbb046d447273e5a8397ec6524304",
+    "resources": {
+     "exit_code": 0,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.01
+    },
+    "unresolved": [
+     "statement_correspondence"
+    ]
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 0,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "24 verified \u00b7 0 unsupported \u00b7 0 rejected",
+    "totals": {
+     "rejected": 0,
+     "unsupported": 0,
+     "verified": 24,
+     "wall_ms": 4
+    },
+    "wall_s": 0.012
+   },
+   "id": "NC16-duplicate-records",
+   "obligation": "C: export compatibility between engines",
+   "title": "well-formed export with a structurally duplicate expression record"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "00bc54ed5a87335ed03cc89c6b5e3c30449536b612af0876700182b9dccee9d8",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.01
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/a-truncated.ndjson: broken export file at line 643, byte 36: invalid JSON: unexpected end of input inside object (this is a broken file, not a rejected proof)",
+    "totals": null,
+    "wall_s": 0.006
+   },
+   "id": "NC15a-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: truncated"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "ef8e5bc85d58e289327ac80f9df7bbe60f0e742a9394e822fcd04732bfef0481",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.014
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/b-dangling-expr.ndjson: broken export file at line 643, byte 0: expr index 999999 not yet defined (this is a broken file, not a rejected proof)",
+    "totals": null,
+    "wall_s": 0.007
+   },
+   "id": "NC15b-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: dangling-expr"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "d7f019a9606af476aeca52f956e877f524fa1588c3bc2d68896b1e364da30a6b",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.005
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/c-duplicate-index.ndjson: broken export file at line 41, byte 0: duplicate expr index 22 (already defined) (this is a broken file, not a rejected proof)",
+    "totals": null,
+    "wall_s": 0.009
+   },
+   "id": "NC15c-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: duplicate-index"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "778d74783ca37b606fff1862a07643ae6b1cf3aef5535b06e00c8d8a764325f9",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.009
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/d-no-meta.ndjson: broken export file at line 1, byte 0: missing field \"meta\" (this is a broken file, not a rejected proof)",
+    "totals": null,
+    "wall_s": 0.006
+   },
+   "id": "NC15d-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: no-meta"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "6fc4d8bbfcc48e27831238e09f8262422b55b51a159e24ad7597be7c35851c1b",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.005
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/e-format-major.ndjson: cannot read this file at line 1, byte 0: future NDJSON format major version (>3)",
+    "totals": null,
+    "wall_s": 0.004
+   },
+   "id": "NC15e-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: format-major"
+  },
+  {
+   "adapter": {
+    "assessment": "INVALID",
+    "disagreements": [],
+    "failed": [
+     "export_readable"
+    ],
+    "ok": true,
+    "problems": [],
+    "report_sha256": "3739a3e2749e280729c9e6632156d0f6e13ab310fcbc7c62fd31c0d0be3cceef",
+    "resources": {
+     "exit_code": 2,
+     "limits": {
+      "decl_fuel": "2^24",
+      "decl_timeout_s": null,
+      "memory_mib": 4096,
+      "preset": "default",
+      "stack_size_mib": 512,
+      "wall_timeout_s": 600
+     },
+     "max_rss_kib_children": 334064,
+     "timed_out": false,
+     "wall_s": 0.006
+    },
+    "unresolved": []
+   },
+   "cli": {
+    "compare_established": null,
+    "compare_exit": null,
+    "exit": 2,
+    "ok": true,
+    "problems": [],
+    "rejected": [],
+    "stderr_tail": "oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/f-not-json.ndjson: broken export file at line 11, byte 0: invalid JSON: invalid literal (expected true/false) (this is a broken file, not a rejected proof)",
+    "totals": null,
+    "wall_s": 0.003
+   },
+   "id": "NC15f-malformed-export",
+   "obligation": "B: malformed export",
+   "title": "malformed export: not-json"
+  }
+ ],
+ "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+ "existing": [
+  {
+   "expected": [
+    184,
+    0,
+    1,
+    1
+   ],
+   "fixture": "CongruenceFirst",
+   "observed": [
+    184,
+    0,
+    1,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "CongruenceFirst.bad"
+   ],
+   "sha256": "6accd4ddc9a4001cd5704b43500e0eecd50982cab37f109d24469c54fc1803c6",
+   "wall_s": 0.075
+  },
+  {
+   "expected": [
+    3,
+    0,
+    7,
+    1
+   ],
+   "fixture": "CtorListLie",
+   "observed": [
+    3,
+    0,
+    7,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "CtorListLie.Two",
+    "CtorListLie.two_proj",
+    "CtorListLie.two_eta",
+    "CtorListLie.L2",
+    "CtorListLie.l2_proj",
+    "CtorListLie.TI",
+    "CtorListLie.ti_proj"
+   ],
+   "sha256": "4c67963332799ad566b93a3223c16964d876b701dcc053a95fd9882bd719a2ec",
+   "wall_s": 0.009
+  },
+  {
+   "expected": [
+    5,
+    0,
+    1,
+    1
+   ],
+   "fixture": "DeepTerm",
+   "observed": [
+    5,
+    0,
+    1,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "DeepTerm.bad"
+   ],
+   "sha256": "83ba9f0e02f0622e6fdbf3ad47aefa3ec8a594cbd34b1fc14f8fd1f95ff01cb7",
+   "wall_s": 0.013
+  },
+  {
+   "expected": [
+    3,
+    0,
+    1,
+    1
+   ],
+   "fixture": "KGuardCollision",
+   "observed": [
+    3,
+    0,
+    1,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "KGuardCollision.bad"
+   ],
+   "sha256": "1062a87d754d4bf39a064e2294819e7bf45beeaacd042befb10bbe1ad72efe9f",
+   "wall_s": 0.007
+  },
+  {
+   "expected": [
+    19,
+    0,
+    0,
+    0
+   ],
+   "fixture": "Nat.add_succ",
+   "observed": [
+    19,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "4ef6d64908b3b120c23fb383eea6a56b059efc51c87b01b39d1427e4e39bf49b",
+   "wall_s": 0.011
+  },
+  {
+   "expected": [
+    64,
+    0,
+    1,
+    1
+   ],
+   "fixture": "NestedReduction",
+   "observed": [
+    64,
+    0,
+    1,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "NestedReduction.bad"
+   ],
+   "sha256": "e11271fff06caf6c197b182384d31a95a16b4a383c51b7aee873834389d76e38",
+   "wall_s": 0.066
+  },
+  {
+   "expected": [
+    181,
+    0,
+    0,
+    0
+   ],
+   "fixture": "Parity.isEven",
+   "observed": [
+    181,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "d8008edad0a944ea3df030e859c3ce7e9634493bf5f9643fe22fad32ab738968",
+   "wall_s": 0.069
+  },
+  {
+   "expected": [
+    5,
+    0,
+    2,
+    1
+   ],
+   "fixture": "ProjOutOfProp",
+   "observed": [
+    5,
+    0,
+    2,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "ProjOutOfProp.wit",
+    "ProjOutOfProp.false_of_proj"
+   ],
+   "sha256": "ed7c545acc77f3cff50be3377a4bbff971384122d7a7bc7898cbcb5ef4dd0a22",
+   "wall_s": 0.007
+  },
+  {
+   "expected": [
+    22,
+    0,
+    0,
+    0
+   ],
+   "fixture": "ProjRecIndexed",
+   "observed": [
+    22,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+   "wall_s": 0.005
+  },
+  {
+   "expected": [
+    66,
+    0,
+    0,
+    0
+   ],
+   "fixture": "QuotPartialApp",
+   "observed": [
+    66,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "1bd921918ec04e8a9b30facc9f4fea1ce51a5482c9f6820d15b90b7cae2213a2",
+   "wall_s": 0.024
+  },
+  {
+   "expected": [
+    7,
+    0,
+    8,
+    1
+   ],
+   "fixture": "RecNameFlat",
+   "observed": [
+    7,
+    0,
+    8,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "T",
+    "val",
+    "fst",
+    "val_eq",
+    "honest_val_is_t",
+    "bad_val_is_f",
+    "bad_f_eq_t",
+    "boom"
+   ],
+   "sha256": "a7fcb06a69cb6616821d990d769c36b7e8f11a4489a1f68aca1698aac9893cc9",
+   "wall_s": 0.004
+  },
+  {
+   "expected": [
+    8,
+    0,
+    5,
+    1
+   ],
+   "fixture": "RecNameMixedStyle",
+   "observed": [
+    8,
+    0,
+    5,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "A",
+    "X",
+    "get_X_is_f",
+    "bad_f_eq_t",
+    "boom"
+   ],
+   "sha256": "0df8e3d31665a47128aa6da412df065936637a8ae4cafe623e37a3fb06d908cf",
+   "wall_s": 0.01
+  },
+  {
+   "expected": [
+    9,
+    0,
+    4,
+    1
+   ],
+   "fixture": "RecNameMixedStyleTruth",
+   "observed": [
+    9,
+    0,
+    4,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "A.rec",
+    "get_X_is_f",
+    "bad_f_eq_t",
+    "boom"
+   ],
+   "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0",
+   "wall_s": 0.009
+  },
+  {
+   "expected": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "fixture": "RecRuleControl",
+   "observed": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "ctrl_thm_junk_is_proof",
+    "ctrl_def_junk"
+   ],
+   "sha256": "1ab47077e7aa6400eaf11bf02cd8800ef770392bbd846e04a5298f219aa1d919",
+   "wall_s": 0.003
+  },
+  {
+   "expected": [
+    7,
+    0,
+    8,
+    1
+   ],
+   "fixture": "RecRuleJunk",
+   "observed": [
+    7,
+    0,
+    8,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "T",
+    "val",
+    "fst",
+    "val_eq",
+    "honest_val_is_t",
+    "bad_val_is_f",
+    "bad_f_eq_t",
+    "boom"
+   ],
+   "sha256": "9f88927a96df3c7b439b1d6441e199b0f9e1504a9d8d7a29dad468b0bd3cc8a9",
+   "wall_s": 0.004
+  },
+  {
+   "expected": [
+    12,
+    0,
+    3,
+    1
+   ],
+   "fixture": "RecRuleTruth",
+   "observed": [
+    12,
+    0,
+    3,
+    1
+   ],
+   "ok": true,
+   "rejected": [
+    "bad_val_is_f",
+    "bad_f_eq_t",
+    "boom"
+   ],
+   "sha256": "eaf3c38c0638fe1b2d6b42b5a38eb5ebe9136dcc39fc07bfa0e33057db81d63a",
+   "wall_s": 0.005
+  },
+  {
+   "expected": [
+    36,
+    0,
+    0,
+    0
+   ],
+   "fixture": "ReductionChain",
+   "observed": [
+    36,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44",
+   "wall_s": 0.062
+  },
+  {
+   "expected": [
+    60,
+    0,
+    0,
+    0
+   ],
+   "fixture": "SharedSubterms",
+   "observed": [
+    60,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "b2330cfaef509d81f17aef1f17b244904d11ae5af3392f608709d3a7a6b4eb10",
+   "wall_s": 0.014
+  },
+  {
+   "expected": [
+    269,
+    0,
+    0,
+    0
+   ],
+   "fixture": "Syntax",
+   "observed": [
+    269,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "82059d8cbd794a397c74146ad859fe2936805a5d7cf3134a7269c0c1a3bcac46",
+   "wall_s": 0.045
+  },
+  {
+   "expected": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "fixture": "Tree_Forest",
+   "observed": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "7faf7634b945eb0ba7901aa92dfd94d882eb87f4cebe88f0642a01e7b0e5c453",
+   "wall_s": 0.003
+  },
+  {
+   "expected": [
+    37,
+    0,
+    0,
+    0
+   ],
+   "fixture": "Tree_Forest_full",
+   "observed": [
+    37,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "3bf3e6a8497fa6aabe0b882a734ed187c392d6826bc906634a2438990db5678b",
+   "wall_s": 0.007
+  },
+  {
+   "expected": [
+    16,
+    0,
+    0,
+    0
+   ],
+   "fixture": "point_swap_swap",
+   "observed": [
+    16,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "e0812d025d9fc8d55243fd93f0f897e2e440aebc3eaa9a01b36024fe3a6a5b25",
+   "wall_s": 0.007
+  },
+  {
+   "expected": [
+    23,
+    0,
+    0,
+    0
+   ],
+   "fixture": "simple_add",
+   "observed": [
+    23,
+    0,
+    0,
+    0
+   ],
+   "ok": true,
+   "rejected": [],
+   "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
+   "wall_s": 0.005
+  }
+ ],
+ "forged_reports": [
+  {
+   "assessment": "INVALID",
+   "detail": "report is not JSON: Unterminated string starting at: line 88 column 18 (char 1896)",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "truncated",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "report is not JSON: Expecting value: line 1 column 1 (char 0)",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "not-json",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "report is not JSON: Expecting value: line 1 column 1 (char 0)",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "empty",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "totals: missing field(s) ['rejected']",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "missing-field",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "totals: unexpected field(s) ['axioms_ok']",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "unexpected-field",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "totals [24, 0, 0] disagree with the per-declaration list [23, 0, 0]",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "totals-inconsistent",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "report does not hold exactly one verdict per record in file order (22 reported, 23 records; absent ['simple_add'], unknown [])",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "drop-declaration",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "exit status 0 inconsistent with the report (expected 1)",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC04-invalid-proof-term/export.ndjson",
+   "mode": "exit-zero-on-reject",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "input.sha256 is not the registered export",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "wrong-input-digest",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "--version reports 'oxilean-verify 9.9.9', registered oxilean-verify 0.1.7",
+   "expected": "INVALID",
+   "failed": [
+    "backend_identity"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "wrong-version",
+   "ok": true,
+   "requirement": "backend_identity",
+   "unresolved": []
+  },
+  {
+   "assessment": "UNRESOLVED",
+   "detail": "unexpected exit status 101",
+   "expected": "UNRESOLVED",
+   "failed": [
+    "backend_execution"
+   ],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "crash",
+   "ok": true,
+   "requirement": "backend_execution",
+   "unresolved": []
+  },
+  {
+   "assessment": "UNRESOLVED",
+   "detail": "whole-run timeout after 3 s (killed)",
+   "expected": "UNRESOLVED",
+   "failed": [],
+   "file": "NC02-matching-challenge/solution.ndjson",
+   "mode": "hang",
+   "ok": true,
+   "requirement": "backend_execution",
+   "unresolved": [
+    "backend_execution"
+   ]
+  },
+  {
+   "assessment": "INVALID",
+   "detail": "compare.established contradicts the reported comparison fields",
+   "expected": "INVALID",
+   "failed": [
+    "backend_report"
+   ],
+   "file": "NC01-wrong-statement",
+   "mode": "forge-established",
+   "ok": true,
+   "requirement": "backend_report",
+   "unresolved": []
+  },
+  {
+   "assessment": "VERIFIED_PASS",
+   "detail": null,
+   "expected": "VERIFIED_PASS",
+   "failed": [],
+   "file": "NC04-invalid-proof-term/export.ndjson",
+   "mode": "forge-consistent",
+   "ok": true,
+   "requirement": null,
+   "unresolved": []
+  }
+ ],
+ "format": "rlt-oxi-001/controls-results/1",
+ "registry_sha256": "f0a750a73806272e4d15c6a3433630033cc395d24696b6b57785cca17bc5bb65",
+ "summary": {
+  "all_met": true,
+  "controls": [
+   21,
+   21
+  ],
+  "existing": [
+   23,
+   23
+  ],
+  "forged_reports": [
+   14,
+   14
+  ]
+ }
+}

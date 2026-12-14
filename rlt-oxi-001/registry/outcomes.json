@@ -1,0 +1,71 @@
+{
+ "format": "rlt-oxi-001/outcome-registry/1",
+ "title": "Common declaration-level outcome vocabulary and comparison rules (RLT-OXI-001 supplementary requirement)",
+ "registered_before": "the registered comparative execution (evidence/comparative). Earlier comparative runs are exploratory and are identified in evidence/exploratory/.",
+ "outcomes": {
+  "PASS": "the exact registered declaration and proof are accepted",
+  "FAIL": "the checker explicitly rejects the proof",
+  "UNSUPPORTED": "the checker cannot establish a verdict because of an unsupported feature or a deterministic resource limit",
+  "TIMEOUT": "the execution exceeds its registered wall-clock limit",
+  "ERROR": "malformed input, export incompatibility or execution failure",
+  "NOT_RUN": "verification was not attempted"
+ },
+ "cell": {
+  "fields": ["outcome", "native_verdict", "diagnostic", "subkind"],
+  "rule": "every cell keeps the checker's native verdict and diagnostic unchanged beside the common outcome",
+  "subkinds": {
+   "UNSUPPORTED": ["feature", "resource_limit", "dependency"],
+   "ERROR": ["malformed_input", "export_incompatibility", "execution_failure", "missing_evidence"],
+   "NOT_RUN": ["engine_unavailable", "not_in_scope", "after_abort"]
+  }
+ },
+ "evidence_rule": "A declaration's outcome comes only from a declaration-level verdict that names it. A successful process exit is never evidence of PASS: a record without such a verdict is ERROR/missing_evidence (process finished) or NOT_RUN/after_abort (process stopped before reaching it).",
+ "mappings": {
+  "oxilean": {
+   "native": "oxilean-verify 0.1.7 --json --json-full: decls[].verdict in verified | unsupported | rejected, decls[].detail",
+   "PASS": "verdict verified",
+   "FAIL": "verdict rejected (own reason, or 'depends on rejected declaration …')",
+   "UNSUPPORTED": "verdict unsupported: subkind resource_limit when detail names a resource limit (fuel, deadline, depth), dependency when 'dependency on an unsupported declaration', otherwise feature",
+   "TIMEOUT": "the whole run exceeded its registered wall-clock limit (killed): every record without a verdict",
+   "ERROR": "exit 2 (malformed input / export incompatibility), no JSON report or an unexpected exit status (execution_failure), a record absent from the report (missing_evidence)",
+   "NOT_RUN": "engine not configured"
+  },
+  "nanoda": {
+   "native": "rlt-oxi-nanoda-perdecl (nanoda_lib 7aa17cf6): one line per declaration, verdict verified | rejected | error, detail = panic message, at = panic location",
+   "PASS": "every declaration of the record verified",
+   "FAIL": "a declaration of the record rejected (a nanoda assertion or panic of its own)",
+   "UNSUPPORTED": "the process aborted with a deterministic resource limit (stack overflow, allocation failure) while checking this record: subkind resource_limit",
+   "TIMEOUT": "the whole run exceeded its registered wall-clock limit: every record without a verdict",
+   "ERROR": "input refused at load (export_incompatibility / malformed_input), an internal Rust standard-library panic (execution_failure), a record with no line although the run finished (missing_evidence)",
+   "NOT_RUN": "records after an abort (after_abort); engine not configured (engine_unavailable)"
+  },
+  "lean": {
+   "native": "Lean v4.37.0-rc1 `lean FILE.lean` (elaboration and kernel checking of the source) for corpus entries with a registered source",
+   "PASS": "the file checks (exit 0) and the record is a declaration of that module",
+   "FAIL": "the file fails with an error attributed to the declaration",
+   "UNSUPPORTED": "not used",
+   "TIMEOUT": "the source check exceeded its wall-clock limit",
+   "ERROR": "the source check failed without a declaration-level attribution",
+   "NOT_RUN": "records imported from other modules, and every entry without a registered source (not_in_scope); Lean replay of the exported NDJSON is not attempted in this milestone",
+   "note": "Lean's native outcome concerns the source declaration, OxiLean's and Nanoda's the exported record: the column is reported beside, and joined with, the replay outcomes, never substituted for them"
+  }
+ },
+ "closure": "An engine's closure outcome for a record: PASS if the record and every record in its dependency closure (computed by RLT's lean4export reader) are PASS; FAIL if any is FAIL or the closure names an undeclared constant; otherwise the first present of TIMEOUT, UNSUPPORTED, ERROR, NOT_RUN.",
+ "row_classes": {
+  "order": "the first class whose condition holds",
+  "classes": [
+   ["kernel_disagreement", "two engines with genuine verdicts disagree: one closure PASS, another closure FAIL"],
+   ["agree_pass", "every engine that ran reports local PASS and closure PASS"],
+   ["agree_fail", "every engine that ran reports closure FAIL and the same local outcome"],
+   ["dependency_propagation", "closure outcomes agree (all PASS or all FAIL) and local outcomes differ"],
+   ["export_failure", "an engine reports ERROR with subkind malformed_input or export_incompatibility"],
+   ["execution_error", "an engine reports ERROR with subkind execution_failure or missing_evidence"],
+   ["resource_limitation", "an engine reports TIMEOUT, or UNSUPPORTED with subkind resource_limit, in the cell or its closure"],
+   ["coverage_difference", "an engine reports UNSUPPORTED (feature or dependency) where another reports PASS or FAIL"],
+   ["not_run", "fewer than two engines produced a declaration-level outcome for the record"]
+  ],
+  "rule": "Only kernel_disagreement is a contradiction between kernels; coverage differences, export failures, execution errors and resource limitations are reported separately and never counted as disagreements."
+ },
+ "limits": {"wall_timeout_s": 900, "memory_mib": 4096, "nanoda_stack_bytes": 536870912,
+            "oxilean": "per-entry arguments in corpus.json (fuel / deadline) else defaults: --decl-fuel 2^24, no per-declaration deadline"}
+}

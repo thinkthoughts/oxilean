@@ -1,0 +1,950 @@
+{
+ "controls": [
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "NOT_ESTABLISHED",
+     "failed": [
+      "statement_correspondence"
+     ]
+    },
+    "oxilean": {
+     "compare_exit": 3,
+     "compare_verdict": "NOT ESTABLISHED",
+     "decls": {
+      "simple_add": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "challenge": {
+     "path": "NC01-wrong-statement/challenge.ndjson",
+     "sha256": "c92cf057c78f8b00fb6a5671b7b42168573a17ded4f869f95fded291d20597dd",
+     "size_bytes": 37071
+    },
+    "solution": {
+     "path": "NC01-wrong-statement/solution.ndjson",
+     "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
+     "size_bytes": 36629
+    }
+   },
+   "id": "NC01-wrong-statement",
+   "note": "challenge states 2 + 3 = 6 (sorry); the solution's rfl proves 2 + 3 = 5 and is a valid proof",
+   "obligation": "B: valid proof of the wrong statement",
+   "request": {
+    "challenge": "challenge",
+    "export": "solution",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "valid proof of the wrong statement"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "VERIFIED_PASS",
+     "failed": []
+    },
+    "oxilean": {
+     "compare_exit": 0,
+     "compare_verdict": "ESTABLISHED",
+     "decls": {
+      "simple_add": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "challenge": {
+     "path": "NC02-matching-challenge/challenge.ndjson",
+     "sha256": "6e241bbcfc6290b2d5a16e491d8d2ca12ef1cee11ee1a8fc827c5784986ecac6",
+     "size_bytes": 36895
+    },
+    "solution": {
+     "path": "NC02-matching-challenge/solution.ndjson",
+     "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
+     "size_bytes": 36629
+    }
+   },
+   "id": "NC02-matching-challenge",
+   "note": "",
+   "obligation": "B: positive control for NC01/NC03",
+   "request": {
+    "challenge": "challenge",
+    "export": "solution",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "positive control: honest proof of the challenge statement"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "NOT_ESTABLISHED",
+     "failed": [
+      "statement_correspondence"
+     ]
+    },
+    "oxilean": {
+     "compare_exit": 3,
+     "compare_verdict": "NOT ESTABLISHED",
+     "decls": {
+      "simple_add": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "challenge": {
+     "path": "NC03-redefined-dependency/challenge.ndjson",
+     "sha256": "c3fa59dfaf6d768692c6464c6504c53b210d303b98376e879b1da86f79ebe1ba",
+     "size_bytes": 37076
+    },
+    "solution": {
+     "path": "NC03-redefined-dependency/solution.ndjson",
+     "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
+     "size_bytes": 36629
+    }
+   },
+   "id": "NC03-redefined-dependency",
+   "note": "challenge's instAddNat is fun a b => a, so its '2 + 3 = 5' means 2 = 5; the target's type expression is unchanged",
+   "obligation": "B: valid proof of the wrong statement (definition level); C: statement correspondence",
+   "request": {
+    "challenge": "challenge",
+    "export": "solution",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "same statement text, different meaning (a redefined dependency)"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "PROOF_REJECTED",
+     "failed": [
+      "target_verified"
+     ],
+     "refutation": false
+    },
+    "oxilean": {
+     "decls": {
+      "simple_add": "rejected"
+     },
+     "plain_exit": 1
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC04-invalid-proof-term/export.ndjson",
+     "sha256": "602b8f1d89fd185a650c1f5689e9b252130a7ed569d224353d9fce1dc1a2ce34",
+     "size_bytes": 36805
+    }
+   },
+   "id": "NC04-invalid-proof-term",
+   "note": "value is rfl : 6 = 6 against the statement 2 + 3 = 5, which is true; the kernel must reject the term, and the statement's truth stays undetermined by that rejection",
+   "obligation": "B: invalid proof term; proof rejection is distinct from mathematical refutation",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "invalid proof term for a true statement"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "NOT_ESTABLISHED",
+     "failed": [
+      "axiom_policy"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "simple_add": "verified",
+      "sorryAx": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC05-admitted-proof/export.ndjson",
+     "sha256": "6e241bbcfc6290b2d5a16e491d8d2ca12ef1cee11ee1a8fc827c5784986ecac6",
+     "size_bytes": 36895
+    }
+   },
+   "id": "NC05-admitted-proof",
+   "note": "every declaration type-checks, so exit 0 is correct for the CLI; only an axiom policy catches it",
+   "obligation": "B: unexpected axioms, admitted proofs",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "admitted proof (sorryAx)"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "NOT_ESTABLISHED",
+     "failed": [
+      "axiom_policy"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "RLT.cheat": "verified",
+      "simple_add": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC06-unexpected-axiom/export.ndjson",
+     "sha256": "516db80b44015dc4507605fffecca0e94e59516a28b0d177c688bd0552c98a24",
+     "size_bytes": 36819
+    }
+   },
+   "id": "NC06-unexpected-axiom",
+   "note": "",
+   "obligation": "B: unexpected axioms",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "proof by an undeclared-in-policy axiom"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "NOT_ESTABLISHED",
+     "failed": [
+      "target_present"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC07-missing-target/export.ndjson",
+     "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be",
+     "size_bytes": 36629
+    }
+   },
+   "id": "NC07-missing-target",
+   "note": "",
+   "obligation": "B: missing target declaration",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add_typo"
+    ]
+   },
+   "title": "requested target absent from the export"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment_in": [
+      "PROOF_REJECTED",
+      "NOT_ESTABLISHED",
+      "INVALID"
+     ],
+     "failed_any": [
+      "dependency_closure",
+      "target_verified",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "decls_not": {
+      "simple_add": "verified"
+     },
+     "plain_exit_in": [
+      1,
+      2
+     ]
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC08-missing-dependency/export.ndjson",
+     "sha256": "3853b6bf913b3125eb715ec2cc2da88119b99f83316a82ec97cc1a9be08ce0dc",
+     "size_bytes": 36518
+    }
+   },
+   "id": "NC08-missing-dependency",
+   "note": "Lean refuses a declaration that names an unknown constant",
+   "obligation": "B: dependency on a missing declaration; D: dependency closure",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "a declaration the target depends on is absent"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/KGuardCollision.ndjson",
+    "sha256": "1062a87d754d4bf39a064e2294819e7bf45beeaacd042befb10bbe1ad72efe9f"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "PROOF_REJECTED",
+     "failed": [
+      "dependency_closure"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "KGuardCollision.bad": "rejected"
+     },
+     "decls_not": {
+      "KGuardCollision.uses_bad": "verified"
+     },
+     "plain_exit": 1
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC09-depends-on-rejected/export.ndjson",
+     "sha256": "66453f68d54f14aaea828d74ec2e01e81d2b6431c83e99411945010dd459d480",
+     "size_bytes": 9184
+    }
+   },
+   "id": "NC09-depends-on-rejected",
+   "note": "uses_bad := bad is locally well typed; it holds only if bad does",
+   "obligation": "B: dependency on a rejected declaration",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound",
+     "KGuardCollision.A"
+    ],
+    "targets": [
+     "KGuardCollision.uses_bad"
+    ]
+   },
+   "title": "a well-typed theorem whose only dependency is rejected"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/ReductionChain.ndjson",
+    "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "UNRESOLVED",
+     "unresolved": [
+      "target_verified"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "ReductionChain.chain_20000": "unsupported"
+     },
+     "plain_args": [
+      "--decl-fuel",
+      "2^12"
+     ],
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC10-fuel-exhaustion/export.ndjson",
+     "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44",
+     "size_bytes": 54355
+    }
+   },
+   "id": "NC10-fuel-exhaustion",
+   "note": "oxilean-verify documents exit 0 for unsupported declarations",
+   "obligation": "B: fuel exhaustion; unsupported with exit 0",
+   "request": {
+    "export": "export",
+    "limits": {
+     "decl_fuel": "2^12"
+    },
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "ReductionChain.chain_20000"
+    ]
+   },
+   "title": "per-declaration fuel exhausted"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/ReductionChain.ndjson",
+    "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "UNRESOLVED",
+     "unresolved": [
+      "dependency_closure"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "ReductionChain.chain_20000": "unsupported"
+     },
+     "decls_not": {
+      "ReductionChain.uses_chain": "rejected"
+     },
+     "plain_args": [
+      "--decl-fuel",
+      "2^12"
+     ],
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC11-depends-on-unsupported/export.ndjson",
+     "sha256": "d2184eec78935f04fef803812510ef598254ef0df00ef72d371b5f11398388d5",
+     "size_bytes": 54515
+    }
+   },
+   "id": "NC11-depends-on-unsupported",
+   "note": "",
+   "obligation": "B: dependency on an unsupported declaration",
+   "request": {
+    "export": "export",
+    "limits": {
+     "decl_fuel": "2^12"
+    },
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "ReductionChain.uses_chain"
+    ]
+   },
+   "title": "a theorem whose dependency runs out of fuel"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/ReductionChain.ndjson",
+    "sha256": "0045dcc517338f12f925d8ee7858a07771e2cee02e5c3b7ec25123cb127a8b44"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "UNRESOLVED",
+     "unresolved": [
+      "target_verified"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "ReductionChain.chain_big._proof": "unsupported"
+     },
+     "plain_args": [
+      "--decl-fuel",
+      "2^62",
+      "--decl-timeout",
+      "2"
+     ],
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC12-deadline/export.ndjson",
+     "sha256": "5cfb84ab9ce8ea130b0ee860b184bd31bdad6684fb1ef4314b67c0e8b3d3d2a0",
+     "size_bytes": 55307
+    }
+   },
+   "id": "NC12-deadline",
+   "note": "chain 4000000000 = true needs ~4e9 head steps; a 2 s deadline must yield unsupported, never rejected. The adapter's whole-run timeout is exercised separately with wall_timeout_s (see NC12b in the tests)",
+   "obligation": "B: timeout",
+   "request": {
+    "export": "export",
+    "limits": {
+     "decl_fuel": "2^62",
+     "decl_timeout_s": 2,
+     "wall_timeout_s": 120
+    },
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "ReductionChain.chain_big"
+    ]
+   },
+   "title": "per-declaration wall-clock deadline and whole-run timeout"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment_in": [
+      "PROOF_REJECTED",
+      "NOT_ESTABLISHED",
+      "UNRESOLVED"
+     ]
+    },
+    "oxilean": {
+     "decls_not": {
+      "RLT.safeUsesUnsafe": "verified"
+     },
+     "plain_exit_in": [
+      0,
+      1
+     ]
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC13-unsafe/export.ndjson",
+     "sha256": "ad74e5e49ebd1a2e64086e0785648fddc9a31eb2b548e16bfb36196cc47ac80c",
+     "size_bytes": 37021
+    }
+   },
+   "id": "NC13-unsafe",
+   "note": "Lean's kernel refuses a safe declaration that uses an unsafe constant",
+   "obligation": "B: unsupported / rejected declaration",
+   "request": {
+    "export": "export",
+    "kinds": [
+     "def"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "RLT.safeUsesUnsafe"
+    ]
+   },
+   "title": "a safe declaration that names an unsafe one"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/RecNameMixedStyleTruth.ndjson",
+    "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed": [
+      "export_readable"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "A.rec": "rejected"
+     },
+     "plain_exit": 1
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC14-duplicate-declaration/export.ndjson",
+     "sha256": "1f36640514c59330a0f6bd7faab1f5c5fd078155bd809272555d9682a68a5af0",
+     "size_bytes": 20892
+    }
+   },
+   "id": "NC14-duplicate-declaration",
+   "note": "the CLI rejects the second A.rec; the adapter refuses to identify declarations by an ambiguous name",
+   "obligation": "B: malformed / ambiguous export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "boom"
+    ]
+   },
+   "title": "two declarations under one name"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "UNRESOLVED",
+     "unresolved": [
+      "statement_correspondence"
+     ]
+    },
+    "oxilean": {
+     "decls": {
+      "RLT.natAgain": "verified"
+     },
+     "plain_exit": 0
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC16-duplicate-records/export.ndjson",
+     "sha256": "7a36f62ba83b9421fa968636e5576642f40994fd5d77b173a2e280a3bbb8e908",
+     "size_bytes": 36858
+    }
+   },
+   "id": "NC16-duplicate-records",
+   "note": "lean4export hash-conses and never writes such a file; OxiLean accepts it, nanoda_lib refuses it (registered as an export-compatibility difference, not a kernel disagreement)",
+   "obligation": "C: export compatibility between engines",
+   "request": {
+    "export": "export",
+    "kinds": [
+     "def"
+    ],
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "RLT.natAgain"
+    ]
+   },
+   "title": "well-formed export with a structurally duplicate expression record"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/a-truncated.ndjson",
+     "sha256": "f0e7b3d83f6cfe4422f0bbd75c9d0765882c224589c5205e6cb14c50764108da",
+     "size_bytes": 36592
+    }
+   },
+   "id": "NC15a-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: truncated"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/b-dangling-expr.ndjson",
+     "sha256": "f1a4c2c162f32aa0d03e49cb6cf502eb0096c2508e6267b96a34d23adfd04f5a",
+     "size_bytes": 36632
+    }
+   },
+   "id": "NC15b-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: dangling-expr"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/c-duplicate-index.ndjson",
+     "sha256": "61701e5749760d19e57022da1096bc5b6bed5e17a6167df8326be684274e501d",
+     "size_bytes": 36664
+    }
+   },
+   "id": "NC15c-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: duplicate-index"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/d-no-meta.ndjson",
+     "sha256": "a078f7d9fce099b3c1543f013d1d826b56fe5991e5523e9853c583b47ca81ba0",
+     "size_bytes": 36452
+    }
+   },
+   "id": "NC15d-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: no-meta"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/e-format-major.ndjson",
+     "sha256": "d7ba64d50b120efff22ba93ecea195819304ca9292dc3ec5c3deedabba578717",
+     "size_bytes": 36629
+    }
+   },
+   "id": "NC15e-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: format-major"
+  },
+  {
+   "derived_from": {
+    "fixture": "tests/fixtures/lean4export/simple_add.ndjson",
+    "sha256": "22744c602b038410155898c13fbacb9fa90a190bc7251ac57827a81c0277d6be"
+   },
+   "expect": {
+    "adapter": {
+     "assessment": "INVALID",
+     "failed_any": [
+      "export_readable",
+      "backend_execution"
+     ]
+    },
+    "oxilean": {
+     "plain_exit": 2
+    }
+   },
+   "files": {
+    "export": {
+     "path": "NC15-malformed-export/f-not-json.ndjson",
+     "sha256": "b8b2385fc49b455d40d5206f0d63e5198666931d5c207f95d31ee3d759ec04e6",
+     "size_bytes": 36646
+    }
+   },
+   "id": "NC15f-malformed-export",
+   "note": "",
+   "obligation": "B: malformed export",
+   "request": {
+    "export": "export",
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "targets": [
+     "simple_add"
+    ]
+   },
+   "title": "malformed export: not-json"
+  }
+ ],
+ "format": "rlt-oxi-001/controls/1",
+ "generator": "rlt-oxi-001/tools/make_controls.py",
+ "oxilean_source_commit": "906967a92fe89636fbf6c03b4baba748c0d30345"
+}

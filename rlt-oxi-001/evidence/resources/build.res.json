@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "cargo",
+  "build",
+  "--release",
+  "--locked",
+  "-p",
+  "oxilean-verify"
+ ],
+ "exit_code": 0,
+ "wall_s": 56.14,
+ "user_s": 44.565,
+ "sys_s": 1.399,
+ "max_rss_kib": 1011848
+}

@@ -1,0 +1,126 @@
+--- Building release oxilean-verify binary ---
+warning: /home/claude/oxilean/crates/oxilean-runtime/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-export/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-std/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-parse/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-infoview/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-tui/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-kernel/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilake/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-build/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-cli/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-lint/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-codegen/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-elab/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-syntax/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-meta/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-library/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-doc/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+    Finished `release` profile [optimized] target(s) in 0.11s
+--- Native determinism: two runs must be byte-identical (timing masked) ---
+OK: two native runs are byte-identical.
+--- Native three-bucket totals match the pinned expectation ---
+OK: verified=23 unsupported=0 rejected=0 (matches pinned expectation).
+
+Native determinism half PASSED.
+NOTE: the WASM half (run the same fixture through the .wasm and diff the
+      report) is not part of this gate yet. The wasm module is validated structurally
+      (wasm-tools validate) and drives the identical engine path.

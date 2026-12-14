@@ -1,0 +1,128 @@
+{
+ "assessment": "PROOF_REJECTED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "fab3b707be8f5414d1b6b671550f9c91399ab4ac2961048c8f0640c144fa46ae",
+ "declarations": {
+  "records": 23,
+  "totals": {
+   "REJECTED": 1,
+   "VERIFIED": 37
+  }
+ },
+ "declarations_in_closure": {
+  "simple_add": {
+   "simple_add": {
+    "detail": "TypeMismatch { expected: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(2)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(2)))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(3)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(3))))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(5)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(5)))))), got: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(6)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(6)))))), App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"OfNat\")), \"ofNat\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Lit(Nat(BigNat(6)))), App(Const(Name(Str(Name(Anonymous), \"instOfNatNat\")), []), Lit(Nat(BigNat(6)))))), context: \"checking ((rfl.{1} Nat) (((OfNat.ofNat.{0} Nat) 6) (instOfNatNat 6)))\" }",
+    "outcome": "REJECTED",
+    "record": "simple_add"
+   }
+  }
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC04-invalid-proof-term",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "82094000dbba8ec88a09007259643924384efc98b94d3054b441847497624c5f",
+ "request_sha256": "bd5d2140f3564e652da11d1d33e1e2511cc4a64b5f9a54e2e1f13848cbd7782f",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 1 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "22 verified \u00b7 0 unsupported \u00b7 1 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "23 records, 38 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 1,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 21912,
+  "timed_out": false,
+  "wall_s": 0.017
+ },
+ "targets": {
+  "simple_add": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 38,
+    "detail": "all 23 records of the closure verified",
+    "records": 23,
+    "status": "SATISFIED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "8fc6aeb251f47897ed1ce88ad12758d0a2a14826e6d675c3955d8e97c1a660a4",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "thm at record 'simple_add'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "REJECTED: TypeMismatch { expected: App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(N",
+    "note": "proof rejection, not mathematical refutation",
+    "status": "FAILED"
+   }
+  }
+ }
+}

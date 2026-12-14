@@ -1,0 +1,417 @@
+{
+ "oxilean-export": {
+  "all_binaries_reported": true,
+  "binaries": [
+   {
+    "binary": "src/lib.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 2,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/fixtures_end_to_end.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 20,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/malformed_input.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 47,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/natval_bignat.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 4,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/replay_bundles.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 20,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/replay_installed.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 7,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/replay_smoke.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 35,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/writer_records.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 12,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/writer_round_trip.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 1,
+    "measured": 0,
+    "passed": 0,
+    "result": "ok"
+   },
+   {
+    "binary": "doctests oxilean_export",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 0,
+    "result": "ok"
+   }
+  ],
+  "failed_tests": [],
+  "ignored_tests": [
+   "writer_round_trip (needs a full export: OXILEAN_LIBRARY_EXPORT)"
+  ],
+  "totals": {
+   "failed": 0,
+   "ignored": 1,
+   "measured": 0,
+   "passed": 147
+  }
+ },
+ "oxilean-kernel": {
+  "all_binaries_reported": true,
+  "binaries": [
+   {
+    "binary": "src/lib.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 3512,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/bignat_differential.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 20,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/corpus_init_regressions.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 11,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/declaration_conditions.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 21,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/defeq_open_terms.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 8,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/derived_recursor.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 9,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/derived_references.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 5,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/group_atomic.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 8,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/lazy_delta.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 3,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/level_defeq.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 28,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/lit_bridge_defeq.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 15,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/literal_reduction.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 26,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/proj_out_of_prop.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 14,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/proj_structure.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 30,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/proof_irrel_prop_level.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 2,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/prop_tests.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 12,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/quotient_reduction.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 22,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/recursors.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 29,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/shared_terms.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 14,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/stack_limits.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 4,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/struct_eta_defeq.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 25,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/univ_hygiene.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 15,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/unsafe_references.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 6,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/wave2_interactions.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 9,
+    "result": "ok"
+   },
+   {
+    "binary": "doctests oxilean_kernel",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 7,
+    "measured": 0,
+    "passed": 5,
+    "result": "ok"
+   }
+  ],
+  "failed_tests": [],
+  "ignored_tests": [
+   "crates/oxilean-kernel/src/def_eq_cache/functions.rs - def_eq_cache::functions::with_cache (line 227)",
+   "crates/oxilean-kernel/src/lib.rs - (line 191)",
+   "crates/oxilean-kernel/src/lib.rs - (line 201)",
+   "crates/oxilean-kernel/src/lib.rs - (line 21)",
+   "crates/oxilean-kernel/src/lib.rs - (line 210)",
+   "crates/oxilean-kernel/src/lib.rs - (line 31)",
+   "crates/oxilean-kernel/src/name/functions.rs - name::functions::name (line 50)"
+  ],
+  "totals": {
+   "failed": 0,
+   "ignored": 7,
+   "measured": 0,
+   "passed": 3853
+  }
+ },
+ "oxilean-verify": {
+  "all_binaries_reported": true,
+  "binaries": [
+   {
+    "binary": "src/lib.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 47,
+    "result": "ok"
+   },
+   {
+    "binary": "src/main.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 0,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/cli_integration.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 24,
+    "result": "ok"
+   },
+   {
+    "binary": "tests/replay_gate.rs",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 5,
+    "measured": 0,
+    "passed": 0,
+    "result": "ok"
+   },
+   {
+    "binary": "doctests oxilean_verify",
+    "failed": 0,
+    "filtered": 0,
+    "ignored": 0,
+    "measured": 0,
+    "passed": 0,
+    "result": "ok"
+   }
+  ],
+  "failed_tests": [],
+  "ignored_tests": [
+   "planted_changed_constructor_is_rejected (needs the full Init export: OXILEAN_LIBRARY_EXPORT)",
+   "planted_changed_recursor_rule_is_rejected (needs the full Init export: OXILEAN_LIBRARY_EXPORT)",
+   "planted_changed_type_is_rejected (needs the full Init export: OXILEAN_LIBRARY_EXPORT)",
+   "planted_changed_value_is_rejected (needs the full Init export: OXILEAN_LIBRARY_EXPORT)",
+   "replay_gate (needs the full Init export: OXILEAN_LIBRARY_EXPORT and OXILEAN_LIBRARY_EXPECTED)"
+  ],
+  "totals": {
+   "failed": 0,
+   "ignored": 5,
+   "measured": 0,
+   "passed": 71
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "argv": [
+  "bash",
+  "-c",
+  "cmake --preset release > /home/claude/logs/lean-cmake.log 2>&1 && make -C build/release -j2 > /home/claude/logs/lean-build.log 2>&1"
+ ],
+ "exit_code": 2,
+ "wall_s": 2098.575,
+ "user_s": 3492.28,
+ "sys_s": 125.188,
+ "max_rss_kib": 461752
+}

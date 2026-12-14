@@ -1,0 +1,135 @@
+{
+ "assessment": "UNRESOLVED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "54e534f17960d0a4d5bcbad6a50ca71bc4bcda750c60c3b56100070a22342885",
+ "declarations": {
+  "records": 36,
+  "totals": {
+   "RESOURCE_LIMIT": 2,
+   "UNSUPPORTED_DEPENDENCY": 2,
+   "VERIFIED": 48
+  }
+ },
+ "declarations_in_closure": {
+  "ReductionChain.chain_20000": {
+   "ReductionChain.chain_20000": {
+    "detail": "dependency on an unsupported declaration",
+    "outcome": "UNSUPPORTED_DEPENDENCY",
+    "record": "ReductionChain.chain_20000"
+   },
+   "ReductionChain.chain_20000._proof_1_1": {
+    "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+    "outcome": "RESOURCE_LIMIT",
+    "record": "ReductionChain.chain_20000._proof_1_1"
+   }
+  }
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC10-fuel-exhaustion",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^12",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^12",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "88b264e3652cf2de3304bb43c40167c7cabf756f597ea0c2c0622d0cf7fd7aff",
+ "request_sha256": "c5bc01df12ee6c7da5806e9a286cb69b0485f8f726173da7baae6736d07155c1",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 0 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "32 verified \u00b7 4 unsupported \u00b7 0 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "36 records, 52 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 0,
+  "limits": {
+   "decl_fuel": "2^12",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 22040,
+  "timed_out": false,
+  "wall_s": 0.016
+ },
+ "targets": {
+  "ReductionChain.chain_20000": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 50,
+    "detail": "rests on unverified declarations ['ReductionChain.chain_20000._proof_1_1']",
+    "failure_class": "dependency_propagation",
+    "records": 34,
+    "status": "UNRESOLVED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "ced055b318213472441026d07f66a2a61c74a15846673f6d1b91f4e71678771a",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "thm at record 'ReductionChain.chain_20000'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "UNSUPPORTED_DEPENDENCY: dependency on an unsupported declaration",
+    "failure_class": "missing_feature",
+    "status": "UNRESOLVED"
+   }
+  }
+ }
+}

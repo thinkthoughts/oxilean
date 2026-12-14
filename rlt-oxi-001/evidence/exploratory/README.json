@@ -1,0 +1,11 @@
+{
+ "format": "rlt-oxi-001/exploratory/1",
+ "status": "EXPLORATORY — superseded by the registered comparison in evidence/comparative",
+ "why": "These comparative runs took place before the common outcome vocabulary and comparison rules (registry/outcomes.json) were registered. They used an ad-hoc row vocabulary (agree_verified, agree_rejected, dependency_propagation, missing_feature, resource_limit, export_compatibility, execution_error, possible_kernel_disagreement) and no per-cell common outcome.",
+ "runs": [
+  {"when": "2026-12-14 ~13:45-14:00 MST", "scope": "upstream fixtures only, OxiLean + Nanoda harness", "use": "developing the engine join; revealed that Nanoda reports internal Rust panics (ProjRecIndexed) that must be separated from rejections"},
+  {"when": "2026-12-14 ~14:00-14:15 MST", "scope": "corpus/corpus.json (U + N entries), repeated as tools changed", "use": "revealed that the control generator wrote structurally duplicate records (fixed: hash-consing) and that a Nanoda stack overflow is a resource limit"},
+  {"when": "2026-12-14 ~14:30 MST", "scope": "corpus/corpus.json, 48 entries", "files": "comparative-pre-registration/", "summary": {"agree_rejected": 23, "agree_verified": 3328, "dependency_propagation": 14, "execution_error": 2, "export_compatibility": 78, "resource_limit": 47, "possible_kernel_disagreement": 0}}
+ ],
+ "note": "Every tool change these runs prompted was made before registration. The registered comparison replays the same corpus (plus the RLT Lean entries) under the registered rules."
+}

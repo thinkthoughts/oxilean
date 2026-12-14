@@ -1,0 +1,7 @@
+--- Checking zero-dep invariant for: oxilean-kernel ---
+OK: oxilean-kernel has zero external runtime dependencies (workspace-internal deps allowed).
+--- Checking zero-dep invariant for: oxilean-export ---
+OK: oxilean-export has zero external runtime dependencies (workspace-internal deps allowed).
+--- Checking zero-dep invariant for: oxilean-verify ---
+OK: oxilean-verify has zero external runtime dependencies (workspace-internal deps allowed).
+All zero-dep checks passed.

@@ -1,0 +1,15 @@
+{
+ "argv": [
+  "cargo",
+  "test",
+  "--locked",
+  "-p",
+  "oxilean-export",
+  "--no-fail-fast"
+ ],
+ "exit_code": 0,
+ "wall_s": 18.836,
+ "user_s": 16.551,
+ "sys_s": 1.346,
+ "max_rss_kib": 237996
+}

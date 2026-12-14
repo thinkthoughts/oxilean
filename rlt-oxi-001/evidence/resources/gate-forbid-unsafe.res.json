@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "bash",
+  "scripts/gate-forbid-unsafe.sh",
+  "oxilean-kernel",
+  "oxilean-export",
+  "oxilean-verify"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.019,
+ "user_s": 0.009,
+ "sys_s": 0.0,
+ "max_rss_kib": 13880
+}

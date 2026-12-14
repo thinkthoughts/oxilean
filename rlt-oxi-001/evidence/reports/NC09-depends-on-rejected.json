@@ -1,0 +1,138 @@
+{
+ "assessment": "PROOF_REJECTED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "fcda722f1c4543b159c080222000affd20698cb43124ae6e12936a6a21703e2f",
+ "declarations": {
+  "records": 5,
+  "totals": {
+   "REJECTED": 1,
+   "REJECTED_DEPENDENCY": 1,
+   "VERIFIED": 8
+  }
+ },
+ "declarations_in_closure": {
+  "KGuardCollision.uses_bad": {
+   "KGuardCollision.bad": {
+    "detail": "TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"c\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"h\")), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(3))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"Eq\")), \"rec\")), [Level(Succ(Level(Zero))), Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(5))))), Lam(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"KGuardCollision\")), 3997464330)), \"_hygCtx\")), \"_hyg\")), 55)), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), [])))), Lam(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"KGuardCollision\")), 3997464330)), \"_hygCtx\")), \"_hyg\")), 57)), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(6))))), BVar(0)), Const(Name(Str(Name(Anonymous), \"Nat\")), [])))), BVar(0)), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), BVar(1))), BVar(0))))), got: Pi(Default, Name(Str(Name(Anonymous), \"c\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"h\")), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Pi(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Pi(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(3))))), Lam(Default, Name(Str(Name(Anonymous), \"y1\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y2\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), Lam(Default, Name(Str(Name(Anonymous), \"y3\")), Const(Name(Str(Name(Str(Name(Anonymous), \"KGuardCollision\")), \"A\")), []), BVar(0))))), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), BVar(0)), BVar(0))))), context: \"checking (\u03bb c : KGuardCollision.A, (\u03bb h : (((Eq.{1} (KGuardCollision.A \u2192 (KGuardCollision.A \u2192 (KGuardCollision.A \u2192 KGuardCollision.A)))) (\u03bb y1 : KGuardCollision.A, (\u03bb y2 : KGuardCollision.A, (\u03bb y3 : KGuardCollision.A, #3)))) (\u03bb y1 : KGuardCollision.A, (\u03bb y2 : KGuardCollision.A, (\u03bb y3 : KGuardCollision.A, #0)))), (\u03bb m : Nat, ((Eq.refl.{1} Nat) #0))))\" }",
+    "outcome": "REJECTED",
+    "record": "KGuardCollision.bad"
+   },
+   "KGuardCollision.uses_bad": {
+    "detail": "depends on rejected declaration 'KGuardCollision.bad'",
+    "outcome": "REJECTED_DEPENDENCY",
+    "record": "KGuardCollision.uses_bad"
+   }
+  }
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC09-depends-on-rejected",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "9f8648432b76c0793caa0797882c534bc0867a49f2964c147ac2fe9b55eb5a81",
+ "request_sha256": "864a9231fd338ce70688cc871dc61380a19e96fe472fc798d116463123b5944a",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 1 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "3 verified \u00b7 0 unsupported \u00b7 2 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "5 records, 10 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 1,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 22040,
+  "timed_out": false,
+  "wall_s": 0.008
+ },
+ "targets": {
+  "KGuardCollision.uses_bad": {
+   "axiom_policy": {
+    "axioms": [
+     "KGuardCollision.A"
+    ],
+    "detail": "axioms ['KGuardCollision.A'] within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 10,
+    "detail": "rests on rejected declarations ['KGuardCollision.bad']",
+    "failure_class": "dependency_propagation",
+    "note": "proof rejection, not mathematical refutation",
+    "records": 5,
+    "status": "FAILED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "8cf82fb1ba985125e19c9b5be6f233d5f1207bc0554035375e819aebe5400958",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "thm at record 'KGuardCollision.uses_bad'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "REJECTED_DEPENDENCY: depends on rejected declaration 'KGuardCollision.bad'",
+    "note": "proof rejection, not mathematical refutation",
+    "status": "FAILED"
+   }
+  }
+ }
+}

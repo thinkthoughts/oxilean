@@ -1,0 +1,80 @@
+{
+ "assessment": "INVALID",
+ "backend": "oxilean-verify",
+ "declarations": {},
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC15c-malformed-export",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "d7f019a9606af476aeca52f956e877f524fa1588c3bc2d68896b1e364da30a6b",
+ "request_sha256": "100d487636d059f9f3199f1ea1a30d411c6d29e12118cad2ddaa7f42f759a803",
+ "requirements": {
+  "backend_execution": {
+   "detail": "backend refused the malformed input (exit 2): oxilean-verify: /home/claude/work/controls-final/NC15-malformed-export/c-duplicate-index.ndjson: broken export file at line 41, byte 0: duplicate expr index 22 (already defined) (this is a broken file, not a rejected proof)",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "RLT reader: line 41: malformed or duplicate expression record 22",
+   "status": "FAILED"
+  }
+ },
+ "resources": {
+  "exit_code": 2,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 334064,
+  "timed_out": false,
+  "wall_s": 0.005
+ },
+ "targets": {}
+}

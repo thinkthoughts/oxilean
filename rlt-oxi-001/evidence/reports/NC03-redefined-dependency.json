@@ -1,0 +1,133 @@
+{
+ "assessment": "NOT_ESTABLISHED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "15cecba8f5806880180dafe98c8ec359910106a8aede1a9e54d3e452d4d228e3",
+ "declarations": {
+  "records": 23,
+  "totals": {
+   "VERIFIED": 38
+  }
+ },
+ "declarations_in_closure": {
+  "simple_add": {}
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC03-redefined-dependency",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "--compare",
+   "<challenge>",
+   "--theorems",
+   "simple_add",
+   "--axioms",
+   "propext,Classical.choice,Quot.sound",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "8e0c11c6d4e30011bd24313a9a6e30a4bf045072623dcc8b754dbced808b53b9",
+ "request_sha256": "f130691d7dfd562794e4902d43a53735db1c164d2f15d801113a753653263df0",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 3 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "23 verified \u00b7 0 unsupported \u00b7 0 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export and challenge match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "23 records, 38 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 3,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 21912,
+  "timed_out": false,
+  "wall_s": 0.024
+ },
+ "targets": {
+  "simple_add": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 38,
+    "detail": "all 23 records of the closure verified",
+    "records": 23,
+    "status": "SATISFIED"
+   },
+   "statement_correspondence": {
+    "backend_established": false,
+    "backend_statement": "identical",
+    "challenge_records_differing": [
+     "instAddNat"
+    ],
+    "challenge_statement_closure_sha256": "fc8c42369ffbaf0d0d6ca8ea97279d371d9468501324eb746dc1bd7a96c12c4a",
+    "detail": "a definition the statement rests on differs from the challenge (RLT and backend agree)",
+    "rlt_statement_closure_sha256": "8fc6aeb251f47897ed1ce88ad12758d0a2a14826e6d675c3955d8e97c1a660a4",
+    "rlt_statement_identical": true,
+    "status": "FAILED"
+   },
+   "target_present": {
+    "detail": "thm at record 'simple_add'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "verified by the backend",
+    "status": "SATISFIED"
+   }
+  }
+ }
+}

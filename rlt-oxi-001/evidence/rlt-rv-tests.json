@@ -1,0 +1,21 @@
+{
+ "format": "rlt-oxi-001/rlt-rv-tests/1",
+ "note": "python -m unittest discover -s tests -t . (rlt-rv) and -s sdk/tests -t sdk/tests (SDK), OxiLean absent unless stated",
+ "rlt_rv_baseline_dc99754": {
+  "ran": 128,
+  "result": "FAILED (failures=1, skipped=25)",
+  "failures": [
+   "test_clean_tree_passes (tests.test_replay.ReplayPropagation.test_clean_tree_passes)"
+  ]
+ },
+ "rlt_rv_branch": {
+  "ran": 152,
+  "result": "FAILED (failures=1, skipped=27)",
+  "failures": [
+   "test_clean_tree_passes (tests.test_replay.ReplayPropagation.test_clean_tree_passes)"
+  ]
+ },
+ "baseline_failure_cause": "tests.test_replay step 8/8 (RLT-RV-004 isolated execution) exits 2 instead of 3 in this container: rlt_rv.compare.sandbox.probe reports IsolationUnavailable as root here; identical on the unmodified baseline; the 152 regression tests inside the nested replay pass",
+ "sdk_test_sdk_py_baseline_dc99754": "Ran 16 tests, OK (skipped=4)",
+ "sdk_test_sdk_py_branch": "Ran 16 tests, OK (skipped=4)"
+}

@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "bash",
+  "scripts/gate-determinism.sh"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.263,
+ "user_s": 0.131,
+ "sys_s": 0.03,
+ "max_rss_kib": 54328
+}

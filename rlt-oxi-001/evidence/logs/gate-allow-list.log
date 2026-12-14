@@ -1,0 +1,38 @@
+--- Checking allow-list file exists: verify/allowed-deps.txt ---
+OK: verify/allowed-deps.txt exists.
+Allowed crates:
+  bumpalo
+  cfg-if
+  futures-core
+  futures-task
+  futures-util
+  js-sys
+  once_cell
+  oxilean-export
+  oxilean-kernel
+  oxilean-verify
+  oxilean-verify-wasm
+  pin-project-lite
+  proc-macro2
+  quote
+  slab
+  syn
+  unicode-ident
+  wasm-bindgen
+  wasm-bindgen-macro
+  wasm-bindgen-macro-support
+  wasm-bindgen-shared
+--- Validating oxilean-kernel runtime dep closure against allow-list ---
+oxilean-kernel runtime dep tree (crate names, incl. the root):
+  oxilean-kernel
+--- Validating oxilean-export runtime dep closure against allow-list ---
+oxilean-export runtime dep tree (crate names, incl. the root):
+  oxilean-export
+  oxilean-kernel
+--- Validating oxilean-verify runtime dep closure against allow-list ---
+oxilean-verify runtime dep tree (crate names, incl. the root):
+  oxilean-export
+  oxilean-kernel
+  oxilean-verify
+OK: the full runtime dependency closure of [oxilean-kernel oxilean-export oxilean-verify] is in the allow-list.
+All allow-list checks passed.

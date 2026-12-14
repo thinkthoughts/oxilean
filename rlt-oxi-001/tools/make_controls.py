@@ -245,6 +245,16 @@ def build(src: Path, out: Path) -> list[dict]:
         "chain 4000000000 = true needs ~4e9 head steps; a 2 s deadline must yield unsupported, never rejected. "
         "The adapter's whole-run timeout is exercised separately with wall_timeout_s (see NC12b in the tests)")
 
+    add("NC12b-memory-limit", "no per-declaration deadline: the adapter's address-space limit contains the run",
+        "B: resource limits (memory)", "ReductionChain.ndjson", {"export": f},
+        {"export": "export", "targets": ["ReductionChain.chain_big"], "permitted_axioms": STD_AXIOMS,
+         "limits": {"decl_fuel": "2^62", "decl_timeout_s": None, "memory_mib": 2048, "wall_timeout_s": 300}},
+        {"plain_exit": 0, "decls_not": {"ReductionChain.chain_big": "verified"}},
+        {"assessment": "UNRESOLVED", "unresolved": ["backend_execution"]},
+        "without a deadline oxilean-verify's memory grows without bound on chain 4000000000 (observed: OOM-killed at "
+        "5.5 GB after 62 s); under the adapter's 2 GiB address-space limit it aborts and the run is UNRESOLVED. "
+        "The CLI-level run uses the default fuel (2^24), which ends it at once")
+
     # ---- unsafe declarations ------------------------------------------------------------
     d = fresh("simple_add.ndjson")
     _, _, thm = d.decl(T)

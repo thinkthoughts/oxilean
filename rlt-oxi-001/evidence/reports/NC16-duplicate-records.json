@@ -1,0 +1,120 @@
+{
+ "assessment": "UNRESOLVED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "3c2037bbab1aa6eb04fcc51b8da602832f69e04cd78b7415ec77f7503f3a80b9",
+ "declarations": {
+  "records": 24,
+  "totals": {
+   "VERIFIED": 39
+  }
+ },
+ "declarations_in_closure": {
+  "RLT.natAgain": {}
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC16-duplicate-records",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "fcbbd7f18448833512dd5b4738614e4bb54fbb046d447273e5a8397ec6524304",
+ "request_sha256": "f87644285ae48f883c7d1ceabca261622373607ba7bee9c220e4655189ea39c5",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 0 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "24 verified \u00b7 0 unsupported \u00b7 0 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "24 records, 39 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 0,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 334064,
+  "timed_out": false,
+  "wall_s": 0.01
+ },
+ "targets": {
+  "RLT.natAgain": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 5,
+    "detail": "all 2 records of the closure verified",
+    "records": 2,
+    "status": "SATISFIED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "9de34e1d80ec627418e30b1990f133f4557cf5484f7a6e737dcf8a79ca62deb1",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "def at record 'RLT.natAgain'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "verified by the backend",
+    "status": "SATISFIED"
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "argv": [
+  "bash",
+  "scripts/gate-allow-list.sh"
+ ],
+ "exit_code": 0,
+ "wall_s": 0.665,
+ "user_s": 0.326,
+ "sys_s": 0.125,
+ "max_rss_kib": 54020
+}

@@ -1,0 +1,128 @@
+{
+ "assessment": "PROOF_REJECTED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "e5f87ba85fdb9a956412b3598537daf5680405b3b8a285707e985546dacc3192",
+ "declarations": {
+  "records": 25,
+  "totals": {
+   "REJECTED": 1,
+   "VERIFIED": 39
+  }
+ },
+ "declarations_in_closure": {
+  "RLT.safeUsesUnsafe": {
+   "RLT.safeUsesUnsafe": {
+    "detail": "Other(\"invalid declaration 'RLT.safeUsesUnsafe': it uses unsafe declaration 'RLT.unsafeAdd'\")",
+    "outcome": "REJECTED",
+    "record": "RLT.safeUsesUnsafe"
+   }
+  }
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC13-unsafe",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^24",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "a86ab7d595bfce27a36b02bc2b78502502e157cf52855aae5a44edccde819931",
+ "request_sha256": "faba63efdbb6216658a5635b99d79a2deff26dd30e88caa37c2d7641df282301",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 1 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "24 verified \u00b7 0 unsupported \u00b7 1 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "25 records, 40 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 1,
+  "limits": {
+   "decl_fuel": "2^24",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 334064,
+  "timed_out": false,
+  "wall_s": 0.011
+ },
+ "targets": {
+  "RLT.safeUsesUnsafe": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "closure holds unsafe or partial declarations ['RLT.unsafeAdd']",
+    "status": "FAILED"
+   },
+   "dependency_closure": {
+    "declarations": 22,
+    "detail": "all 13 records of the closure verified",
+    "records": 13,
+    "status": "SATISFIED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "35bea200ed3c5f1ba50ba7d700486f6839083929bdced5457391f5a4ec000403",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "def at record 'RLT.safeUsesUnsafe'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "REJECTED: Other(\"invalid declaration 'RLT.safeUsesUnsafe': it uses unsafe declaration 'RLT.unsafeAdd'\")",
+    "note": "proof rejection, not mathematical refutation",
+    "status": "FAILED"
+   }
+  }
+ }
+}

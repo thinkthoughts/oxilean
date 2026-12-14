@@ -1,0 +1,7 @@
+--- Checking #![forbid(unsafe_code)] in: crates/oxilean-kernel/src/lib.rs ---
+OK: #![forbid(unsafe_code)] present in crates/oxilean-kernel/src/lib.rs
+--- Checking #![forbid(unsafe_code)] in: crates/oxilean-export/src/lib.rs ---
+OK: #![forbid(unsafe_code)] present in crates/oxilean-export/src/lib.rs
+--- Checking #![forbid(unsafe_code)] in: crates/oxilean-verify/src/lib.rs ---
+OK: #![forbid(unsafe_code)] present in crates/oxilean-verify/src/lib.rs
+All forbid-unsafe checks passed.

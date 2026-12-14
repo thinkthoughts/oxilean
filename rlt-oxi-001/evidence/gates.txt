@@ -1,0 +1,4 @@
+gate-zero-deps 0
+gate-allow-list 0
+gate-forbid-unsafe 0
+gate-determinism 0

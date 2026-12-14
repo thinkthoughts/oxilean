@@ -1,0 +1,223 @@
+warning: /home/claude/oxilean/crates/oxilean-build/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-std/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-runtime/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-infoview/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-doc/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-export/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-tui/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-library/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-cli/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-lint/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilake/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-kernel/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-syntax/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-meta/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-codegen/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-elab/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-parse/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+   Compiling oxilean-verify v0.1.7 (/home/claude/oxilean/crates/oxilean-verify)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.94s
+     Running unittests src/lib.rs (target/debug/deps/oxilean_verify-253e2628ace04d19)
+
+running 47 tests
+test cli::tests::all_flags_together ... ok
+test cli::tests::attached_option_forms ... ok
+test cli::tests::color_wraps_glyph_in_ansi ... ok
+test cli::tests::compare_flags_build_a_compare_config ... ok
+test cli::tests::compare_needs_exactly_one_input ... ok
+test cli::tests::decl_line_glyphs_no_color ... ok
+test cli::tests::decl_fuel_and_timeout_override_the_preset ... ok
+test cli::tests::double_dash_forces_positional ... ok
+test cli::tests::help_flag ... ok
+test cli::tests::format_ms_rounding ... ok
+test cli::tests::json_requires_value ... ok
+test cli::tests::limits_presets_carry_decl_fuel ... ok
+test cli::tests::limits_bad_value ... ok
+test cli::tests::no_color_env_via_color_default ... ok
+test cli::tests::require_pinned_header_flag ... ok
+test cli::tests::no_files_is_usage_error ... ok
+test cli::tests::single_file_defaults ... ok
+test cli::tests::summary_line_uses_middle_dot_and_words ... ok
+test cli::tests::stack_size_flag ... ok
+test cli::tests::theorems_and_axioms_need_compare ... ok
+test cli::tests::version_flag ... ok
+test cli::tests::unknown_flag_is_usage_error ... ok
+test cli::tests::version_names_the_bundled_exporter_and_its_toolchain ... ok
+test compare::tests::a_changed_definition_is_not_established ... ok
+test compare::tests::a_different_statement_is_not_established ... ok
+test compare::tests::a_forbidden_axiom_is_not_established ... ok
+test compare::tests::a_missing_challenge_declaration_is_not_established ... ok
+test compare::tests::a_named_target_must_be_a_theorem_of_the_challenge ... ok
+test compare::tests::a_target_stated_as_an_axiom_is_not_established ... ok
+test compare::tests::collect_consts_sees_every_constant_once ... ok
+test compare::tests::an_honest_solution_is_established ... ok
+test compare::tests::targets_are_found_from_sorry ... ok
+test jsonw::tests::empty_array ... ok
+test jsonw::tests::empty_object ... ok
+test jsonw::tests::escaping ... ok
+test compare::tests::sorry_in_the_solution_is_not_established ... ok
+test jsonw::tests::nested_shape_is_stable ... ok
+test jsonw::tests::null_field ... ok
+test report::tests::accumulator_groups_unsupported_and_lists_rejections ... ok
+test report::tests::render_report_without_meta_emits_nulls ... ok
+test report::tests::render_report_golden ... ok
+test report::tests::unsupported_decl_list_is_capped_but_count_is_exact ... ok
+test sha256::tests::empty_string ... ok
+test sha256::tests::abc ... ok
+test sha256::tests::incremental_matches_oneshot ... ok
+test sha256::tests::two_block_vector ... ok
+test sha256::tests::long_message_multi_block ... ok
+
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running unittests src/main.rs (target/debug/deps/oxilean_verify-b9726eecc8c6169a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli_integration.rs (target/debug/deps/cli_integration-37ffaa03a881c282)
+
+running 24 tests
+test a_bundle_that_lies_about_its_constructors_exits_one ... ok
+test a_recursor_rule_that_is_not_the_kernels_exits_one_and_proves_nothing ... ok
+test a_recursor_record_under_a_name_lean_never_gives_exits_one_and_proves_nothing ... ok
+test declaration_lean_kernel_rejects_exits_one ... ok
+test deep_fixtures_verify_on_the_tools_own_stack_and_their_false_theorems_are_rejected ... ok
+test congruence_first_fixture_verifies_all_but_the_theorem_lean_rejects ... ok
+test happy_path_exits_zero ... ok
+test help_exits_zero_and_documents_exit_codes ... ok
+test json_full_adds_per_decl_list ... ok
+test json_report_can_be_written_to_a_file ... ok
+test json_report_is_well_formed_and_has_pins ... ok
+test json_reports_are_deterministic_after_timing_normalisation ... ok
+test malformed_input_exits_two_and_is_not_a_rejection ... ok
+test missing_file_exits_two ... ok
+test no_args_exits_two ... ok
+test projection_out_of_a_proposition_exits_one ... ok
+test projections_out_of_recursive_and_indexed_inductives_exit_zero ... ok
+test quiet_suppresses_per_decl_lines_but_keeps_summary ... ok
+test rejected_declaration_exits_one ... ok
+test summary_line_format_uses_three_named_buckets ... ok
+test two_runs_are_byte_identical_after_timing_normalisation ... ok
+test unknown_flag_exits_two ... ok
+test version_exits_zero_and_names_pins ... ok
+test fixture_three_bucket_splits_are_pinned ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.72s
+
+     Running tests/replay_gate.rs (target/debug/deps/replay_gate-3c72491a3f2b5a20)
+
+running 5 tests
+test planted_changed_constructor_is_rejected ... ignored, needs the full Init export: OXILEAN_LIBRARY_EXPORT
+test planted_changed_recursor_rule_is_rejected ... ignored, needs the full Init export: OXILEAN_LIBRARY_EXPORT
+test planted_changed_type_is_rejected ... ignored, needs the full Init export: OXILEAN_LIBRARY_EXPORT
+test planted_changed_value_is_rejected ... ignored, needs the full Init export: OXILEAN_LIBRARY_EXPORT
+test replay_gate ... ignored, needs the full Init export: OXILEAN_LIBRARY_EXPORT and OXILEAN_LIBRARY_EXPECTED
+
+test result: ok. 0 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests oxilean_verify
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

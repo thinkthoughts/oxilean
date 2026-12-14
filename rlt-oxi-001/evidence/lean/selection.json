@@ -1,0 +1,10 @@
+{
+ "format": "rlt-oxi-001/lean-selection/1",
+ "rlt_commit": "06763c72114953a9b1f2251b8e7d993aae9674a6",
+ "rlt_lean_toolchain": "leanprover/lean4:v4.34.0-rc2",
+ "lean_used": "v4.37.0-rc1 (0b77e12952ad39077d80d8bd6b66d601f225c321), the toolchain of OxiLean's pinned bundled exporter",
+ "source_list": "scripts/verify.sh lean_files at the SDK pin (24 files RLT checks natively with Lean)",
+ "selection_rule": "bounded: the 10 files of that list chosen by size (<= 15 KB) across the milestones RLT-001, M2, M3a, M3d, RLT-005, RLT-006, RLT-007, PROVER-002",
+ "files": ["RLT001.lean", "Generated.lean", "M2Generated.lean", "M3aGenerated.lean", "M3dGenerated.lean",
+           "RLT005Direct.lean", "RLT005Readings.lean", "RLT006BGP212.lean", "RLT007S3.lean", "ProverDefinitions.lean"]
+}

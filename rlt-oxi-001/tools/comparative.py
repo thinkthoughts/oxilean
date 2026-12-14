@@ -63,7 +63,7 @@ def main() -> int:
         nat = native.get(ent["id"])
         for row in m["rows"]:
             row["lean_native"] = None
-            if nat is not None and nat.get("module_prefix") and row["record"].startswith(nat["module_prefix"]):
+            if nat is not None and row["record"] in set(nat.get("declarations", [])):
                 row["lean_native"] = "accepted" if nat["exit_code"] == 0 else "file_rejected"
                 closures = {e: row["engines"][e]["closure"] for e in row["engines"]}
                 if nat["exit_code"] == 0 and any(c == "rejected" for c in closures.values()):

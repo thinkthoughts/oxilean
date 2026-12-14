@@ -1,0 +1,1122 @@
+[
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-CongruenceFirst",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21096,
+   "timed_out": false,
+   "wall_s": 0.068
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-CongruenceFirst",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21096,
+   "timed_out": false,
+   "wall_s": 0.035
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-CtorListLie",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21104,
+   "timed_out": false,
+   "wall_s": 0.01
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "rlt-oxi-nanoda-perdecl: refused input: invalid inductive block at line 79: inductive 13 must list exactly its constructors in this block without duplicates",
+  "engine": "nanoda",
+  "entry": "U-CtorListLie",
+  "identity": {},
+  "resources": {
+   "exit_code": 2,
+   "max_rss_kib_children": 21104,
+   "timed_out": false,
+   "wall_s": 0.004
+  },
+  "status": "refused"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-DeepTerm",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21104,
+   "timed_out": false,
+   "wall_s": 0.012
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-DeepTerm",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21104,
+   "timed_out": false,
+   "wall_s": 0.012
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-KGuardCollision",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21112,
+   "timed_out": false,
+   "wall_s": 0.006
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-KGuardCollision",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21112,
+   "timed_out": false,
+   "wall_s": 0.007
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-Nat.add_succ",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21116,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "rlt-oxi-nanoda-perdecl: refused input: export format version is less than the minimum supported version. Found 3.0.0, but min supported is 3.1.0",
+  "engine": "nanoda",
+  "entry": "U-Nat.add_succ",
+  "identity": {},
+  "resources": {
+   "exit_code": 2,
+   "max_rss_kib_children": 21116,
+   "timed_out": false,
+   "wall_s": 0.005
+  },
+  "status": "refused"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-NestedReduction",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21124,
+   "timed_out": false,
+   "wall_s": 0.062
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-NestedReduction",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21124,
+   "timed_out": false,
+   "wall_s": 0.035
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-Parity.isEven",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21512,
+   "timed_out": false,
+   "wall_s": 0.069
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-Parity.isEven",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21512,
+   "timed_out": false,
+   "wall_s": 0.031
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-ProjOutOfProp",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21524,
+   "timed_out": false,
+   "wall_s": 0.012
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-ProjOutOfProp",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21524,
+   "timed_out": false,
+   "wall_s": 0.006
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-ProjRecIndexed",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21528,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-ProjRecIndexed",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21528,
+   "timed_out": false,
+   "wall_s": 0.007
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-QuotPartialApp",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21532,
+   "timed_out": false,
+   "wall_s": 0.024
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-QuotPartialApp",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21532,
+   "timed_out": false,
+   "wall_s": 0.011
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-RecNameFlat",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21532,
+   "timed_out": false,
+   "wall_s": 0.007
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-RecNameFlat",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21532,
+   "timed_out": false,
+   "wall_s": 0.014
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-RecNameMixedStyle",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21536,
+   "timed_out": false,
+   "wall_s": 0.006
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-RecNameMixedStyle",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21536,
+   "timed_out": false,
+   "wall_s": 0.011
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-RecRuleControl",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-RecRuleControl",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.007
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-RecRuleJunk",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-RecRuleJunk",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.005
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "U-RecRuleTruth",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.005
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "U-RecRuleTruth",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 21540,
+   "timed_out": false,
+   "wall_s": 0.01
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-ReductionChain",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 21544,
+   "timed_out": false,
+   "wall_s": 0.05
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-ReductionChain",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.047
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-SharedSubterms",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-SharedSubterms",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-Syntax",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.05
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-Syntax",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.027
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-Tree_Forest",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.005
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-Tree_Forest",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.007
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-Tree_Forest_full",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.025
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-Tree_Forest_full",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.014
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-point_swap_swap",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.016
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-point_swap_swap",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.008
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-simple_add",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.012
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-simple_add",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 30608,
+   "timed_out": false,
+   "wall_s": 0.016
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "U-init-2000",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201732,
+   "timed_out": false,
+   "wall_s": 0.776
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "U-init-2000",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.417
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC01-wrong-statement-challenge",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.015
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC01-wrong-statement-challenge",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.02
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC01-wrong-statement-solution",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC01-wrong-statement-solution",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.013
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC02-matching-challenge-challenge",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.011
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC02-matching-challenge-challenge",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.011
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC02-matching-challenge-solution",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.01
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC02-matching-challenge-solution",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.008
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC03-redefined-dependency-challenge",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC03-redefined-dependency-challenge",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.009
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC03-redefined-dependency-solution",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.02
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC03-redefined-dependency-solution",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.014
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "N-NC04-invalid-proof-term-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.021
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "N-NC04-invalid-proof-term-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.023
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC05-admitted-proof-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.02
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC05-admitted-proof-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.014
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC06-unexpected-axiom-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC06-unexpected-axiom-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.013
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC07-missing-target-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.019
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC07-missing-target-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.013
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "N-NC08-missing-dependency-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "N-NC08-missing-dependency-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.012
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "N-NC09-depends-on-rejected-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.022
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "nanoda",
+  "entry": "N-NC09-depends-on-rejected-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.018
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC10-fuel-exhaustion-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.017
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC10-fuel-exhaustion-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.103
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC11-depends-on-unsupported-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.023
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "N-NC11-depends-on-unsupported-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 201744,
+   "timed_out": false,
+   "wall_s": 0.102
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC12-deadline-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 334152,
+   "timed_out": false,
+   "wall_s": 2.765
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "exit -6 after 52 declarations: thread '<unknown>' (18753) has overflowed its stack\nfatal runtime error: stack overflow, aborting",
+  "engine": "nanoda",
+  "entry": "N-NC12-deadline-export",
+  "identity": {},
+  "resources": {
+   "exit_code": -6,
+   "max_rss_kib_children": 967316,
+   "timed_out": false,
+   "wall_s": 4.103
+  },
+  "status": "resource_limit"
+ },
+ {
+  "detail": "exit 1",
+  "engine": "oxilean",
+  "entry": "N-NC13-unsafe-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 1,
+   "max_rss_kib_children": 967316,
+   "timed_out": false,
+   "wall_s": 0.026
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "unsafe and partial definitions not supported; found Unsafe",
+  "engine": "nanoda",
+  "entry": "N-NC13-unsafe-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 2,
+   "max_rss_kib_children": 967316,
+   "timed_out": false,
+   "wall_s": 0.015
+  },
+  "status": "refused"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "N-NC16-duplicate-records-export",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 967316,
+   "timed_out": false,
+   "wall_s": 0.026
+  },
+  "status": "ok"
+ },
+ {
+  "detail": "Attempted to insert duplicate Expr; not supported by this checker",
+  "engine": "nanoda",
+  "entry": "N-NC16-duplicate-records-export",
+  "identity": {},
+  "resources": {
+   "exit_code": 2,
+   "max_rss_kib_children": 967316,
+   "timed_out": false,
+   "wall_s": 0.015
+  },
+  "status": "refused"
+ }
+]

@@ -1,0 +1,325 @@
+warning: /home/claude/oxilean/crates/oxilean-cli/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-syntax/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-library/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-meta/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-export/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-tui/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-build/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-std/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilake/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-doc/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-infoview/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-verify-wasm/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-lint/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-runtime/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-parse/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-kernel/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-codegen/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: /home/claude/oxilean/crates/oxilean-elab/Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+   Compiling oxilean-export v0.1.7 (/home/claude/oxilean/crates/oxilean-export)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.03s
+     Running unittests src/lib.rs (target/debug/deps/oxilean_export-2d410ac4cd25ba8e)
+
+running 2 tests
+test header::tests::pinned_header_has_no_mismatch ... ok
+test header::tests::other_lean_is_named ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fixtures_end_to_end.rs (target/debug/deps/fixtures_end_to_end-6f43f5357508df6f)
+
+running 20 tests
+test ctor_list_lie_parses_with_exact_counts ... ok
+test deep_term_parses_with_exact_counts ... ok
+test k_guard_collision_parses_with_exact_counts ... ok
+test nat_add_succ_parses_with_exact_counts ... ok
+test nat_add_succ_thm_golden_shape ... ok
+test nested_reduction_parses_with_exact_counts ... ok
+test congruence_first_parses_with_exact_counts ... ok
+test point_swap_swap_parses_with_exact_counts ... ok
+test proj_out_of_prop_parses_with_exact_counts ... ok
+test proj_rec_indexed_parses_with_exact_counts ... ok
+test parity_is_even_parses_with_exact_counts ... ok
+test quot_partial_app_parses_with_exact_counts ... ok
+test rec_rule_fixtures_parse_with_exact_counts ... ok
+test rec_name_fixtures_parse_with_exact_counts ... ok
+test reduction_chain_parses_with_exact_counts ... ok
+test shared_subterms_parses_with_exact_counts ... ok
+test simple_add_parses_with_exact_counts ... ok
+test tree_forest_full_parses_with_exact_counts ... ok
+test tree_forest_parses_with_exact_counts ... ok
+test syntax_parses_with_exact_counts ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/malformed_input.rs (target/debug/deps/malformed_input-14adb51020c38b2d)
+
+running 47 tests
+test bad_binder_info_is_malformed ... ok
+test bad_escape_is_malformed ... ok
+test bad_hints_is_malformed ... ok
+test bad_quot_kind_is_malformed ... ok
+test bad_safety_is_malformed ... ok
+test bomb_without_decl_parses_fine ... ok
+test budget_is_configurable_via_limits ... ok
+test bvar_out_of_u32_range_is_malformed ... ok
+test doubling_app_bomb_materializes_as_shared_dag_not_exploded ... ok
+test doubling_level_bomb_is_budget_capped_not_oom ... ok
+test duplicate_json_keys_are_malformed ... ok
+test empty_input_is_malformed ... ok
+test first_record_not_meta_is_malformed ... ok
+test format_3_0_0_is_accepted ... ok
+test forward_name_reference_is_malformed ... ok
+test forward_reference_is_malformed ... ok
+test garbage_bytes_are_malformed ... ok
+test duplicate_index_is_malformed ... ok
+test giant_array_nesting_hits_depth_limit_not_stack ... ok
+test giant_nesting_through_full_reader_is_malformed ... ok
+test json_all_simple_escapes_decode ... ok
+test json_error_positions_are_byte_offsets ... ok
+test json_parses_booleans_and_null ... ok
+test json_parses_floats_and_negatives ... ok
+test json_rejects_leading_zero_numbers ... ok
+test json_rejects_trailing_bytes ... ok
+test json_scalar_line_is_malformed ... ok
+test legacy_major_version_is_unsupported_with_named_feature ... ok
+test lone_high_surrogate_is_malformed ... ok
+test lone_low_surrogate_is_malformed ... ok
+test max_with_three_elements_is_malformed ... ok
+test missing_meta_fields_are_malformed ... ok
+test natval_as_number_is_malformed ... ok
+test natval_with_junk_digits_is_malformed ... ok
+test natval_with_sign_is_malformed ... ok
+test negative_index_is_malformed ... ok
+test nesting_within_limit_parses ... ok
+test non_contiguous_index_is_malformed ... ok
+test seeded_index_zero_cannot_be_redefined ... ok
+test truncated_json_line_is_malformed ... ok
+test truncated_meta_is_malformed ... ok
+test unescaped_control_char_is_malformed ... ok
+test unknown_discriminator_is_malformed ... ok
+test unparseable_version_is_malformed ... ok
+test valid_surrogate_pair_decodes ... ok
+test giant_object_nesting_hits_depth_limit_not_stack ... ok
+test wrong_major_version_is_unsupported_with_named_feature ... ok
+
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/natval_bignat.rs (target/debug/deps/natval_bignat-1925672b421eb510)
+
+running 4 tests
+test kilodigit_natval_roundtrips ... ok
+test leading_zeros_normalize_but_preserve_value ... ok
+test ten_to_the_thirty_roundtrips_through_bignat ... ok
+test u64_boundary_values_roundtrip ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/replay_bundles.rs (target/debug/deps/replay_bundles-d89dfbb0f1c3462f)
+
+running 20 tests
+test a_bundle_refused_at_a_constructor_leaves_no_type_behind ... ok
+test a_bundle_refused_at_its_recursor_installs_nothing ... ok
+test a_bundle_that_lies_about_its_constructors_installs_nothing ... ok
+test a_constructor_record_is_tied_to_its_name_its_type_and_its_place ... ok
+test a_family_flagged_nested_with_no_nested_occurrence_is_rejected ... ok
+test a_file_that_declares_nat_pred_is_believed_about_it_and_not_the_reducer ... ok
+test a_recursor_record_is_the_recursor_of_the_type_it_is_named_after ... ok
+test a_recursor_under_a_siblings_name_cannot_stand_in_for_the_sibling ... ok
+test a_rejected_name_blocks_its_dependents_even_when_a_constant_of_that_name_is_present ... ok
+test a_rejected_name_cannot_be_declared_again ... ok
+test a_second_quot_record_for_a_primitive_declares_it_again ... ok
+test a_theorem_record_whose_type_is_not_a_proposition_is_rejected ... ok
+test an_auxiliary_recursor_record_is_named_under_the_first_type_of_a_mutual_block ... ok
+test an_auxiliary_recursor_record_is_numbered_from_one ... ok
+test an_inductive_whose_index_mentions_it_is_rejected_with_its_recursor_supplied ... ok
+test an_unsupported_name_defers_its_dependents_even_when_a_constant_of_that_name_is_present ... ok
+test nested_recursor_records_carry_leans_names ... ok
+test the_rules_of_a_recursor_record_are_its_constructors_in_order ... ok
+test what_a_bundle_says_beyond_its_declaration_is_held_to_the_derivation ... ok
+test a_bundle_cut_short_by_a_resource_limit_leaves_nothing_behind ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.25s
+
+     Running tests/replay_installed.rs (target/debug/deps/replay_installed-6c57b0c4cbc3c53b)
+
+running 7 tests
+test a_quot_record_and_quot_sound_are_type_checked_before_they_are_compared ... ok
+test a_recursor_record_is_type_checked_before_it_is_compared ... ok
+test a_recursor_record_under_a_flat_name_is_refused_with_the_name_lean_gives ... ok
+test a_recursor_rule_with_an_ill_typed_proof_term_is_refused_and_proves_nothing ... ok
+test a_recursor_record_under_a_name_lean_never_gives_is_refused_and_proves_nothing ... ok
+test the_truthful_family_and_the_control_split_as_leans_kernel_judges_them ... ok
+test what_is_installed_for_a_recursor_is_the_kernels_derivation ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+     Running tests/replay_smoke.rs (target/debug/deps/replay_smoke-27696c035511b079)
+
+running 35 tests
+test a_limit_on_term_depth_is_a_named_limit_and_never_a_verdict ... ok
+test a_term_that_grows_past_the_depth_limit_while_checking_spends_the_budget ... ok
+test congruence_first_equal_arguments_decide_without_unfolding ... ok
+test congruence_first_unequal_arguments_are_rejected ... ok
+test corpus_fuel_budget_leaves_fixtures_untouched ... ok
+test corrupted_proof_term_is_rejected_not_unsupported ... ok
+test deep_term_checks_on_a_deep_stack_and_its_false_theorem_is_rejected ... ok
+test flagged_nested_inductive_with_matching_recursors_checks ... ok
+test k_guard_collision_theorem_is_rejected ... ok
+test kernel_detected_nested_inductive_is_named_unsupported ... ok
+test nat_add_succ_replay_all_checked ... ok
+test nested_inductive_flag_is_named_unsupported_and_cascades ... ok
+test nested_reduction_checks_on_a_deep_stack_and_its_false_theorem_is_rejected ... ok
+test oversized_decl_is_named_unsupported_and_cascades_never_rejected ... ok
+test parity_is_even_quotients_all_checked ... ok
+test point_swap_swap_structures_proj_eta_checked ... ok
+test projection_out_of_a_proposition_is_rejected ... ok
+test projections_out_of_recursive_and_indexed_inductives_are_checked ... ok
+test quot_partial_app_point_free_quotient_maps_all_checked ... ok
+test quot_sound_tolerates_level_param_renaming ... ok
+test quot_sound_with_bogus_type_is_rejected ... ok
+test quot_sound_with_canonical_type_checks ... ok
+test reduction_chain_verifies_under_a_per_declaration_budget ... ok
+test reduction_chain_without_a_budget_is_a_named_limit_never_a_rejection ... ok
+test replay_streaming_advisory_time_budget_flags_decls ... ok
+test replay_streaming_matches_replay_file ... ok
+test replay_streaming_respects_reader_node_budget ... ok
+test shared_subterms_tower_checks_for_the_work_it_takes_not_its_size_as_a_tree ... ok
+test simple_add_replay_all_checked ... ok
+test syntax_nested_inductive_all_checked ... ok
+test synthetic_axiom_def_check_and_reject ... ok
+test tiny_fuel_budget_yields_named_unsupported_never_rejected ... ok
+test tree_forest_full_mutual_defs_checked ... ok
+test a_limit_on_nested_reductions_is_a_named_limit_and_never_a_verdict ... ok
+test tree_forest_mutual_inductive_checked ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.02s
+
+     Running tests/writer_records.rs (target/debug/deps/writer_records-3ef6a98a21751017)
+
+running 12 tests
+test a_dependency_outside_file_order_is_written_first ... ok
+test kernel_records_in_exact_mode_keep_binder_names_and_infos_apart ... ok
+test records_keep_mdata_and_nondep ... ok
+test strings_are_escaped_as_lean_escapes_them ... ok
+test stripping_mdata_is_seen_by_the_comparison ... ok
+test the_exact_mode_shares_records_of_equal_text_and_only_those ... ok
+test the_exact_mode_writes_an_exact_shared_file_again_byte_for_byte ... ok
+test the_kernel_conversion_erases_mdata_and_nondep ... ok
+test the_kernel_side_writes_what_the_strip_mode_writes ... ok
+test the_writer_writes_a_leanexport_file_again_byte_for_byte ... ok
+test write_then_read_gives_the_same_records ... ok
+test every_fixture_round_trips_through_the_writer ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running tests/writer_round_trip.rs (target/debug/deps/writer_round_trip-02960650098ac6d9)
+
+running 1 test
+test writer_round_trip ... ignored, needs a full export: OXILEAN_LIBRARY_EXPORT
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests oxilean_export
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

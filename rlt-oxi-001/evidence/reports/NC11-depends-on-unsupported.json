@@ -1,0 +1,140 @@
+{
+ "assessment": "UNRESOLVED",
+ "backend": "oxilean-verify",
+ "backend_report_sha256": "d992e667f04ada1e629546fe1deff4e1d5132e36c97342866ad4f9cbb2e08c58",
+ "declarations": {
+  "records": 37,
+  "totals": {
+   "RESOURCE_LIMIT": 2,
+   "UNSUPPORTED_DEPENDENCY": 3,
+   "VERIFIED": 48
+  }
+ },
+ "declarations_in_closure": {
+  "ReductionChain.uses_chain": {
+   "ReductionChain.chain_20000": {
+    "detail": "dependency on an unsupported declaration",
+    "outcome": "UNSUPPORTED_DEPENDENCY",
+    "record": "ReductionChain.chain_20000"
+   },
+   "ReductionChain.chain_20000._proof_1_1": {
+    "detail": "resource limit exceeded: per-declaration clone-fuel budget",
+    "outcome": "RESOURCE_LIMIT",
+    "record": "ReductionChain.chain_20000._proof_1_1"
+   },
+   "ReductionChain.uses_chain": {
+    "detail": "dependency on an unsupported declaration",
+    "outcome": "UNSUPPORTED_DEPENDENCY",
+    "record": "ReductionChain.uses_chain"
+   }
+  }
+ },
+ "disagreements": [],
+ "format": "rlt-rv/lean-backend-report/1",
+ "id": "NC11-depends-on-unsupported",
+ "invocation": {
+  "argv": [
+   "<oxilean-verify>",
+   "--no-color",
+   "--quiet",
+   "--json",
+   "-",
+   "--json-full",
+   "--limits",
+   "default",
+   "--decl-fuel",
+   "2^12",
+   "--decl-timeout",
+   "none",
+   "--stack-size",
+   "512",
+   "<export>"
+  ],
+  "limits": {
+   "decl_fuel": "2^12",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  }
+ },
+ "report_sha256": "aa4b58eee072a3a2109622724bdc15e1f07d79aae44058cedd785f6328248545",
+ "request_sha256": "471a539eb70bed9b571e131b9de835e48f8e4c2fa88b1d531376e4882f7e5011",
+ "requirements": {
+  "backend_execution": {
+   "detail": "exit 0 within 600 s",
+   "status": "SATISFIED"
+  },
+  "backend_identity": {
+   "detail": "oxilean-verify 0.1.7 at f6b543187edb1b40\u2026",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "provenance_sha256": "7704cd55a834c5a65b0014d888a988ed41a3d75b9ae62e794a1780f90ad9c709",
+   "source": {
+    "cargo_lock_origin": "rlt-generated",
+    "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+    "commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+    "repository": "https://github.com/thinkthoughts/oxilean",
+    "rust_toolchain": "1.97.0"
+   },
+   "status": "SATISFIED",
+   "version_output_sha256": "46f73167581d5c0ac5f36a52fe5bb9799193a030fdcca3489f6eb71cd907cc6b"
+  },
+  "backend_report": {
+   "detail": "32 verified \u00b7 5 unsupported \u00b7 0 rejected; one verdict per record, in order",
+   "status": "SATISFIED"
+  },
+  "export_identity": {
+   "detail": "export match their registered SHA-256",
+   "status": "SATISFIED"
+  },
+  "export_readable": {
+   "detail": "37 records, 53 declarations; format 3.1.0, Lean 4.32.0-rc1",
+   "status": "SATISFIED"
+  }
+ },
+ "resources": {
+  "exit_code": 0,
+  "limits": {
+   "decl_fuel": "2^12",
+   "decl_timeout_s": null,
+   "memory_mib": 4096,
+   "preset": "default",
+   "stack_size_mib": 512,
+   "wall_timeout_s": 600
+  },
+  "max_rss_kib_children": 22168,
+  "timed_out": false,
+  "wall_s": 0.018
+ },
+ "targets": {
+  "ReductionChain.uses_chain": {
+   "axiom_policy": {
+    "axioms": [],
+    "detail": "axioms none within the permitted set",
+    "status": "SATISFIED"
+   },
+   "dependency_closure": {
+    "declarations": 51,
+    "detail": "rests on unverified declarations ['ReductionChain.chain_20000', 'ReductionChain.chain_20000._proof_1_1']",
+    "failure_class": "dependency_propagation",
+    "records": 35,
+    "status": "UNRESOLVED"
+   },
+   "statement_correspondence": {
+    "detail": "no registered statement (give a challenge export or statement_closure_sha256)",
+    "rlt_statement_closure_sha256": "c56d6585251798645d5bac8073c8f7c3cb16d8f3b9adb1378442781ea764c5d4",
+    "status": "UNRESOLVED"
+   },
+   "target_present": {
+    "detail": "thm at record 'ReductionChain.uses_chain'",
+    "status": "SATISFIED"
+   },
+   "target_verified": {
+    "detail": "UNSUPPORTED_DEPENDENCY: dependency on an unsupported declaration",
+    "failure_class": "missing_feature",
+    "status": "UNRESOLVED"
+   }
+  }
+ }
+}
