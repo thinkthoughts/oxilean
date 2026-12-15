@@ -1,0 +1,77 @@
+{
+ "historical_corpus": "rlt-oxi-001/corpus/corpus.json (48 entries; controls regenerated with rlt-oxi-001/tools/make_controls.py)",
+ "pinned_harness": {
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "rows": 3500,
+  "matrix_equals_rlt_oxi_001_evidence_without_lean_rows": true
+ },
+ "patched_harness": {
+  "exe_sha256": "1b4342671da9205b15218c098184af77a0379adbdf7f021886ad0420427f47e8",
+  "rows": 3500,
+  "build": "harness Cargo.toml + [patch] nanoda_lib = path to the patched checkout (609c607 on 7aa17cf); built without --locked because the patch replaces the git source"
+ },
+ "differing_rows": [
+  {
+   "entry": "U-ProjRecIndexed",
+   "record": "ProjRecIndexed.Tagged.tag",
+   "changes": {
+    "class": [
+     "execution_error",
+     "agree_pass"
+    ],
+    "nanoda_outcome": [
+     "ERROR",
+     "PASS"
+    ],
+    "nanoda_closure": [
+     "ERROR",
+     "PASS"
+    ],
+    "nanoda_native": [
+     "error",
+     "verified"
+    ]
+   }
+  },
+  {
+   "entry": "U-ProjRecIndexed",
+   "record": "ProjRecIndexed.Tagged.val",
+   "changes": {
+    "class": [
+     "execution_error",
+     "agree_pass"
+    ],
+    "nanoda_outcome": [
+     "ERROR",
+     "PASS"
+    ],
+    "nanoda_closure": [
+     "ERROR",
+     "PASS"
+    ],
+    "nanoda_native": [
+     "error",
+     "verified"
+    ]
+   }
+  },
+  {
+   "entry": "U-ProjRecIndexed",
+   "record": "ProjRecIndexed.proj_mk",
+   "changes": {
+    "class": [
+     "execution_error",
+     "agree_pass"
+    ],
+    "nanoda_closure": [
+     "ERROR",
+     "PASS"
+    ]
+   }
+  }
+ ],
+ "r2": {
+  "pinned_matrix_equals_evidence": true,
+  "patched_matrix_equals_evidence": true
+ }
+}

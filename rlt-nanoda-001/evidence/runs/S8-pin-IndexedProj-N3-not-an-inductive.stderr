@@ -1,0 +1,25 @@
+
+thread 'thread_0' (3466) panicked at src/tc.rs:496:110:
+called `Option::unwrap()` on a `None` value
+stack backtrace:
+   0:     0x560915dae446 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt
+   1:     0x560915d0b72a - core[940e698046960fd5]::fmt::write
+   2:     0x560915dad5d5 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt
+   3:     0x560915dad2ea - std[bcb96dfbba0ab899]::panicking::panic_with_hook
+   4:     0x560915dd55d2 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}
+   5:     0x560915dd5559 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>
+   6:     0x560915dd5adc - __rustc[6c289b9f9c454d21]::rust_begin_unwind
+   7:     0x560915d0b5bb - core[940e698046960fd5]::panicking::panic_fmt
+   8:     0x560915d0d151 - core[940e698046960fd5]::panicking::panic
+   9:     0x560915d0d138 - core[940e698046960fd5]::option::unwrap_failed
+  10:     0x560915d52d04 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+  11:     0x560915d52308 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+  12:     0x560915d1a1c8 - <nanoda_lib[681057810bf8f314]::util::ExportFile>::check_declar
+  13:     0x560915d7daec - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>
+  14:     0x560915d8ec18 - <std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1} as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}
+  15:     0x560915dd7208 - <std[bcb96dfbba0ab899]::sys::thread::unix::Thread>::new::thread_start
+  16:     0x7fee1a69cb64 - start_thread
+                               at ./nptl/pthread_create.c:447:8
+  17:     0x7fee1a729e8c - clone3
+                               at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0
+  18:                0x0 - <unknown>

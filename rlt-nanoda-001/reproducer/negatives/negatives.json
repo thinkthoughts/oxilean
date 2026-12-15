@@ -1,0 +1,98 @@
+{
+ "N1-two-constructors": {
+  "file": "IndexedProj-N1-two-constructors.ndjson",
+  "sha256": "47407cc0761ca0799889cda4fa77c1555c435e48cb607e4e2421137517bb443b",
+  "appended_records": [
+   {
+    "ie": 66,
+    "proj": {
+     "idx": 0,
+     "struct": 12,
+     "typeName": 1
+    }
+   },
+   {
+    "ie": 67,
+    "lam": {
+     "binderInfo": "default",
+     "body": 66,
+     "name": 8,
+     "type": 38
+    }
+   },
+   {
+    "ie": 68,
+    "lam": {
+     "binderInfo": "implicit",
+     "body": 67,
+     "name": 4,
+     "type": 1
+    }
+   }
+  ]
+ },
+ "N2-field-out-of-range": {
+  "file": "IndexedProj-N2-field-out-of-range.ndjson",
+  "sha256": "99c1b4963ceba55e121ec97521eb22b19dd8d2e27df1ce3d6bedf26e8d1f04f1",
+  "appended_records": [
+   {
+    "ie": 66,
+    "proj": {
+     "idx": 2,
+     "struct": 5,
+     "typeName": 12
+    }
+   },
+   {
+    "ie": 67,
+    "lam": {
+     "binderInfo": "default",
+     "body": 66,
+     "name": 8,
+     "type": 38
+    }
+   },
+   {
+    "ie": 68,
+    "lam": {
+     "binderInfo": "implicit",
+     "body": 67,
+     "name": 4,
+     "type": 1
+    }
+   }
+  ]
+ },
+ "N3-not-an-inductive": {
+  "file": "IndexedProj-N3-not-an-inductive.ndjson",
+  "sha256": "b7e861ba35a08a2c6fa9246f547dce1047fb29534986c8027673397eff7a8f4b",
+  "appended_records": [
+   {
+    "ie": 66,
+    "proj": {
+     "idx": 0,
+     "struct": 1,
+     "typeName": 12
+    }
+   },
+   {
+    "ie": 67,
+    "lam": {
+     "binderInfo": "default",
+     "body": 66,
+     "name": 8,
+     "type": 38
+    }
+   },
+   {
+    "ie": 68,
+    "lam": {
+     "binderInfo": "implicit",
+     "body": 67,
+     "name": 4,
+     "type": 1
+    }
+   }
+  ]
+ }
+}

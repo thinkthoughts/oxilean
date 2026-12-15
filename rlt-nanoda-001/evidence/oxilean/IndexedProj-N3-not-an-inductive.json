@@ -1,0 +1,33 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.37.0-rc1",
+    "file_lean_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321"
+  },
+  "input": {
+    "path": "rlt-nanoda-001/reproducer/negatives/IndexedProj-N3-not-an-inductive.ndjson",
+    "sha256": "b7e861ba35a08a2c6fa9246f547dce1047fb29534986c8027673397eff7a8f4b",
+    "size_bytes": 5925,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 2,
+    "unsupported": 0,
+    "rejected": 1,
+    "wall_ms": 0
+  },
+  "unsupported_features": [],
+  "rejected": [
+    {
+      "name": "Idx.get",
+      "reason": "Other(\"invalid projection: expected an element of Idx, but the operand has type Type 1\")"
+    }
+  ]
+}

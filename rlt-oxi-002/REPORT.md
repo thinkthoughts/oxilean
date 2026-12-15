@@ -164,6 +164,14 @@ RLT_CHECKOUT=<rlt @ 06763c72> rlt-oxi-002/replay.sh ~/rlt-oxi-002-replay ~/rlt-o
 
 The replay rebuilds neither Lean nor OxiLean nor Nanoda. It runs A through E and writes `steps.tsv` and `replay-summary.json`. Self-check in this workspace (not independent): every required step PASS in about 9 min, including the optional source-build step (`LEAN_SOURCE_PREFIX`, 11/11). Research predictions (B-r2-prediction, B-reconstruction, B-init) report NOTE rather than FAIL when they do not hold; they are findings.
 
+## Scope of these results
+
+The eleven reconstructed export digests establish that changing the exporter version metadata is sufficient to reproduce all eleven historical SHA-256 identities. They do not establish recovery, provenance or custody of the original file objects.
+
+Independent checkers consuming the same serialized export share an export-path trust boundary. Agreement between them does not independently establish the export's fidelity to its source. Native source checking, structural correspondence and targeted mutation controls address distinct aspects of this boundary, but do not establish complete exporter correctness.
+
+(Registered with RLT-NANODA-001, `rlt-nanoda-001/SCOPE-STATEMENT.md`.)
+
 ## Limitations and open items
 
 - The original files are not recovered (A). The VPS freeze is pending the operator.

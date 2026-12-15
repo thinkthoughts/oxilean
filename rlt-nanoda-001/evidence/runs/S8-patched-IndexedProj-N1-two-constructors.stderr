@@ -1,0 +1,23 @@
+
+thread 'thread_0' (3444) panicked at src/tc.rs:508:22:
+Invalid projection: Nat is not an inductive type with exactly one constructor
+stack backtrace:
+   0:     0x564f66e71576 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt
+   1:     0x564f66dce80a - core[940e698046960fd5]::fmt::write
+   2:     0x564f66e70705 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt
+   3:     0x564f66e7041a - std[bcb96dfbba0ab899]::panicking::panic_with_hook
+   4:     0x564f66e986d1 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}
+   5:     0x564f66e98689 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>
+   6:     0x564f66e98c0c - __rustc[6c289b9f9c454d21]::rust_begin_unwind
+   7:     0x564f66dce69b - core[940e698046960fd5]::panicking::panic_fmt
+   8:     0x564f66e159f8 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+   9:     0x564f66e153e9 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+  10:     0x564f66ddd2a8 - <nanoda_lib[681057810bf8f314]::util::ExportFile>::check_declar
+  11:     0x564f66e40c1c - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>
+  12:     0x564f66e51d48 - <std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1} as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}
+  13:     0x564f66e9a338 - <std[bcb96dfbba0ab899]::sys::thread::unix::Thread>::new::thread_start
+  14:     0x7fd12da9cb64 - start_thread
+                               at ./nptl/pthread_create.c:447:8
+  15:     0x7fd12db29e8c - clone3
+                               at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0
+  16:                0x0 - <unknown>

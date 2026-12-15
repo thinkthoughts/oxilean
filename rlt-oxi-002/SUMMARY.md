@@ -36,6 +36,14 @@ RLT-OXI-002 answers both and adds a reusable way to say exactly in what sense tw
 
 RLT-RV now includes `rlt_rv.correspondence`. It compares two Lean exports at separately reported levels: source bytes, export bytes, declaration, statement, proof body, dependency closure, axioms and verification outcomes. Two registered canonicalizations are available: every recorded field, or the kernel-relevant fields. Every rule was established and tested before it was applied to any research conclusion. Each level reports a correspondence status; proofs are left to the kernels.
 
+## Scope of these results
+
+The eleven reconstructed export digests establish that changing the exporter version metadata is sufficient to reproduce all eleven historical SHA-256 identities. They do not establish recovery, provenance or custody of the original file objects.
+
+Independent checkers consuming the same serialized export share an export-path trust boundary. Agreement between them does not independently establish the export's fidelity to its source. Native source checking, structural correspondence and targeted mutation controls address distinct aspects of this boundary, but do not establish complete exporter correctness.
+
+(Registered with RLT-NANODA-001, `rlt-nanoda-001/SCOPE-STATEMENT.md`.)
+
 ## Remaining research objectives
 
 - **Independent acceptance on the VPS:** freeze the original VPS artifacts (`acquire_vps_artifacts.sh`), then run `replay.sh`. It reuses the installed Lean, OxiLean and Nanoda.

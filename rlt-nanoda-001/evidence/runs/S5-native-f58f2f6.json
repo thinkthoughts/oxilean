@@ -1,0 +1,32 @@
+{
+ "label": "S5-native-f58f2f6",
+ "argv": [
+  "/home/claude/nanoda001/nanoda-f58f2f6/target/release/nanoda_bin",
+  "/home/claude/nanoda001/runs/S5-native-f58f2f6.config.json"
+ ],
+ "exe_sha256": "80dbbeaa4b0d7ece8afe010040d281e692d9e47293a0a96aa94be8d08b1e104d",
+ "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/tests/fixtures/lean4export/ProjRecIndexed.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 0,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.004,
+ "child_max_rss_kib": 10768,
+ "classification": "completed_ok",
+ "panic_location": null,
+ "panic_message": null,
+ "harness_rows": [],
+ "stdout_tail": "Checked 44 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+ "stderr_head": ""
+}

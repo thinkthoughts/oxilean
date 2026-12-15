@@ -1,0 +1,8 @@
+{"name":"Nat","kind":"inductive","verdict":"verified","detail":null,"at":null}
+{"name":"Nat.zero","kind":"ctor","verdict":"verified","detail":null,"at":null}
+{"name":"Nat.succ","kind":"ctor","verdict":"verified","detail":null,"at":null}
+{"name":"Nat.rec","kind":"recursor","verdict":"verified","detail":null,"at":null}
+{"name":"NoIdx","kind":"inductive","verdict":"verified","detail":null,"at":null}
+{"name":"NoIdx.mk","kind":"ctor","verdict":"verified","detail":null,"at":null}
+{"name":"NoIdx.rec","kind":"recursor","verdict":"verified","detail":null,"at":null}
+{"name":"NoIdx.get","kind":"def","verdict":"verified","detail":null,"at":null}

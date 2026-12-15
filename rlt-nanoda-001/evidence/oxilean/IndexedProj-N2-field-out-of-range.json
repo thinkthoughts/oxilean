@@ -1,0 +1,33 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.37.0-rc1",
+    "file_lean_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321"
+  },
+  "input": {
+    "path": "rlt-nanoda-001/reproducer/negatives/IndexedProj-N2-field-out-of-range.ndjson",
+    "sha256": "99c1b4963ceba55e121ec97521eb22b19dd8d2e27df1ce3d6bedf26e8d1f04f1",
+    "size_bytes": 5925,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 2,
+    "unsupported": 0,
+    "rejected": 1,
+    "wall_ms": 0
+  },
+  "unsupported_features": [],
+  "rejected": [
+    {
+      "name": "Idx.get",
+      "reason": "Other(\"field index 2 out of range for Idx (has 2 fields)\")"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.32.0-rc1",
+    "file_lean_githash": "b4812ae53eea93439ad5dce5a5c26591c31cb697"
+  },
+  "input": {
+    "path": "tests/fixtures/lean4export/ProjRecIndexed.ndjson",
+    "sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+    "size_bytes": 39606,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 22,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 2
+  },
+  "unsupported_features": [],
+  "rejected": []
+}

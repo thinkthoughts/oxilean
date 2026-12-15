@@ -1,0 +1,32 @@
+{
+ "label": "S8-patched-IndexedProjParam",
+ "argv": [
+  "/home/claude/nanoda001/nanoda-patched/target/release/nanoda_bin",
+  "/home/claude/nanoda001/runs/S8-patched-IndexedProjParam.config.json"
+ ],
+ "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+ "export_sha256": "65d7f6623f9595274394d501a808f91fe990284cae583073e764a94bbe47fde6",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/rlt-nanoda-001/reproducer/IndexedProjParam.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 0,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.003,
+ "child_max_rss_kib": 10780,
+ "classification": "completed_ok",
+ "panic_location": null,
+ "panic_message": null,
+ "harness_rows": [],
+ "stdout_tail": "Checked 17 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+ "stderr_head": ""
+}

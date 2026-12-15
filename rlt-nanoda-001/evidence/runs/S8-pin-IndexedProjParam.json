@@ -1,0 +1,32 @@
+{
+ "label": "S8-pin-IndexedProjParam",
+ "argv": [
+  "/home/claude/nanoda001/nanoda-7aa17cf/target/release/nanoda_bin",
+  "/home/claude/nanoda001/runs/S8-pin-IndexedProjParam.config.json"
+ ],
+ "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+ "export_sha256": "65d7f6623f9595274394d501a808f91fe990284cae583073e764a94bbe47fde6",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/rlt-nanoda-001/reproducer/IndexedProjParam.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 101,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.067,
+ "child_max_rss_kib": 37988,
+ "classification": "panic",
+ "panic_location": "thread 'thread_0' (3492) panicked at src/tc.rs:499:59:",
+ "panic_message": "called `Option::unwrap()` on a `None` value",
+ "harness_rows": [],
+ "stdout_tail": "",
+ "stderr_head": "\nthread 'thread_0' (3492) panicked at src/tc.rs:499:59:\ncalled `Option::unwrap()` on a `None` value\nstack backtrace:\n   0:     0x555ae62ba446 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt\n   1:     0x555ae621772a - core[940e698046960fd5]::fmt::write\n   2:     0x555ae62b95d5 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt\n   3:     0x555ae62b92ea - std[bcb96dfbba0ab899]::panicking::panic_with_hook\n   4:     0x555ae62e15d2 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}\n   5:     0x555ae62e1559 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>\n   6:     0x555ae62e1adc - __rustc[6c289b9f9c454d21]::rust_begin_unwind\n   7:     0x555ae62175bb - core[940e698046960fd5]::panicking::panic_fmt\n   8:     0x555ae6219151 - core[940e698046960fd5]::panicking::panic\n   9:     0x555ae6219138 - core[940e698046960fd5]::option::unwrap_failed\n  10:     0x555ae625ebb0 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer\n  11:     0x555ae625e308 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer\n  12:     0x555ae62261c8 - <nanoda_lib[681057810bf8f314]::util::ExportFile>::check_declar\n  13:     0x555ae6289aec - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>\n  14:     0x555ae629ac18 - <std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1} as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}\n  15:     0x555ae62e3208 - <std[bcb96dfbba0ab899]::sys::thread::unix::Thread>::new::thread_start\n  16:     0x7f78e729cb64 - start_thread\n                               at ./nptl/pthread_create.c:447:8\n  17:     0x7f78e7329e8c - clone3\n                               at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0\n  18:                0x0 - <unknown>\n"
+}

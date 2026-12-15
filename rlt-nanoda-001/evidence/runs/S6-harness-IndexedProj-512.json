@@ -1,0 +1,89 @@
+{
+ "label": "S6-harness-IndexedProj-512",
+ "argv": [
+  "/home/claude/oxi002/nanoda-target/release/rlt-oxi-nanoda-perdecl",
+  "/home/claude/nanoda001/runs/S6-harness-IndexedProj-512.config.json"
+ ],
+ "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+ "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/rlt-nanoda-001/reproducer/IndexedProj.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 1,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.004,
+ "child_max_rss_kib": 10768,
+ "classification": "harness_error_rows",
+ "panic_location": null,
+ "panic_message": null,
+ "harness_rows": [
+  {
+   "name": "Nat",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.zero",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.succ",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Idx",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Idx.mk",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Idx.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Idx.get",
+   "kind": "def",
+   "verdict": "error",
+   "detail": "called `Option::unwrap()` on a `None` value",
+   "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499"
+  }
+ ],
+ "stdout_tail": "{\"name\":\"Nat\",\"kind\":\"inductive\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Nat.zero\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Nat.succ\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Nat.rec\",\"kind\":\"recursor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Idx\",\"kind\":\"inductive\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Idx.mk\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Idx.rec\",\"kind\":\"recursor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Idx.get\",\"kind\":\"def\",\"verdict\":\"error\",\"detail\":\"called `Option::unwrap()` on a `None` value\",\"at\":\"/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499\"}\n",
+ "stderr_head": ""
+}

@@ -1,0 +1,7 @@
+ProjRecIndexed exit=0
+IndexedProj exit=0
+IndexedProj-control exit=0
+IndexedProjParam exit=0
+IndexedProj-N1-two-constructors exit=1
+IndexedProj-N2-field-out-of-range exit=1
+IndexedProj-N3-not-an-inductive exit=1

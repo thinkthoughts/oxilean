@@ -1,0 +1,85 @@
+
+thread 'thread_0' (1854) panicked at src/tc.rs:499:59:
+called `Option::unwrap()` on a `None` value
+stack backtrace:
+   0:     0x564be0bcc1c8 - std[bcb96dfbba0ab899]::backtrace_rs::backtrace::libunwind::trace
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/libunwind.rs:117:9
+   1:     0x564be0bcc1c8 - std[bcb96dfbba0ab899]::backtrace_rs::backtrace::trace_unsynchronized::<std[bcb96dfbba0ab899]::sys::backtrace::_print_fmt::{closure#1}>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/mod.rs:66:14
+   2:     0x564be0bcc1c8 - std[bcb96dfbba0ab899]::sys::backtrace::_print_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:74:9
+   3:     0x564be0bcc1c8 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:44:26
+   4:     0x564be0be04da - <core[940e698046960fd5]::fmt::rt::Argument>::fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/fmt/rt.rs:152:76
+   5:     0x564be0be04da - core[940e698046960fd5]::fmt::write
+   6:     0x564be0bd0dc2 - std[bcb96dfbba0ab899]::io::default_write_fmt::<std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:622:11
+   7:     0x564be0bd0dc2 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:1977:13
+   8:     0x564be0bb5b96 - <std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:47:9
+   9:     0x564be0bb5b96 - std[bcb96dfbba0ab899]::panicking::default_hook::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:292:27
+  10:     0x564be0bc7371 - std[bcb96dfbba0ab899]::panicking::default_hook
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:319:9
+  11:     0x564be0bc75eb - std[bcb96dfbba0ab899]::panicking::panic_with_hook
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:825:13
+  12:     0x564be0bb5c84 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:691:13
+  13:     0x564be0bad6b9 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:182:18
+  14:     0x564be0bb663d - __rustc[6c289b9f9c454d21]::rust_begin_unwind
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:689:5
+  15:     0x564be0be0c6c - core[940e698046960fd5]::panicking::panic_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:80:14
+  16:     0x564be0be0c32 - core[940e698046960fd5]::panicking::panic
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:150:5
+  17:     0x564be0be0989 - core[940e698046960fd5]::option::unwrap_failed
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/option.rs:2248:5
+  18:     0x564be0acb041 - <core[940e698046960fd5]::option::Option<&nanoda_lib[acd4642c51e8ef1f]::env::InductiveData>>::unwrap
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/option.rs:1013:21
+  19:     0x564be0acb041 - <nanoda_lib[acd4642c51e8ef1f]::tc::TypeChecker>::infer_proj
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:499:59
+  20:     0x564be0ad3214 - <nanoda_lib[acd4642c51e8ef1f]::tc::TypeChecker>::infer
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:561:58
+  21:     0x564be0acdda5 - <nanoda_lib[acd4642c51e8ef1f]::tc::TypeChecker>::infer_lambda
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:670:25
+  22:     0x564be0ad32e8 - <nanoda_lib[acd4642c51e8ef1f]::tc::TypeChecker>::infer
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:558:35
+  23:     0x564be0adbcd1 - <nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_declar::{closure#2}
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:91:44
+  24:     0x564be0b34f4a - <nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::with_tc_and_declar::<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_declar::{closure#2}, ()>
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/util.rs:260:9
+  25:     0x564be09f81b9 - <nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_declar
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:89:22
+  26:     0x564be09f8542 - <nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars_serial
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:144:18
+  27:     0x564be0adb9e8 - <nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}
+                               at /home/claude/nanoda001/nanoda-7aa17cf/src/tc.rs:164:38
+  28:     0x564be0ade716 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:166:18
+  29:     0x564be0addac2 - std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked::<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/thread/lifecycle.rs:70:13
+  30:     0x564be0ade6d1 - <core[940e698046960fd5]::panic::unwind_safe::AssertUnwindSafe<std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}::{closure#0}> as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panic/unwind_safe.rs:275:9
+  31:     0x564be0ade4eb - std[bcb96dfbba0ab899]::panicking::catch_unwind::do_call::<core[940e698046960fd5]::panic::unwind_safe::AssertUnwindSafe<std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}::{closure#0}>, ()>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:581:40
+  32:     0x564be0addd8b - __rust_try
+  33:     0x564be0add775 - std[bcb96dfbba0ab899]::panicking::catch_unwind::<(), core[940e698046960fd5]::panic::unwind_safe::AssertUnwindSafe<std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}::{closure#0}>>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:544:19
+  34:     0x564be0add775 - std[bcb96dfbba0ab899]::panic::catch_unwind::<core[940e698046960fd5]::panic::unwind_safe::AssertUnwindSafe<std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}::{closure#0}>, ()>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panic.rs:359:14
+  35:     0x564be0add775 - std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked::<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/thread/lifecycle.rs:68:26
+  36:     0x564be0b1d5df - <std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[acd4642c51e8ef1f]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1} as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/ops/function.rs:250:5
+  37:     0x564be0bcbb1f - <alloc[2ea6bcb46fca0c42]::boxed::Box<dyn core[940e698046960fd5]::ops::function::FnOnce<(), Output = ()> + core[940e698046960fd5]::marker::Send> as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/alloc/src/boxed.rs:2275:9
+  38:     0x564be0bcbb1f - <std[bcb96dfbba0ab899]::sys::thread::unix::Thread>::new::thread_start
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/thread/unix.rs:118:17
+  39:     0x7f28e349cb64 - start_thread
+                               at ./nptl/pthread_create.c:447:8
+  40:     0x7f28e3529e8c - clone3
+                               at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0
+  41:                0x0 - <unknown>

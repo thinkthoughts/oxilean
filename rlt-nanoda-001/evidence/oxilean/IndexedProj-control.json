@@ -1,0 +1,28 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.37.0-rc1",
+    "file_lean_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321"
+  },
+  "input": {
+    "path": "rlt-nanoda-001/reproducer/IndexedProj-control.ndjson",
+    "sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+    "size_bytes": 5072,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 3,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 0
+  },
+  "unsupported_features": [],
+  "rejected": []
+}

@@ -1,0 +1,23 @@
+
+thread 'thread_0' (3457) panicked at src/tc.rs:555:18:
+Ran out of constructor telescope getting field
+stack backtrace:
+   0:     0x5563b9ce1576 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt
+   1:     0x5563b9c3e80a - core[940e698046960fd5]::fmt::write
+   2:     0x5563b9ce0705 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt
+   3:     0x5563b9ce041a - std[bcb96dfbba0ab899]::panicking::panic_with_hook
+   4:     0x5563b9d08702 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}
+   5:     0x5563b9d08689 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>
+   6:     0x5563b9d08c0c - __rustc[6c289b9f9c454d21]::rust_begin_unwind
+   7:     0x5563b9c3e69b - core[940e698046960fd5]::panicking::panic_fmt
+   8:     0x5563b9c859f8 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+   9:     0x5563b9c853e9 - <nanoda_lib[681057810bf8f314]::tc::TypeChecker>::infer
+  10:     0x5563b9c4d2a8 - <nanoda_lib[681057810bf8f314]::util::ExportFile>::check_declar
+  11:     0x5563b9cb0c1c - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>
+  12:     0x5563b9cc1d48 - <std[bcb96dfbba0ab899]::thread::lifecycle::spawn_unchecked<<nanoda_lib[681057810bf8f314]::util::ExportFile>::check_all_declars::{closure#0}::{closure#0}, ()>::{closure#1} as core[940e698046960fd5]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}
+  13:     0x5563b9d0a338 - <std[bcb96dfbba0ab899]::sys::thread::unix::Thread>::new::thread_start
+  14:     0x7fca3249cb64 - start_thread
+                               at ./nptl/pthread_create.c:447:8
+  15:     0x7fca32529e8c - clone3
+                               at ./misc/../sysdeps/unix/sysv/linux/x86_64/clone3.S:78:0
+  16:                0x0 - <unknown>

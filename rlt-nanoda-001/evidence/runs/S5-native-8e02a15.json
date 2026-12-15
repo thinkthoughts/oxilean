@@ -1,0 +1,32 @@
+{
+ "label": "S5-native-8e02a15",
+ "argv": [
+  "/home/claude/nanoda001/nanoda-8e02a15/target/release/nanoda_bin",
+  "/home/claude/nanoda001/runs/S5-native-8e02a15.config.json"
+ ],
+ "exe_sha256": "a4de55da43d6f5cf7b69d0871bdc3a47e5e8bddf5decabaf018c1858a9904f2d",
+ "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/tests/fixtures/lean4export/ProjRecIndexed.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 101,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.057,
+ "child_max_rss_kib": 37972,
+ "classification": "panic",
+ "panic_location": "thread 'main' (2841) panicked at src/tc.rs:440:59:",
+ "panic_message": "called `Option::unwrap()` on a `None` value",
+ "harness_rows": [],
+ "stdout_tail": "",
+ "stderr_head": "\nthread 'main' (2841) panicked at src/tc.rs:440:59:\ncalled `Option::unwrap()` on a `None` value\nstack backtrace:\n   0:     0x55f0b447b796 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt\n   1:     0x55f0b43e520a - core[940e698046960fd5]::fmt::write\n   2:     0x55f0b447a925 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt\n   3:     0x55f0b447a63a - std[bcb96dfbba0ab899]::panicking::panic_with_hook\n   4:     0x55f0b44a29d2 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}\n   5:     0x55f0b44a2959 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>\n   6:     0x55f0b44a2edc - __rustc[6c289b9f9c454d21]::rust_begin_unwind\n   7:     0x55f0b43e509b - core[940e698046960fd5]::panicking::panic_fmt\n   8:     0x55f0b43e6c31 - core[940e698046960fd5]::panicking::panic\n   9:     0x55f0b43e6c18 - core[940e698046960fd5]::option::unwrap_failed\n  10:     0x55f0b4409138 - <nanoda_lib[850be0fb4e270ec8]::tc::TypeChecker>::infer\n  11:     0x55f0b44081e3 - <nanoda_lib[850be0fb4e270ec8]::tc::TypeChecker>::infer\n  12:     0x55f0b43f39f9 - <nanoda_lib[850be0fb4e270ec8]::util::ExportFile>::check_declar\n  13:     0x55f0b43df286 - nanoda_bin[7c410a4c35dc9d65]::main\n  14:     0x55f0b43db763 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core[940e698046960fd5]::result::Result<(), nanoda_bin[7c410a4c35dc9d65]::MainError>, core[940e698046960fd5]::result::Result<(), nanoda_bin[7c410a4c35dc9d65]::MainError>>\n  15:     0x55f0b43e4029 - main\n  16:     0x7fa1bae2a1ca - __libc_start_call_main\n                               at ./csu/../sysdeps/nptl/libc_start_call_main.h:58:16\n  17:     0x7fa1bae2a28b - __libc_start_main_impl\n                               at ./csu/../csu/libc-start.c:360:3\n  18:     0x55f0b43da4a5 - _start\n  19:                0x0 - <unknown>\n"
+}

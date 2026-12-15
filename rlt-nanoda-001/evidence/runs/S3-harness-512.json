@@ -1,0 +1,341 @@
+{
+ "label": "S3-harness-512",
+ "argv": [
+  "/home/claude/oxi002/nanoda-target/release/rlt-oxi-nanoda-perdecl",
+  "/home/claude/nanoda001/runs/S3-harness-512.config.json"
+ ],
+ "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+ "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/tests/fixtures/lean4export/ProjRecIndexed.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 536870912,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 1,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.005,
+ "child_max_rss_kib": 10880,
+ "classification": "harness_error_rows",
+ "panic_location": null,
+ "panic_message": null,
+ "harness_rows": [
+  {
+   "name": "Nat",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.zero",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.succ",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Nat.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "List",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "List.nil",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "List.cons",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "List.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.mk",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.rec_1",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "PUnit",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "PUnit.unit",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "PUnit.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Unit",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Stream",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Stream.mk",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Stream.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Bool",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Bool.false",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Bool.true",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Bool.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tagged",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tagged.mk",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tagged.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "And",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "And.intro",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "And.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Eq",
+   "kind": "inductive",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Eq.refl",
+   "kind": "ctor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Eq.rec",
+   "kind": "recursor",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.kids",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "List.casesOn",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "Unit.unit",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.firstLabel.match_1",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.label",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tree.firstLabel",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Stream.head",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Stream.tail",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.Tagged.val",
+   "kind": "def",
+   "verdict": "error",
+   "detail": "called `Option::unwrap()` on a `None` value",
+   "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499"
+  },
+  {
+   "name": "ProjRecIndexed.Tagged.tag",
+   "kind": "def",
+   "verdict": "error",
+   "detail": "called `Option::unwrap()` on a `None` value",
+   "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499"
+  },
+  {
+   "name": "rfl",
+   "kind": "def",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  },
+  {
+   "name": "ProjRecIndexed.proj_mk",
+   "kind": "thm",
+   "verdict": "verified",
+   "detail": null,
+   "at": null
+  }
+ ],
+ "stdout_tail": "name\":\"ProjRecIndexed.Tagged.mk\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tagged.rec\",\"kind\":\"recursor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"And\",\"kind\":\"inductive\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"And.intro\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"And.rec\",\"kind\":\"recursor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Eq\",\"kind\":\"inductive\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Eq.refl\",\"kind\":\"ctor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Eq.rec\",\"kind\":\"recursor\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tree.kids\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"List.casesOn\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"Unit.unit\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tree.firstLabel.match_1\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tree.label\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tree.firstLabel\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Stream.head\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Stream.tail\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.Tagged.val\",\"kind\":\"def\",\"verdict\":\"error\",\"detail\":\"called `Option::unwrap()` on a `None` value\",\"at\":\"/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499\"}\n{\"name\":\"ProjRecIndexed.Tagged.tag\",\"kind\":\"def\",\"verdict\":\"error\",\"detail\":\"called `Option::unwrap()` on a `None` value\",\"at\":\"/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499\"}\n{\"name\":\"rfl\",\"kind\":\"def\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n{\"name\":\"ProjRecIndexed.proj_mk\",\"kind\":\"thm\",\"verdict\":\"verified\",\"detail\":null,\"at\":null}\n",
+ "stderr_head": ""
+}

@@ -1,0 +1,12 @@
+test tests::util::check_proj_field_out_of_range_rejected - should panic ... FAILED
+test tests::util::check_proj_from_prop - should panic ... ok
+test tests::util::check_proj_indexed ... FAILED
+test tests::util::check_proj_indexed_param ... FAILED
+test tests::util::check_proj_not_an_inductive_rejected - should panic ... FAILED
+test tests::util::check_proj_two_constructors_rejected - should panic ... FAILED
+thread 'tests::util::check_proj_field_out_of_range_rejected' (6031) panicked at src/tc.rs:499:59:
+thread 'tests::util::check_proj_indexed' (6033) panicked at src/tc.rs:499:59:
+thread 'tests::util::check_proj_indexed_param' (6034) panicked at src/tc.rs:499:59:
+thread 'tests::util::check_proj_not_an_inductive_rejected' (6035) panicked at src/tc.rs:496:110:
+thread 'tests::util::check_proj_two_constructors_rejected' (6036) panicked at src/tc.rs:499:59:
+test result: FAILED. 54 passed; 5 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s

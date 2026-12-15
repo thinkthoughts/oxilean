@@ -1,0 +1,531 @@
+{
+ "S2-native-512": {
+  "child_max_rss_kib": 38068,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1272) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.167
+ },
+ "S2-native-debug-512": {
+  "child_max_rss_kib": 58760,
+  "classification": "panic",
+  "exe_sha256": "dc3a4175d05502efba21c0c99c9d782b8c20ad95828493ca1732fd05bba806df",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1854) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.085
+ },
+ "S3-harness-1024": {
+  "child_max_rss_kib": 10884,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.val",
+    "verdict": "error"
+   },
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.tag",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 44,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 1024,
+  "wall_s": 0.006
+ },
+ "S3-harness-256": {
+  "child_max_rss_kib": 10880,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.val",
+    "verdict": "error"
+   },
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.tag",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 44,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 256,
+  "wall_s": 0.006
+ },
+ "S3-harness-32": {
+  "child_max_rss_kib": 10768,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.val",
+    "verdict": "error"
+   },
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.tag",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 44,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 32,
+  "wall_s": 0.007
+ },
+ "S3-harness-512": {
+  "child_max_rss_kib": 10880,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.val",
+    "verdict": "error"
+   },
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.tag",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 44,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.005
+ },
+ "S3-harness-8": {
+  "child_max_rss_kib": 10768,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.val",
+    "verdict": "error"
+   },
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "ProjRecIndexed.Tagged.tag",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 44,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 8,
+  "wall_s": 0.355
+ },
+ "S3-native-1024": {
+  "child_max_rss_kib": 38100,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1881) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 1024,
+  "wall_s": 0.062
+ },
+ "S3-native-256": {
+  "child_max_rss_kib": 38084,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1869) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 256,
+  "wall_s": 0.06
+ },
+ "S3-native-32": {
+  "child_max_rss_kib": 38132,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1863) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 32,
+  "wall_s": 0.064
+ },
+ "S3-native-512": {
+  "child_max_rss_kib": 38128,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1875) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.067
+ },
+ "S3-native-8": {
+  "child_max_rss_kib": 38128,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (1857) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 8,
+  "wall_s": 0.061
+ },
+ "S4-early_pirrel2-IndexedProj": {
+  "child_max_rss_kib": 37936,
+  "classification": "panic",
+  "exe_sha256": "ff5c5544591a0116e56159de5a3403e95545191a54adfb79c2802a98dfa184f3",
+  "exit_code": 101,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "panic_location": "thread 'thread_0' (5875) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.063
+ },
+ "S4-early_pirrel2-ProjRecIndexed": {
+  "child_max_rss_kib": 38104,
+  "classification": "panic",
+  "exe_sha256": "ff5c5544591a0116e56159de5a3403e95545191a54adfb79c2802a98dfa184f3",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (5871) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.058
+ },
+ "S5-native-8e02a15": {
+  "child_max_rss_kib": 37972,
+  "classification": "panic",
+  "exe_sha256": "a4de55da43d6f5cf7b69d0871bdc3a47e5e8bddf5decabaf018c1858a9904f2d",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'main' (2841) panicked at src/tc.rs:440:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.057
+ },
+ "S5-native-f58f2f6": {
+  "child_max_rss_kib": 10768,
+  "classification": "completed_ok",
+  "exe_sha256": "80dbbeaa4b0d7ece8afe010040d281e692d9e47293a0a96aa94be8d08b1e104d",
+  "exit_code": 0,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.004
+ },
+ "S6-harness-IndexedProj-512": {
+  "child_max_rss_kib": 10768,
+  "classification": "harness_error_rows",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 1,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "harness_non_verified": [
+   {
+    "at": "/root/.cargo/git/checkouts/nanoda_lib-f1d81d21c8c677f7/7aa17cf/src/tc.rs:499",
+    "detail": "called `Option::unwrap()` on a `None` value",
+    "kind": "def",
+    "name": "Idx.get",
+    "verdict": "error"
+   }
+  ],
+  "harness_rows": 8,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.004
+ },
+ "S6-harness-IndexedProj-control-512": {
+  "child_max_rss_kib": 10764,
+  "classification": "completed_ok",
+  "exe_sha256": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149",
+  "exit_code": 0,
+  "export_sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+  "harness_non_verified": [],
+  "harness_rows": 8,
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.004
+ },
+ "S6-native-IndexedProj-32": {
+  "child_max_rss_kib": 37988,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "panic_location": "thread 'thread_0' (2966) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 32,
+  "wall_s": 0.056
+ },
+ "S6-native-IndexedProj-512": {
+  "child_max_rss_kib": 38008,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "panic_location": "thread 'thread_0' (2969) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.057
+ },
+ "S6-native-IndexedProj-control-32": {
+  "child_max_rss_kib": 10764,
+  "classification": "completed_ok",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 0,
+  "export_sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 32,
+  "wall_s": 0.004
+ },
+ "S6-native-IndexedProj-control-512": {
+  "child_max_rss_kib": 10764,
+  "classification": "completed_ok",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 0,
+  "export_sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.004
+ },
+ "S8-patched-IndexedProj": {
+  "child_max_rss_kib": 10776,
+  "classification": "completed_ok",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 0,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.004
+ },
+ "S8-patched-IndexedProj-N1-two-constructors": {
+  "child_max_rss_kib": 38004,
+  "classification": "panic",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 101,
+  "export_sha256": "47407cc0761ca0799889cda4fa77c1555c435e48cb607e4e2421137517bb443b",
+  "panic_location": "thread 'thread_0' (3444) panicked at src/tc.rs:508:22:",
+  "panic_message": "Invalid projection: Nat is not an inductive type with exactly one constructor",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.057
+ },
+ "S8-patched-IndexedProj-N2-field-out-of-range": {
+  "child_max_rss_kib": 37952,
+  "classification": "panic",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 101,
+  "export_sha256": "99c1b4963ceba55e121ec97521eb22b19dd8d2e27df1ce3d6bedf26e8d1f04f1",
+  "panic_location": "thread 'thread_0' (3457) panicked at src/tc.rs:555:18:",
+  "panic_message": "Ran out of constructor telescope getting field",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.06
+ },
+ "S8-patched-IndexedProj-N3-not-an-inductive": {
+  "child_max_rss_kib": 37944,
+  "classification": "panic",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 101,
+  "export_sha256": "b7e861ba35a08a2c6fa9246f547dce1047fb29534986c8027673397eff7a8f4b",
+  "panic_location": "thread 'thread_0' (3470) panicked at src/tc.rs:498:21:",
+  "panic_message": "Invalid projection: the type of the projected value is not an inductive type",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.055
+ },
+ "S8-patched-IndexedProj-control": {
+  "child_max_rss_kib": 10776,
+  "classification": "completed_ok",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 0,
+  "export_sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.003
+ },
+ "S8-patched-IndexedProjParam": {
+  "child_max_rss_kib": 10780,
+  "classification": "completed_ok",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 0,
+  "export_sha256": "65d7f6623f9595274394d501a808f91fe990284cae583073e764a94bbe47fde6",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.003
+ },
+ "S8-patched-ProjRecIndexed": {
+  "child_max_rss_kib": 10776,
+  "classification": "completed_ok",
+  "exe_sha256": "b5bd064abb738dab699e210f3fe4b03f7b2145ebfe08499f57ef036f0c66f111",
+  "exit_code": 0,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.005
+ },
+ "S8-pin-IndexedProj": {
+  "child_max_rss_kib": 38000,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+  "panic_location": "thread 'thread_0' (3479) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.054
+ },
+ "S8-pin-IndexedProj-N1-two-constructors": {
+  "child_max_rss_kib": 38000,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "47407cc0761ca0799889cda4fa77c1555c435e48cb607e4e2421137517bb443b",
+  "panic_location": "thread 'thread_0' (3440) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.057
+ },
+ "S8-pin-IndexedProj-N2-field-out-of-range": {
+  "child_max_rss_kib": 38000,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "99c1b4963ceba55e121ec97521eb22b19dd8d2e27df1ce3d6bedf26e8d1f04f1",
+  "panic_location": "thread 'thread_0' (3453) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.061
+ },
+ "S8-pin-IndexedProj-N3-not-an-inductive": {
+  "child_max_rss_kib": 37928,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "b7e861ba35a08a2c6fa9246f547dce1047fb29534986c8027673397eff7a8f4b",
+  "panic_location": "thread 'thread_0' (3466) panicked at src/tc.rs:496:110:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.06
+ },
+ "S8-pin-IndexedProj-control": {
+  "child_max_rss_kib": 10892,
+  "classification": "completed_ok",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 0,
+  "export_sha256": "7d0e881b6fea41199f9d771c519fbd2006fdfc6ecaf264f4110ed93ee52b9f08",
+  "panic_location": null,
+  "panic_message": null,
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.003
+ },
+ "S8-pin-IndexedProjParam": {
+  "child_max_rss_kib": 37988,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "65d7f6623f9595274394d501a808f91fe990284cae583073e764a94bbe47fde6",
+  "panic_location": "thread 'thread_0' (3492) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.067
+ },
+ "S8-pin-ProjRecIndexed": {
+  "child_max_rss_kib": 38124,
+  "classification": "panic",
+  "exe_sha256": "800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6",
+  "exit_code": 101,
+  "export_sha256": "53905a2f589da6eccda8081eb04bd88794b2374e39fcb9c2d98a5f448c93b28b",
+  "panic_location": "thread 'thread_0' (3518) panicked at src/tc.rs:499:59:",
+  "panic_message": "called `Option::unwrap()` on a `None` value",
+  "signal": null,
+  "stack_mib": 512,
+  "wall_s": 0.056
+ }
+}

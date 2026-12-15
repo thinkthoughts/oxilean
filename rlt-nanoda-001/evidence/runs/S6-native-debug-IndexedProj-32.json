@@ -1,0 +1,32 @@
+{
+ "label": "S6-native-debug-IndexedProj-32",
+ "argv": [
+  "/home/claude/nanoda001/nanoda-7aa17cf/target/debug/nanoda_bin",
+  "rlt-nanoda-001/evidence/runs/S6-native-debug-IndexedProj-32.config.json"
+ ],
+ "exe_sha256": "dc3a4175d05502efba21c0c99c9d782b8c20ad95828493ca1732fd05bba806df",
+ "export_sha256": "c31f3d7f49aa641056cbac36518f432f518f7ea28e5c229e74d8f11ebd0e4085",
+ "config": {
+  "export_file_path": "/home/claude/oxilean/rlt-nanoda-001/reproducer/IndexedProj.ndjson",
+  "unsafe_permit_all_axioms": true,
+  "unpermitted_axiom_hard_error": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 1,
+  "stack_size_bytes": 33554432,
+  "print_success_message": true
+ },
+ "memory_limit_mib": 4096,
+ "timeout_s": 900,
+ "exit_code": 101,
+ "signal": null,
+ "timed_out": false,
+ "wall_s": 0.069,
+ "child_max_rss_kib": 58632,
+ "classification": "panic",
+ "panic_location": "thread 'thread_0' (6162) panicked at src/tc.rs:499:59:",
+ "panic_message": "called `Option::unwrap()` on a `None` value",
+ "harness_rows": [],
+ "stdout_tail": "",
+ "stderr_head": "\nthread 'thread_0' (6162) panicked at src/tc.rs:499:59:\ncalled `Option::unwrap()` on a `None` value\nstack backtrace:\n   0:     0x55b7c08131c8 - std[bcb96dfbba0ab899]::backtrace_rs::backtrace::libunwind::trace\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/libunwind.rs:117:9\n   1:     0x55b7c08131c8 - std[bcb96dfbba0ab899]::backtrace_rs::backtrace::trace_unsynchronized::<std[bcb96dfbba0ab899]::sys::backtrace::_print_fmt::{closure#1}>\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/mod.rs:66:14\n   2:     0x55b7c08131c8 - std[bcb96dfbba0ab899]::sys::backtrace::_print_fmt\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:74:9\n   3:     0x55b7c08131c8 - <<std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[940e698046960fd5]::fmt::Display>::fmt\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:44:26\n   4:     0x55b7c08274da - <core[940e698046960fd5]::fmt::rt::Argument>::fmt\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/fmt/rt.rs:152:76\n   5:     0x55b7c08274da - core[940e698046960fd5]::fmt::write\n   6:     0x55b7c0817dc2 - std[bcb96dfbba0ab899]::io::default_write_fmt::<std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr>\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:622:11\n   7:     0x55b7c0817dc2 - <std[bcb96dfbba0ab899]::sys::stdio::unix::Stderr as std[bcb96dfbba0ab899]::io::Write>::write_fmt\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:1977:13\n   8:     0x55b7c07fcb96 - <std[bcb96dfbba0ab899]::sys::backtrace::BacktraceLock>::print\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:47:9\n   9:     0x55b7c07fcb96 - std[bcb96dfbba0ab899]::panicking::default_hook::{closure#0}\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:292:27\n  10:     0x55b7c080e371 - std[bcb96dfbba0ab899]::panicking::default_hook\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:319:9\n  11:     0x55b7c080e5eb - std[bcb96dfbba0ab899]::panicking::panic_with_hook\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:825:13\n  12:     0x55b7c07fcc84 - std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:691:13\n  13:     0x55b7c07f46b9 - std[bcb96dfbba0ab899]::sys::backtrace::__rust_end_short_backtrace::<std[bcb96dfbba0ab899]::panicking::panic_handler::{closure#0}, !>\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:182:18\n  14:     0x55b7c07fd63d - __rustc[6c289b9f9c454d21]::rust_begin_unwind\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:689:5\n  15:     0x55b7c0827c6c - core[940e698046960fd5]::panicking::panic_fmt\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:80:14\n  16:     0x55b7c0827c32 - core[940e698046960fd5]::panicking::panic\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:150:5\n  17:     0x55b7c0827989 - core[940e698046960fd5]::option::unwrap_failed\n                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/option.rs:2248:5\n  18:     0x55b7c0712041 - <core[940e698046960fd5]::option::Option<&nanoda_lib[acd4642c51e8ef1f"
+}
