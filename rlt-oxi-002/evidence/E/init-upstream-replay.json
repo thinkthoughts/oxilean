@@ -1,0 +1,26 @@
+{
+ "export_sha256": "749f82182a666d5b0aa41b69788e3f73571d16c5ad381793c3cb394a028d76da",
+ "export_bytes": 386999412,
+ "exporter": "rlt-oxi-002/lean/ExportSelected.lean (mode upstream, --export-mdata Init) linked against libLeanExport.a of the official Lean v4.37.0-rc1 release; control mode leanexport reproduces bin/leanexport byte for byte (0d307876\u2026)",
+ "exportselected_sha256": "6570f29d4392117cd0b6fc622b9355afb13c3676cc82cf80c75be8316dd4b7d5",
+ "deterministic": "two runs byte-identical",
+ "oxilean_verify_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+ "command": "oxilean-verify --no-color --quiet --limits corpus --json R Init-upstream-selection.ndjson",
+ "exit_code": 0,
+ "totals": {
+  "verified": 67292,
+  "unsupported": 0,
+  "rejected": 0,
+  "wall_ms": 94534
+ },
+ "pins": {
+  "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "lean_toolchain": "v4.37.0-rc1",
+  "reader_format_version": "3.1.0",
+  "file_format_version": "3.1.0",
+  "file_lean_version": "4.37.0-rc1",
+  "file_lean_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321"
+ },
+ "unsupported_features": [],
+ "rejected": []
+}

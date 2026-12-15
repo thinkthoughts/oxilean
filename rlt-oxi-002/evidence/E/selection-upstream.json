@@ -1,0 +1,80 @@
+{
+ "L_roots": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 823,
+   "defn": 11796,
+   "induct": 605,
+   "opaque": 216,
+   "quot": 4,
+   "rec": 607,
+   "thm": 30293
+  },
+  "count": 44348
+ },
+ "U_minus_X": {
+  "by_kind": {},
+  "by_reason": {},
+  "count": 0,
+  "examples": []
+ },
+ "U_upstream_rule": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 840,
+   "defn": 18354,
+   "induct": 614,
+   "opaque": 255,
+   "quot": 4,
+   "rec": 616,
+   "thm": 48061
+  },
+  "count": 68748,
+  "excluded": {
+   "partial": 531,
+   "unsafe": 143,
+   "unsafeRec": 531
+  },
+  "inductive_blocks_plus_non_inductive": 67292
+ },
+ "X_export": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 840,
+   "defn": 18354,
+   "induct": 614,
+   "opaque": 255,
+   "quot": 4,
+   "rec": 616,
+   "thm": 48061
+  },
+  "constants": 68748,
+  "declaration_records": {
+   "axiom": 4,
+   "def": 18354,
+   "inductive": 614,
+   "opaque": 255,
+   "quot": 4,
+   "thm": 48061
+  },
+  "declaration_records_total": 67292,
+  "internal_constants_present_as_dependencies": 24400
+ },
+ "X_minus_U": {
+  "by_reason": {},
+  "count": 0,
+  "examples": []
+ },
+ "checks": {
+  "export_has_no_unsafe": true,
+  "export_kinds_equal_environment_kinds": true,
+  "export_names_all_in_environment": true,
+  "export_subset_of_U": true,
+  "roots_subset_of_export": true
+ },
+ "environment_constants": 69422,
+ "roots_minus_X": {
+  "count": 0,
+  "examples": []
+ }
+}

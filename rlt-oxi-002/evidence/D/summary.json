@@ -1,0 +1,50 @@
+{
+ "cell_outcomes": {
+  "lean": {
+   "NOT_RUN": 11756,
+   "PASS": 268
+  },
+  "nanoda": {
+   "PASS": 12024
+  },
+  "oxilean": {
+   "PASS": 12019,
+   "UNSUPPORTED": 5
+  }
+ },
+ "corpora": {
+  "corpus-rlt-lean-r2.json": "a00c4345869e52c32f748b47b05dc547650704d130fbd36674dfd5fd8a48fad6"
+ },
+ "engines": [
+  "lean",
+  "nanoda",
+  "oxilean"
+ ],
+ "entries": 10,
+ "format": "rlt-oxi-001/comparative/2",
+ "outcome_spec": {
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "spec": "rlt-rv/verification-outcomes",
+  "version": "1.0.0"
+ },
+ "records": 12024,
+ "register_entries": 5,
+ "registry": {
+  "commit": "f0a3e76f140ce839593b000da255081e91867496",
+  "format": "rlt-oxi-001/outcome-registry/1",
+  "path": "rlt-oxi-001/registry/outcomes.json",
+  "sha256": "8952b0c49e0b925738b24c37b5b22b8e337514853e79722b5f01f7971f041cb2"
+ },
+ "row_classes": {
+  "agree_fail": 0,
+  "agree_pass": 12019,
+  "coverage_difference": 4,
+  "dependency_propagation": 0,
+  "execution_error": 0,
+  "export_failure": 0,
+  "kernel_disagreement": 0,
+  "not_run": 0,
+  "resource_limitation": 1
+ },
+ "status": "REGISTERED"
+}

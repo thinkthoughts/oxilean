@@ -1,0 +1,115 @@
+{
+ "L_roots": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 823,
+   "defn": 11796,
+   "induct": 605,
+   "opaque": 216,
+   "quot": 4,
+   "rec": 607,
+   "thm": 30293
+  },
+  "count": 44348
+ },
+ "U_minus_X": {
+  "by_kind": {
+   "ctor": 3,
+   "defn": 2530,
+   "induct": 1,
+   "opaque": 9,
+   "rec": 1,
+   "thm": 3750
+  },
+  "by_reason": {
+   "internal": 6294
+  },
+  "count": 6294,
+  "examples": [
+   "Add.mk._flat_ctor",
+   "Alternative.map._inherited_default",
+   "Alternative.mapConst._inherited_default",
+   "Alternative.mk._flat_ctor",
+   "Alternative.seqLeft._inherited_default",
+   "Alternative.seqRight._inherited_default",
+   "And.intro._flat_ctor",
+   "AndOp.mk._flat_ctor",
+   "AndThen.mk._flat_ctor",
+   "Append.mk._flat_ctor",
+   "Applicative.map._default",
+   "Applicative.mapConst._inherited_default",
+   "Applicative.mk._flat_ctor",
+   "Applicative.seqLeft._default",
+   "Applicative.seqRight._default",
+   "Array.Mem.mk._flat_ctor",
+   "Array.Perm.of_toList_perm._flat_ctor",
+   "Array._aux_Init_Data_Array_Mem___macroRules_Array_tacticArray_get_dec_1",
+   "Array._aux_Init_Data_Array_Mem___macroRules_Array_tacticArray_mem_dec_1",
+   "Array._aux_Init_Data_Array_Mem___macroRules_tacticDecreasing_trivial_1",
+   "Array._aux_Init_Data_Array_Mem___macroRules_tacticDecreasing_trivial_2",
+   "Array._aux_Init_Data_Array_Perm___macroRules_Array_term_~__1",
+   "Array._aux_Init_Data_Array_Perm___unexpand_Array_Perm_1",
+   "Array._aux_Init_Data_Array_Subarray___macroRules_Array_term__[:_]_1",
+   "Array._aux_Init_Data_Array_Subarray___macroRules_Array_term__[_:]_1"
+  ]
+ },
+ "U_upstream_rule": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 840,
+   "defn": 18354,
+   "induct": 614,
+   "opaque": 255,
+   "quot": 4,
+   "rec": 616,
+   "thm": 48061
+  },
+  "count": 68748,
+  "excluded": {
+   "partial": 531,
+   "unsafe": 143,
+   "unsafeRec": 531
+  },
+  "inductive_blocks_plus_non_inductive": 67292
+ },
+ "X_export": {
+  "by_kind": {
+   "axiom": 4,
+   "ctor": 837,
+   "defn": 15824,
+   "induct": 613,
+   "opaque": 246,
+   "quot": 4,
+   "rec": 615,
+   "thm": 44311
+  },
+  "constants": 62454,
+  "declaration_records": {
+   "axiom": 4,
+   "def": 15824,
+   "inductive": 613,
+   "opaque": 246,
+   "quot": 4,
+   "thm": 44311
+  },
+  "declaration_records_total": 61002,
+  "internal_constants_present_as_dependencies": 18106
+ },
+ "X_minus_U": {
+  "by_reason": {},
+  "count": 0,
+  "examples": []
+ },
+ "checks": {
+  "export_has_no_unsafe": true,
+  "export_kinds_equal_environment_kinds": true,
+  "export_names_all_in_environment": true,
+  "export_subset_of_U": true,
+  "roots_subset_of_export": true
+ },
+ "environment_constants": 69422,
+ "roots_minus_X": {
+  "count": 0,
+  "examples": []
+ }
+}

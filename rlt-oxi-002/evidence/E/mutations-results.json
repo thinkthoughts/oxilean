@@ -1,0 +1,146 @@
+{
+ "M1-theorem-value": {
+  "sha256": "e5750b9c291ba0266cb78d7dffcb4dfd8d385f869da0c47060869c19fa91f5d4",
+  "target": "Nat.add_comm",
+  "edited_line": 163260,
+  "exit": 2,
+  "observed": "oxilean-verify: M1-theorem-value.ndjson: broken export file at line 163260, byte 0: expr index 138743 not yet defined (this is a broken file, not a rejected proof)",
+  "interpretation": "refused by the reader as a broken file (forward reference created by the edit); tests the reader, not the kernel; superseded by the amended control M1b-theorem-value"
+ },
+ "M2-theorem-type": {
+  "sha256": "fc4d2120ebe609858e39be935fad318d7d9a8cb685b70366e258d4c4bc70a68d",
+  "target": "Nat.add_comm",
+  "edited_line": 163260,
+  "exit": 2,
+  "observed": "oxilean-verify: M2-theorem-type.ndjson: broken export file at line 163260, byte 0: expr index 138736 not yet defined (this is a broken file, not a rejected proof)",
+  "interpretation": "refused by the reader as a broken file (forward reference created by the edit); tests the reader, not the kernel; superseded by the amended control M2b-theorem-type"
+ },
+ "M3-constructor-type": {
+  "sha256": "c0d173b91f8242c56de63b754eae0cedda3881c03e24a4d932a4aff4be22b3ef",
+  "target": "Nat.succ",
+  "edited_line": 957,
+  "exit": 1,
+  "totals": [
+   12592,
+   0,
+   54700
+  ],
+  "first_rejected": {
+   "name": "Nat",
+   "reason": "'Nat': the file says isRec = true and the kernel derives false from the declaration"
+  },
+  "resources": {
+   "argv": [
+    "/home/claude/oxi-build/oxilean-verify",
+    "--no-color",
+    "--quiet",
+    "--limits",
+    "corpus",
+    "--json",
+    "M3-constructor-type.replay.json",
+    "M3-constructor-type.ndjson"
+   ],
+   "exit_code": 1,
+   "wall_s": 13.367,
+   "user_s": 11.805,
+   "sys_s": 0.603,
+   "max_rss_kib": 868332
+  }
+ },
+ "M4-recursor-rule": {
+  "sha256": "999be8fb1ede6efe912231fa30e9a2a50f2766add12c8e3966a12b2090b1bfd6",
+  "target": "Nat.rec",
+  "edited_line": 957,
+  "exit": 1,
+  "totals": [
+   12592,
+   0,
+   54700
+  ],
+  "first_rejected": {
+   "name": "Nat",
+   "reason": "InvalidRecursor(\"recursor 'Nat.rec' does not match the kernel-derived recursor for 'Nat'\")"
+  },
+  "resources": {
+   "argv": [
+    "/home/claude/oxi-build/oxilean-verify",
+    "--no-color",
+    "--quiet",
+    "--limits",
+    "corpus",
+    "--json",
+    "M4-recursor-rule.replay.json",
+    "M4-recursor-rule.ndjson"
+   ],
+   "exit_code": 1,
+   "wall_s": 16.951,
+   "user_s": 12.303,
+   "sys_s": 0.611,
+   "max_rss_kib": 868596
+  }
+ },
+ "M1b-theorem-value": {
+  "sha256": "798f09c395181f5a63b2a2a9aa8c316f9740c2cfba020766a5c05909f4e4b163",
+  "target": "Nat.mul_comm",
+  "edited_line": 168791,
+  "exit": 1,
+  "totals": [
+   44657,
+   0,
+   22635
+  ],
+  "first_rejected": {
+   "name": "Nat.mul_comm",
+   "reason": "TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"n\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HMul\")), \"hMul\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHMul\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instMulNat\")), []))), BVar(1)), BVar(0))), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HMul\")), \"hMul\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHMul\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instMulNat\")), []))), BVar(0)), BVar(1))))), got: Pi(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"Init\")), \"Data\")), \"Nat\")), \"Basic\")), 940200215)), \"_hygCtx\")), \"_hyg\")), 15)), Const(Name(Str(Name(Anonymous), \"Nat\")), []), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"Init\")), \"Data\")), \"Nat\")), \"Basic\")), 940200215)), \"_hygCtx\")), \"_hyg\")), 16)), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), BVar(1)), BVar(0))), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), BVar(0)), BVar(1))))), context: \"checking (\u03bb x._@.Init.Data.Nat.Basic.940200215._hygCtx._hyg.15 : Nat, (\u03bb x._@.Init.Data.Nat.Basic.940200215._hygCtx._hyg.16 : Nat, ((((Nat.brecOn.{0} (\u03bb x._@.Init.Data.Nat.Basic.940200215._hygCtx._hyg.16 : Nat, (\u03a0 x._@.Init.Data.Nat.Basic.940200215._hygCtx._hyg.15 : Nat, (((Eq.{1} Nat) ((((((HAdd.hAdd.{0, 0, 0} Nat) Nat) Nat) ((instHAdd.{0} Nat) instAddNat)) #0) #1)) ((((((HAdd.hAdd.{0, 0, 0} Nat) Nat) Nat) ((instHAdd.{0} Nat) instAddNat)) #1) #0))))) #0) Nat.add_comm._f) #1)))\" }"
+  },
+  "resources": {
+   "argv": [
+    "/home/claude/oxi-build/oxilean-verify",
+    "--no-color",
+    "--quiet",
+    "--limits",
+    "corpus",
+    "--json",
+    "M1b-theorem-value.replay.json",
+    "M1b-theorem-value.ndjson"
+   ],
+   "exit_code": 1,
+   "wall_s": 32.623,
+   "user_s": 30.424,
+   "sys_s": 1.161,
+   "max_rss_kib": 898208
+  }
+ },
+ "M2b-theorem-type": {
+  "sha256": "67606fda28605c3915077428b6f13e56ccf64f718b75e455addf54f7054a12c6",
+  "target": "Nat.mul_comm",
+  "edited_line": 168791,
+  "exit": 1,
+  "totals": [
+   44657,
+   0,
+   22635
+  ],
+  "first_rejected": {
+   "name": "Nat.mul_comm",
+   "reason": "TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"n\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), BVar(1)), BVar(0))), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HAdd\")), \"hAdd\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHAdd\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instAddNat\")), []))), BVar(0)), BVar(1))))), got: Pi(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"Init\")), \"Data\")), \"Nat\")), \"Basic\")), 544328808)), \"_hygCtx\")), \"_hyg\")), 15)), Const(Name(Str(Name(Anonymous), \"Nat\")), []), Pi(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"Init\")), \"Data\")), \"Nat\")), \"Basic\")), 544328808)), \"_hygCtx\")), \"_hyg\")), 16)), Const(Name(Str(Name(Anonymous), \"Nat\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HMul\")), \"hMul\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHMul\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instMulNat\")), []))), BVar(1)), BVar(0))), App(App(App(App(App(App(Const(Name(Str(Name(Str(Name(Anonymous), \"HMul\")), \"hMul\")), [Level(Zero), Level(Zero), Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), App(App(Const(Name(Str(Name(Anonymous), \"instHMul\")), [Level(Zero)]), Const(Name(Str(Name(Anonymous), \"Nat\")), [])), Const(Name(Str(Name(Anonymous), \"instMulNat\")), []))), BVar(0)), BVar(1))))), context: \"checking (\u03bb x._@.Init.Data.Nat.Basic.544328808._hygCtx._hyg.15 : Nat, (\u03bb x._@.Init.Data.Nat.Basic.544328808._hygCtx._hyg.16 : Nat, ((((Nat.brecOn.{0} (\u03bb x._@.Init.Data.Nat.Basic.544328808._hygCtx._hyg.16 : Nat, (\u03a0 x._@.Init.Data.Nat.Basic.544328808._hygCtx._hyg.15 : Nat, (((Eq.{1} Nat) ((((((HMul.hMul.{0, 0, 0} Nat) Nat) Nat) ((instHMul.{0} Nat) instMulNat)) #0) #1)) ((((((HMul.hMul.{0, 0, 0} Nat) Nat) Nat) ((instHMul.{0} Nat) instMulNat)) #1) #0))))) #0) Nat.mul_comm._f) #1)))\" }"
+  },
+  "resources": {
+   "argv": [
+    "/home/claude/oxi-build/oxilean-verify",
+    "--no-color",
+    "--quiet",
+    "--limits",
+    "corpus",
+    "--json",
+    "M2b-theorem-type.replay.json",
+    "M2b-theorem-type.ndjson"
+   ],
+   "exit_code": 1,
+   "wall_s": 33.739,
+   "user_s": 31.66,
+   "sys_s": 0.845,
+   "max_rss_kib": 898232
+  }
+ }
+}

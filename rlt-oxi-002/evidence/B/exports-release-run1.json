@@ -1,0 +1,52 @@
+{
+ "R-Generated": {
+  "path": "rltlean:Generated.ndjson",
+  "sha256": "8c57960ab0ac077455d0d03a6adc93e3593ae5c5f41fd39f3ca5f5039ed29355",
+  "source_sha256": "354e0162005f2890b1721816da8b2b1436a972fb7efed5816eb5a94944d94e90"
+ },
+ "R-M2Generated": {
+  "path": "rltlean:M2Generated.ndjson",
+  "sha256": "4172409a42a3d647cf4c464f33f02059920085b75fd4f74a9cfc4508d4a7f5ef",
+  "source_sha256": "39d0bf3abf45b94f43b6d58d85b529f3b5a0ebb9870edc923e839d2860a0e776"
+ },
+ "R-M3aGenerated": {
+  "path": "rltlean:M3aGenerated.ndjson",
+  "sha256": "173f5e548a5779d4bcf0f881367dbda09a055d8945606acd7a16a1a03b7c199a",
+  "source_sha256": "7b55f4913df29a2691bfd82565e9a1b94eb99ae2476d79aa79d83deeb8c2ed84"
+ },
+ "R-M3dGenerated": {
+  "path": "rltlean:M3dGenerated.ndjson",
+  "sha256": "4c756460cbb003340c5d085317cdb68e6017ad7fc72704015e7a7ee6a8379cf8",
+  "source_sha256": "2264cb25150313f617d92f86c2e43f478232adb81e5515175ef883caf1f73725"
+ },
+ "R-ProverDefinitions": {
+  "path": "rltlean:ProverDefinitions.ndjson",
+  "sha256": "453664e200f121e538c525c356c68ea15bb7ecf8522470f905f8b6e17b65a192",
+  "source_sha256": "4a60fa4049d91ae4dbf9a6a826c43cd70905d1b656e8ecfadc2c5dd512275a9f"
+ },
+ "R-RLT001": {
+  "path": "rltlean:RLT001.ndjson",
+  "sha256": "8a745f90fc1067286d0e74908f75de93ad61d508b93542e42be06457da0d2288",
+  "source_sha256": "fe9c38866d93187c269bcfde6ec1481155d474f35d8afe93a89e789436a18d0a"
+ },
+ "R-RLT005Direct": {
+  "path": "rltlean:RLT005Direct.ndjson",
+  "sha256": "abee3935e2032803942fe0c0737ec79e49b8ea5c67d4eb474e312effa17432b9",
+  "source_sha256": "9f45863aabe66f7729c5151328ed0d79614223076f99bbe9ad225d14746dc1e5"
+ },
+ "R-RLT005Readings": {
+  "path": "rltlean:RLT005Readings.ndjson",
+  "sha256": "903400b65dc9d34187b8b4b03feabbcf40a6e6e365cc28f2cf881d62439bcff2",
+  "source_sha256": "68e7b316f5f8a93cdc32ce2f77950df2ae0aac8bf606d207ae0d62dfb0c56261"
+ },
+ "R-RLT006BGP212": {
+  "path": "rltlean:RLT006BGP212.ndjson",
+  "sha256": "ee5405a78ca978233c7794d7265e8057cd0c261044efaaa26c06dc90494482b7",
+  "source_sha256": "d25c942817b2c924921ab48cf7c59e2b783e34e5e94f6199e21ff5b05a70257b"
+ },
+ "R-RLT007S3": {
+  "path": "rltlean:RLT007S3.ndjson",
+  "sha256": "693347e27f5f00a7f058e7cbdf6d7ff20697ee00610c333a711faa056cad5ad0",
+  "source_sha256": "272301025aeebf6ee86fa318783e9dcf9138cc2f7066d7f67d39671c23ce672e"
+ }
+}

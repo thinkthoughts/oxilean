@@ -1,0 +1,40 @@
+{
+ "obligation": "A",
+ "status": "PARTIALLY_DISCHARGED",
+ "original_developer_exports": {
+  "items": [
+   "10 RLT exports of rlt-oxi-001/corpus/corpus-rlt-lean.json",
+   "Init export ca3ef1d8\u2026"
+  ],
+  "recovered": false,
+  "searched": [
+   "rlt-oxi-001/evidence (committed evidence tree at fb610ffe)",
+   "git history of thinkthoughts/oxilean rlt-oxi-001 (15 commits) and rlt-oxi-002",
+   "thinkthoughts/rlt-rv branches rlt-oxi-001, rlt-rv-005, rlt-sdk-preview-001 (every .ndjson blob)"
+  ],
+  "found": "none; the RLT-OXI-001 developer session's working files are not accessible to this study",
+  "direct_comparison_of_original_files": "NOT_RUN",
+  "hash_verified_reconstruction": {
+   "status": "11/11 HASH_VERIFIED_RECONSTRUCTION",
+   "evidence": "evidence/B/reconstruction.json",
+   "method": "official-release export with the meta field lean.version '4.37.0-rc1' replaced by '4.37.0'; nothing else changed",
+   "meaning": "the content of each historical file is known exactly (SHA-256 equality); the original file objects are still not recovered, and the reconstruction is labelled so everywhere"
+  }
+ },
+ "vps_artifacts": {
+  "accessible_to_this_study": false,
+  "status": "NOT_RUN (operator-held)",
+  "acquisition": "sh rlt-oxi-002/acquire_vps_artifacts.sh  (non-destructive freeze: inventory, export classification against R2 and the developer reference, content-addressed archive, FREEZE.sha256)",
+  "known_digests": {
+   "Init (VPS)": "0d30787664ac9a1cbaa2251eace472be4e96750ab8bccf3786e833a2e085179a",
+   "oxilean-verify (VPS)": "ae23a89ff768fe66e0546eca2ed65a491bc31dce0ec9816f42b150556e9a3443"
+  },
+  "per_file_vps_export_digests": "not in the committed record (INDEPENDENT-REPLAY.md says only that all ten differ from the reference)"
+ },
+ "retained_here": {
+  "exports/r2-official-release.tar.xz": "the ten R2 exports (raw bytes)",
+  "not_committed": {
+   "Init exports (official release 0d307876\u2026, upstream selection 749f8218\u2026, reconstruction ca3ef1d8\u2026)": "372\u2013387 MB each; regenerated deterministically by the commands in REPORT.md and checked against these digests"
+  }
+ }
+}

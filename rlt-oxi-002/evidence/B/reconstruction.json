@@ -1,0 +1,387 @@
+{
+ "Init": {
+  "developer_sha256": "ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9",
+  "release_sha256": "0d30787664ac9a1cbaa2251eace472be4e96750ab8bccf3786e833a2e085179a",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "9dbb552994f8a152b4a95443c2bff9a4a85e522118aecac8a4bc63bb4f8aa012"
+ },
+ "R-Generated": {
+  "developer_sha256": "dea0e990f3d8ead03ea66435917807983e53db7ab4c7e4d2544f6b2593575c20",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "dea0e990f3d8ead03ea66435917807983e53db7ab4c7e4d2544f6b2593575c20",
+  "release_sha256": "8c57960ab0ac077455d0d03a6adc93e3593ae5c5f41fd39f3ca5f5039ed29355",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "354e45fa2c06a31a032311060e1bcbd008352ee8511b90d844d2cd354fca5c74"
+ },
+ "R-M2Generated": {
+  "developer_sha256": "ab460a82093ba1188e0c71e5980e5fb07a144794e40072a0e836b673b6fddf19",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "ab460a82093ba1188e0c71e5980e5fb07a144794e40072a0e836b673b6fddf19",
+  "release_sha256": "4172409a42a3d647cf4c464f33f02059920085b75fd4f74a9cfc4508d4a7f5ef",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "2a96245962b19d8c188328eec7ecde178eb2f3206175578677488ed94cf91944"
+ },
+ "R-M3aGenerated": {
+  "developer_sha256": "19ffc220345d7cf468a72bd94e8438a6c6451e833d2183de5768bbee4a892f09",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "19ffc220345d7cf468a72bd94e8438a6c6451e833d2183de5768bbee4a892f09",
+  "release_sha256": "173f5e548a5779d4bcf0f881367dbda09a055d8945606acd7a16a1a03b7c199a",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "f743c11cd37727c7328a52feca4c98a6701cb0b17ea59bcd1ca2cc74863cf9de"
+ },
+ "R-M3dGenerated": {
+  "developer_sha256": "ccff2ba6aa657bd9274d6eb27de9f186eaf0487495d038bea7c7750e79d9508d",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "ccff2ba6aa657bd9274d6eb27de9f186eaf0487495d038bea7c7750e79d9508d",
+  "release_sha256": "4c756460cbb003340c5d085317cdb68e6017ad7fc72704015e7a7ee6a8379cf8",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "8f8cce74699ee3a70954ea4e8e3d60f2758a55bcd8e6f663e2d3abec1039f454"
+ },
+ "R-ProverDefinitions": {
+  "developer_sha256": "9865897e17856e3b615223103397273ca94fad4a7b2262bdeb713cd5731454aa",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "9865897e17856e3b615223103397273ca94fad4a7b2262bdeb713cd5731454aa",
+  "release_sha256": "453664e200f121e538c525c356c68ea15bb7ecf8522470f905f8b6e17b65a192",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "79b82f04e3cd847c5789b3c0a35cd6b2a136ad8188f084f8e317265a0a932e27"
+ },
+ "R-RLT001": {
+  "developer_sha256": "bf90cf3b890ce78eb0572e8366b300cc1559a09f6809c91d0f2fbfaa01454aab",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "bf90cf3b890ce78eb0572e8366b300cc1559a09f6809c91d0f2fbfaa01454aab",
+  "release_sha256": "8a745f90fc1067286d0e74908f75de93ad61d508b93542e42be06457da0d2288",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "f03d8428566ad035e5d2d650355324731738392d977f36334f044dd6f004fce7"
+ },
+ "R-RLT005Direct": {
+  "developer_sha256": "7873e41cc1ee9ba4adda31f3df490ee67f9778169907ec3e9a82b639c5c176b8",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "7873e41cc1ee9ba4adda31f3df490ee67f9778169907ec3e9a82b639c5c176b8",
+  "release_sha256": "abee3935e2032803942fe0c0737ec79e49b8ea5c67d4eb474e312effa17432b9",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "efbf3b457b8a7a0eb3d8da3e27c402a454cf6361a13a374ddd805debe0bdca8d"
+ },
+ "R-RLT005Readings": {
+  "developer_sha256": "a6af16ebef2eef34e69fffbe6ca972a3caca44ab2046c0e3a0eb162788b9a1db",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "a6af16ebef2eef34e69fffbe6ca972a3caca44ab2046c0e3a0eb162788b9a1db",
+  "release_sha256": "903400b65dc9d34187b8b4b03feabbcf40a6e6e365cc28f2cf881d62439bcff2",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "acbef90e14f6de697068ab6902db0c7ec64150968fd6489f463ff1870239ca4a"
+ },
+ "R-RLT006BGP212": {
+  "developer_sha256": "bcf947d1b5e1cbead2761b03e8e6635aeb35deb371b2cceaa67ce89300ab0522",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "bcf947d1b5e1cbead2761b03e8e6635aeb35deb371b2cceaa67ce89300ab0522",
+  "release_sha256": "ee5405a78ca978233c7794d7265e8057cd0c261044efaaa26c06dc90494482b7",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "753da3e24504cb71fe09cf3b7d7ed1e3cfcc8518ef2601dabbc0ada717b2c5e4"
+ },
+ "R-RLT007S3": {
+  "developer_sha256": "e1fdd81fd5f158741344076af63be34f72e7fd0fbcf6b186db7de5fd5e482f3b",
+  "equal": true,
+  "meta_reconstructed": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0"
+   }
+  },
+  "meta_release": {
+   "exporter": {
+    "name": "lean4export",
+    "version": "3.1.0"
+   },
+   "format": {
+    "version": "3.1.0"
+   },
+   "lean": {
+    "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "version": "4.37.0-rc1"
+   }
+  },
+  "note": "not the original file object; byte content verified by SHA-256 against the historical digest",
+  "reconstructed_sha256": "e1fdd81fd5f158741344076af63be34f72e7fd0fbcf6b186db7de5fd5e482f3b",
+  "release_sha256": "693347e27f5f00a7f058e7cbdf6d7ff20697ee00610c333a711faa056cad5ad0",
+  "status": "HASH_VERIFIED_RECONSTRUCTION",
+  "tail_sha256": "41ef7f3762c55bf0aedb2cf620a78d2bff9f046cdb1b3406f1672e94a3df520f"
+ }
+}

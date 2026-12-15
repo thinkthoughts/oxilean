@@ -1,0 +1,82 @@
+{
+ "corpus_registration_commit": "7f2d3b21ceb03a01b4031fd8423fc811b9fc240b",
+ "environment": "Anthropic cloud workspace (Linux x86_64, 2 CPUs, 8 GB), developer session of RLT-OXI-002; not an independent replay",
+ "files": {
+  "A/artifacts.json": "2119d8082073cb85bfc6f7291b3da969cc4b020d87664a3331b4807be654b376",
+  "B/exports-release-run1.json": "e1e4030549936f57bd9f42444fe2cfc6976fde3c9e04543bc8b493ef9ab3123a",
+  "B/exports-release-run2.json": "e1e4030549936f57bd9f42444fe2cfc6976fde3c9e04543bc8b493ef9ab3123a",
+  "B/native-release.json": "5a412ae4b067f8828699330aff895e8a64d0b3ce8a52021c8dc49fc613d29223",
+  "B/observations.json": "e80afaccd6bbf279334cdd9b2f80f95d0d5600cb49b8c66f9fe387a5a1733f80",
+  "B/olean-stage1-vs-release.json": "5b16b135ae216d76aaa5f90b2afd8549c6ae76ab38caae8f7a39df5efa82fc94",
+  "B/reconstruction.json": "ff7a32edd5faa734025a37b9eb7524afa05e9bf1a78f94b1c44689125d591334",
+  "C/Generated.json": "63d4cad92acddaac6713d14d48af497310da901c369abea1e63c012ce3b52bd7",
+  "C/M2Generated.json": "fd1893a4a23fab7f52ae6e0f206436d3527cdeaa71643aab108cc29de9e32177",
+  "C/M3aGenerated.json": "647273fb32e49320e5e63d8933a0e0bfa6d5ee6d2f80ef6c0b171b394d39cd55",
+  "C/M3dGenerated.json": "0948d97920a19324c54e75a238abe138fc6e262d6f3c7e5be384cc368bc33db2",
+  "C/ProverDefinitions.json": "5bb4a739373ce26c103b46ec58ca05206f24cc88d35a0fed2bc9b6ddccb08054",
+  "C/RLT001.json": "ab9dced35fa7b7b8f7d88b3a33175c71d51f9c1a1953e849bb190f6920a0f9c6",
+  "C/RLT005Direct.json": "271cda255d9323c904f1c0e09d25f291793c584fe1e721339566e4d9952ec15a",
+  "C/RLT005Readings.json": "a53d0fa26a13b712e651470d01eeae3ce1578b5172102fb187c7fe1c9393045b",
+  "C/RLT006BGP212.json": "e79adfedf42fbde07f09ad3398b71d48a3e4ef24552c7dd14946e209702bf908",
+  "C/RLT007S3.json": "69d4418b5d51d9d23ce94a094f3740ee3cb49d64f93e4d4424c0c9a62f040209",
+  "D/disagreements.json": "ce60a961f17029fb455b1dca0905781b4f7dfe1489d9c4b2f983e82f4ecb9cc3",
+  "D/historical-rows.json": "a5270b1879b1976016889c506a373595dfd45633459649f96f643452c37a8e88",
+  "D/matrix.json": "0d9e675f6105dc60510499e05366332159adaade5be4edd0bf8420485ec5cd77",
+  "D/matrix.tsv": "ea21d3ef8b732144a6de7872259105f3eba1a4c9fc0ae774b11217a05c5f0da4",
+  "D/native-r2.json": "533e99c38ea6fd37bc3774202de3b479d8ffe41bed6f78dbfe794ea23ac49198",
+  "D/resources.json": "b574da858f9f14b4bb0d306be38f38e8b8659c09889f20e2bb0597f9b1bd940d",
+  "D/summary.json": "de6ec3ef67f11400f6a2c41c7dceb3866b7a4df1130180e543aed229ba19db93",
+  "E/init-constants.jsonl.xz": "226abd09460867ecb9f46eccaf0db5b9777c3418c56b245dd7009650ab624096",
+  "E/init-replay-leanexport-selection.json": "28b3756c38523df73a25df0a14b7567df85089c503e3bc4bc4aed0af55e72e1e",
+  "E/init-upstream-replay.json": "fbc9193baf079d339939773faccf93af1956e9eae3f50963becf91b2f60aef0d",
+  "E/mutations-results.json": "9601f7ff5e6b4d81096fdcef60bc9671725e9144dc4b7b48244f888f0b1597c4",
+  "E/mutations.json": "b0a756b5ece2b443a44cf57039f9ec3acace3b1bc9e5607e1dac86ae2be0438c",
+  "E/selection-leanexport.json": "275034f3f1d6de67cd66f900696e2690043f17267c160fffd70dc1b1187aecb9",
+  "E/selection-upstream.json": "020003c0108da08fe0b3d68e4a7cb2285b839ab96e595e24a5d4cd28d7c965c4",
+  "exports/r2-official-release.tar.xz": "44789adffed001469654b9dc31b13ab6a4a670a23c319d49b64a30d4bf79f24a"
+ },
+ "outcome_spec": {
+  "id": "rlt-rv/verification-outcomes",
+  "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "version": "1.0.0"
+ },
+ "prediction_registration_commit": "4d0c161 (registered/B-PREDICTION-001.md)",
+ "preserved": {
+  "rlt-oxi-001/corpus/corpus-rlt-lean.json": "4fc55a9ec3c267d197563bb38a695a9cab60e4e3682d28e158dbfa0426e522d2",
+  "rlt-oxi-001/corpus/corpus.json": "e80e011dce6b3bdf771efd8ea00b59e89fce83889800a9b2b22a90d3f9239091",
+  "rlt-oxi-001/evidence/comparative/matrix.tsv": "14bf88d9660edaeffdb8b88a3821967513ac006430d691576ed9812a44ec0533",
+  "rlt-oxi-001/evidence/provenance.json": "648c9d0e84d15575a3e662de98311c33eeda4a9482bdeb9369f1decc6417aafe",
+  "rlt-oxi-001/evidence/spec/verification-outcomes-1.0.0.json": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+  "rlt-oxi-001/registry/outcomes.json": "8952b0c49e0b925738b24c37b5b22b8e337514853e79722b5f01f7971f041cb2",
+  "rlt-oxi-002/REGISTRATION.md": "b4b2fcfb7e8e94ef6767d3f8a5c9742e8c0664c9bb3aa4badde8820e9e172014"
+ },
+ "registration": "2f8f992a7dde58d41f8a568e1aaf34f6f42ce4b4",
+ "rlt_pins": {
+  "rv003": "58f1d40b3e07fb0e2681e5208da319a1f388a7ce",
+  "rv004": "5b89f97a32f0628e5a810e3e47eb049352535107",
+  "sdk": "06763c72114953a9b1f2251b8e7d993aae9674a6"
+ },
+ "rlt_rv": {
+  "baseline": "a87d30e9c5ceb7bf4955def99468bbfeca50ec01 (accepted RV-005)",
+  "branch": "rlt-oxi-002",
+  "commit": "8af8d0f61dc127907b08998882cd81424cafaa5b",
+  "repository": "https://github.com/thinkthoughts/rlt-rv"
+ },
+ "study": "RLT-OXI-002",
+ "tools": {
+  "exportselected": "6570f29d4392117cd0b6fc622b9355afb13c3676cc82cf80c75be8316dd4b7d5 (lean/ExportSelected.lean, official release toolchain)",
+  "lean_release": {
+   "asset": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc1/lean-4.37.0-rc1-linux.tar.zst",
+   "bin/lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+   "bin/leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+   "sha256": "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d"
+  },
+  "lean_source_build": {
+   "commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+   "configure": "cmake --preset release (STRIP_BINARIES OFF); PKG_CONFIG_PATH to a static libuv",
+   "libuv": "v1.51.0 5152db2cbfeb5582e9c27c5ea1dba2cd9e10759b"
+  },
+  "nanoda_harness": "8ecd5320d5f5aa5c198cbbf4804ba50365ac1f7ed8668d1c4b1bc6a981e0a149 (rlt-oxi-001/harness/nanoda-perdecl, nanoda_lib 7aa17cf6, --locked)",
+  "oxilean_verify": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0 (rlt-oxi-001/baseline.sh, = RLT-OXI-001 developer executable)"
+ }
+}

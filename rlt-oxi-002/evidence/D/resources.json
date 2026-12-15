@@ -1,0 +1,392 @@
+[
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-Generated",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 90672,
+   "timed_out": false,
+   "wall_s": 0.291
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-Generated",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 90672,
+   "timed_out": false,
+   "wall_s": 0.224
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-Generated",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 329012,
+   "wall_s": 0.176
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-M2Generated",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 90672,
+   "timed_out": false,
+   "wall_s": 0.025
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-M2Generated",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 90672,
+   "timed_out": false,
+   "wall_s": 0.035
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-M2Generated",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 334824,
+   "wall_s": 0.376
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-M3aGenerated",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 117596,
+   "timed_out": false,
+   "wall_s": 0.46
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-M3aGenerated",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 117724,
+   "timed_out": false,
+   "wall_s": 0.183
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-M3aGenerated",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 335452,
+   "wall_s": 0.201
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-M3dGenerated",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.522
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-M3dGenerated",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.475
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-M3dGenerated",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 356788,
+   "wall_s": 0.435
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-ProverDefinitions",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.373
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-ProverDefinitions",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.198
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-ProverDefinitions",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 336268,
+   "wall_s": 0.187
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-RLT001",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.037
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-RLT001",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 179916,
+   "timed_out": false,
+   "wall_s": 0.029
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-RLT001",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 328892,
+   "wall_s": 0.145
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-RLT005Direct",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 182448,
+   "timed_out": false,
+   "wall_s": 0.629
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-RLT005Direct",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 182448,
+   "timed_out": false,
+   "wall_s": 0.455
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-RLT005Direct",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 360920,
+   "wall_s": 0.68
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-RLT005Readings",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 222008,
+   "timed_out": false,
+   "wall_s": 0.98
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-RLT005Readings",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 222008,
+   "timed_out": false,
+   "wall_s": 0.55
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-RLT005Readings",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 524972,
+   "wall_s": 2.596
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-RLT006BGP212",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 222008,
+   "timed_out": false,
+   "wall_s": 1.744
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-RLT006BGP212",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 381980,
+   "timed_out": false,
+   "wall_s": 2.984
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-RLT006BGP212",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 849664,
+   "wall_s": 2.886
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "oxilean",
+  "entry": "R2-RLT007S3",
+  "identity": {
+   "version": "0.1.7"
+  },
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 381980,
+   "timed_out": false,
+   "wall_s": 0.529
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "nanoda",
+  "entry": "R2-RLT007S3",
+  "identity": {},
+  "resources": {
+   "exit_code": 0,
+   "max_rss_kib_children": 381980,
+   "timed_out": false,
+   "wall_s": 0.264
+  },
+  "status": "completed"
+ },
+ {
+  "detail": "exit 0",
+  "engine": "lean",
+  "entry": "R2-RLT007S3",
+  "identity": {},
+  "resources": {
+   "max_rss_kib": 355360,
+   "wall_s": 0.309
+  },
+  "status": "completed"
+ }
+]

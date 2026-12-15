@@ -1,0 +1,20 @@
+{
+ "compared": 799,
+ "header_only": 786,
+ "body_differs": [],
+ "size_differs": [
+  "Init/Control/MonadAttach.olean",
+  "Init/Data/List/MinMaxIdx.olean",
+  "Init/Data/List/MinMaxOn.olean",
+  "Init/Data/ByteArray/Bootstrap.olean",
+  "Init/Data/Iterators/Basic.olean",
+  "Init/Data/Range/Polymorphic/PRange.olean",
+  "Init/Data/Range/Polymorphic/Basic.olean",
+  "Init/Data/Range/Polymorphic/Nat.olean",
+  "Init/Data/Range/Polymorphic/RangeIterator.olean",
+  "Init/Data/Range/Polymorphic/Iterators.olean",
+  "Std/Data/Iterators/Producers/Vector.olean",
+  "Std/Data/Iterators/Producers/Range.olean",
+  "Std/Data/Iterators/Producers/Monadic/Vector.olean"
+ ]
+}

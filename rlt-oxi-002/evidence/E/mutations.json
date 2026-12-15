@@ -1,0 +1,53 @@
+{
+ "source_sha256": "749f82182a666d5b0aa41b69788e3f73571d16c5ad381793c3cb394a028d76da",
+ "mutations": [
+  {
+   "id": "M1-theorem-value",
+   "file": "M1-theorem-value.ndjson",
+   "sha256": "e5750b9c291ba0266cb78d7dffcb4dfd8d385f869da0c47060869c19fa91f5d4",
+   "edited_line": 163260,
+   "target": "Nat.add_comm",
+   "expected": "rejected under the target (or its inductive record)"
+  },
+  {
+   "id": "M2-theorem-type",
+   "file": "M2-theorem-type.ndjson",
+   "sha256": "fc4d2120ebe609858e39be935fad318d7d9a8cb685b70366e258d4c4bc70a68d",
+   "edited_line": 163260,
+   "target": "Nat.add_comm",
+   "expected": "rejected under the target (or its inductive record)"
+  },
+  {
+   "id": "M3-constructor-type",
+   "file": "M3-constructor-type.ndjson",
+   "sha256": "c0d173b91f8242c56de63b754eae0cedda3881c03e24a4d932a4aff4be22b3ef",
+   "edited_line": 957,
+   "target": "Nat.succ",
+   "expected": "rejected under the target (or its inductive record)"
+  },
+  {
+   "id": "M4-recursor-rule",
+   "file": "M4-recursor-rule.ndjson",
+   "sha256": "999be8fb1ede6efe912231fa30e9a2a50f2766add12c8e3966a12b2090b1bfd6",
+   "edited_line": 957,
+   "target": "Nat.rec",
+   "expected": "rejected under the target (or its inductive record)"
+  },
+  {
+   "id": "M1b-theorem-value",
+   "file": "M1b-theorem-value.ndjson",
+   "sha256": "798f09c395181f5a63b2a2a9aa8c316f9740c2cfba020766a5c05909f4e4b163",
+   "edited_line": 168791,
+   "target": "Nat.mul_comm",
+   "expected": "rejected under the target (or its inductive record)"
+  },
+  {
+   "id": "M2b-theorem-type",
+   "file": "M2b-theorem-type.ndjson",
+   "sha256": "67606fda28605c3915077428b6f13e56ccf64f718b75e455addf54f7054a12c6",
+   "edited_line": 168791,
+   "target": "Nat.mul_comm",
+   "expected": "rejected under the target (or its inductive record)"
+  }
+ ]
+}

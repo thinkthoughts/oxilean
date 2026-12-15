@@ -1,0 +1,54 @@
+{
+ "obligation": "B",
+ "status": "DISCHARGED: cause identified with structural and byte-exact evidence",
+ "environments": {
+  "developer (RLT-OXI-001)": {
+   "lean": "source build of v4.37.0-rc1 0b77e129, static libuv v1.51.0",
+   "rlt_exports": "corpus-rlt-lean.json digests",
+   "init": "ca3ef1d8\u2026",
+   "oxilean_verify": "f6b54318\u2026"
+  },
+  "VPS (independent replay)": {
+   "lean": "not recorded in the committed summary",
+   "rlt_exports": "all ten differ from the developer reference; each repeated byte-identically",
+   "init": "0d307876\u2026",
+   "oxilean_verify": "ae23a89f\u2026"
+  },
+  "this study": {
+   "lean": "official release lean-4.37.0-rc1-linux.tar.zst 2e1bbb83\u2026, bin/leanexport 4f522668\u2026",
+   "rlt_exports": "R2 manifest; two runs byte-identical",
+   "init": "0d307876\u2026 (= VPS)",
+   "oxilean_verify": "f6b54318\u2026 (= developer; rebuilt with baseline.sh)"
+  }
+ },
+ "observations": [
+  "official-release Init export here is byte-identical to the VPS Init export (0d307876\u2026)",
+  "official-release RLT exports: ten, byte-deterministic across two output directories; all differ from the developer reference",
+  "replacing only the meta field lean.version '4.37.0-rc1' by '4.37.0' in each official-release export reproduces all eleven developer digests (ten RLT + Init) exactly; everything after the first line is identical",
+  "rlt_rv.correspondence classifies each reconstructed developer export against the release export as META_HEADER_ONLY: every constant identical under the strict profile",
+  "Lean's src/CMakeLists.txt at 0b77e129 (lines 13-19): LEAN_VERSION_IS_RELEASE 1 and empty LEAN_SPECIAL_VERSION_DESC give version string '4.37.0'; the release build adds the descriptor 'rc1'",
+  "stage-1 .olean files of this source build (compiled by stage 0) differ from the release's in the 88-byte header for 786 of 799 compared files (bodies identical) and in size for 13; the exported Init content is nevertheless identical (previous observations)"
+ ],
+ "hypotheses": [
+  {
+   "id": "H-B1",
+   "text": "the developer's Lean was a plain source build reporting version '4.37.0'; the VPS used an installation reporting '4.37.0-rc1' (e.g. the official release)",
+   "status": "SUPPORTED for the developer side (11/11 byte-exact reconstructions; mechanism in Lean's build configuration); VPS side PREDICTED (Init digest equal to the official release; ten RLT exports predicted equal to R2, testable with acquire_vps_artifacts.sh or replay.sh B)"
+  },
+  {
+   "id": "H-B2",
+   "text": "export bytes depend on export order or selection through binder-name sharing",
+   "status": "NOT SUPPORTED on the tested sample: reversed theorem order and a subset export left every shared constant strict-identical (STRUCTURALLY_IDENTICAL_STRICT / constant sets differ only)"
+  },
+  {
+   "id": "H-B3",
+   "text": "a source build of this commit reproduces the developer digests without edits",
+   "status": "see registered/B-PREDICTION-001.md and evidence/B/source-build.json"
+  },
+  {
+   "id": "H-B4",
+   "text": "why the VPS oxilean-verify executable digest (ae23a89f\u2026) differs from the developer's (f6b54318\u2026, reproduced here)",
+   "status": "UNRESOLVED: needs the VPS binary and its build log (acquire_vps_artifacts.sh records the digest; no claim made)"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "export_sha256": "0d30787664ac9a1cbaa2251eace472be4e96750ab8bccf3786e833a2e085179a",
+ "export_lean": "4.37.0-rc1",
+ "export_githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+ "observed": [
+  61002,
+  0,
+  0
+ ],
+ "documented": [
+  67292,
+  0,
+  0
+ ],
+ "exit_code": 0,
+ "export_resources": {
+  "argv": [
+   "sh",
+   "-c",
+   "\"/home/claude/lean-rel/lean-4.37.0-rc1-linux/bin/leanexport\" --export-mdata Init > \"/home/claude/oxi002/rel-init/Init.ndjson\""
+  ],
+  "exit_code": 0,
+  "wall_s": 14.506,
+  "user_s": 13.842,
+  "sys_s": 0.582,
+  "max_rss_kib": 1044832
+ },
+ "replay_resources": {
+  "argv": [
+   "/home/claude/oxi-build/oxilean-verify",
+   "--no-color",
+   "--quiet",
+   "--limits",
+   "corpus",
+   "--json",
+   "/home/claude/oxi002/rel-init/init-replay.json",
+   "/home/claude/oxi002/rel-init/Init.ndjson"
+  ],
+  "exit_code": 0,
+  "wall_s": 90.674,
+  "user_s": 88.844,
+  "sys_s": 0.919,
+  "max_rss_kib": 973044
+ },
+ "unsupported_features": [],
+ "reproduced": false
+}
