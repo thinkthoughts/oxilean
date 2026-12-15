@@ -1,0 +1,96 @@
+{
+ "corpus": "rlt-oxi-002/corpus-rlt-lean-r2",
+ "registered": "2026-12-14, before any OxiLean or Nanoda run on these files",
+ "exporter": {
+  "lean_release_asset": "lean-4.37.0-rc1-linux.tar.zst",
+  "asset_sha256": "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d",
+  "leanexport_sha256": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+  "lean_sha256": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+  "lean_version": "4.37.0-rc1",
+  "githash": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "observed_determinism": "two runs in different output directories byte-identical (10/10)"
+ },
+ "rlt_source": "thinkthoughts/rlt 06763c72114953a9b1f2251b8e7d993aae9674a6",
+ "entries": [
+  {
+   "id": "R2-Generated",
+   "path": "rltlean2:Generated.ndjson",
+   "sha256": "8c57960ab0ac077455d0d03a6adc93e3593ae5c5f41fd39f3ca5f5039ed29355",
+   "source_sha256": "354e0162005f2890b1721816da8b2b1436a972fb7efed5816eb5a94944d94e90",
+   "rlt_oxi_001_entry": "R-Generated",
+   "role": "RLT-OXI-002 registered export: lean/Generated.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-Generated (sha256 dea0e990f3d8\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-M2Generated",
+   "path": "rltlean2:M2Generated.ndjson",
+   "sha256": "4172409a42a3d647cf4c464f33f02059920085b75fd4f74a9cfc4508d4a7f5ef",
+   "source_sha256": "39d0bf3abf45b94f43b6d58d85b529f3b5a0ebb9870edc923e839d2860a0e776",
+   "rlt_oxi_001_entry": "R-M2Generated",
+   "role": "RLT-OXI-002 registered export: lean/M2Generated.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-M2Generated (sha256 ab460a82093b\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-M3aGenerated",
+   "path": "rltlean2:M3aGenerated.ndjson",
+   "sha256": "173f5e548a5779d4bcf0f881367dbda09a055d8945606acd7a16a1a03b7c199a",
+   "source_sha256": "7b55f4913df29a2691bfd82565e9a1b94eb99ae2476d79aa79d83deeb8c2ed84",
+   "rlt_oxi_001_entry": "R-M3aGenerated",
+   "role": "RLT-OXI-002 registered export: lean/M3aGenerated.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-M3aGenerated (sha256 19ffc220345d\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-M3dGenerated",
+   "path": "rltlean2:M3dGenerated.ndjson",
+   "sha256": "4c756460cbb003340c5d085317cdb68e6017ad7fc72704015e7a7ee6a8379cf8",
+   "source_sha256": "2264cb25150313f617d92f86c2e43f478232adb81e5515175ef883caf1f73725",
+   "rlt_oxi_001_entry": "R-M3dGenerated",
+   "role": "RLT-OXI-002 registered export: lean/M3dGenerated.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-M3dGenerated (sha256 ccff2ba6aa65\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-ProverDefinitions",
+   "path": "rltlean2:ProverDefinitions.ndjson",
+   "sha256": "453664e200f121e538c525c356c68ea15bb7ecf8522470f905f8b6e17b65a192",
+   "source_sha256": "4a60fa4049d91ae4dbf9a6a826c43cd70905d1b656e8ecfadc2c5dd512275a9f",
+   "rlt_oxi_001_entry": "R-ProverDefinitions",
+   "role": "RLT-OXI-002 registered export: lean/ProverDefinitions.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-ProverDefinitions (sha256 9865897e1785\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-RLT001",
+   "path": "rltlean2:RLT001.ndjson",
+   "sha256": "8a745f90fc1067286d0e74908f75de93ad61d508b93542e42be06457da0d2288",
+   "source_sha256": "fe9c38866d93187c269bcfde6ec1481155d474f35d8afe93a89e789436a18d0a",
+   "rlt_oxi_001_entry": "R-RLT001",
+   "role": "RLT-OXI-002 registered export: lean/RLT001.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-RLT001 (sha256 bf90cf3b890c\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-RLT005Direct",
+   "path": "rltlean2:RLT005Direct.ndjson",
+   "sha256": "abee3935e2032803942fe0c0737ec79e49b8ea5c67d4eb474e312effa17432b9",
+   "source_sha256": "9f45863aabe66f7729c5151328ed0d79614223076f99bbe9ad225d14746dc1e5",
+   "rlt_oxi_001_entry": "R-RLT005Direct",
+   "role": "RLT-OXI-002 registered export: lean/RLT005Direct.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-RLT005Direct (sha256 7873e41cc1ee\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-RLT005Readings",
+   "path": "rltlean2:RLT005Readings.ndjson",
+   "sha256": "903400b65dc9d34187b8b4b03feabbcf40a6e6e365cc28f2cf881d62439bcff2",
+   "source_sha256": "68e7b316f5f8a93cdc32ce2f77950df2ae0aac8bf606d207ae0d62dfb0c56261",
+   "rlt_oxi_001_entry": "R-RLT005Readings",
+   "role": "RLT-OXI-002 registered export: lean/RLT005Readings.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-RLT005Readings (sha256 a6af16ebef2e\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-RLT006BGP212",
+   "path": "rltlean2:RLT006BGP212.ndjson",
+   "sha256": "ee5405a78ca978233c7794d7265e8057cd0c261044efaaa26c06dc90494482b7",
+   "source_sha256": "d25c942817b2c924921ab48cf7c59e2b783e34e5e94f6199e21ff5b05a70257b",
+   "rlt_oxi_001_entry": "R-RLT006BGP212",
+   "role": "RLT-OXI-002 registered export: lean/RLT006BGP212.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-RLT006BGP212 (sha256 bcf947d1b5e1\u2026) is preserved unchanged and is a different file."
+  },
+  {
+   "id": "R2-RLT007S3",
+   "path": "rltlean2:RLT007S3.ndjson",
+   "sha256": "693347e27f5f00a7f058e7cbdf6d7ff20697ee00610c333a711faa056cad5ad0",
+   "source_sha256": "272301025aeebf6ee86fa318783e9dcf9138cc2f7066d7f67d39671c23ce672e",
+   "rlt_oxi_001_entry": "R-RLT007S3",
+   "role": "RLT-OXI-002 registered export: lean/RLT007S3.lean @ rlt 06763c72, theorems exported by rlt-oxi-001/lean/export_rlt_lean.sh with the official Lean v4.37.0-rc1 release (bin/leanexport). New identity; the RLT-OXI-001 entry R-RLT007S3 (sha256 e1fdd81fd5f1\u2026) is preserved unchanged and is a different file."
+  }
+ ]
+}
