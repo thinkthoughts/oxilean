@@ -8,8 +8,8 @@ Producer: the RLT-OXI-002 developer session, an Anthropic cloud workspace (Linux
 
 | | Obligation | Disposition |
 |---|---|---|
-| A | Recover original exports; freeze VPS artifacts | **Partially discharged.** The original files were not recovered, and direct comparison of the original files is `NOT_RUN`. The content of all 11 is now known through hash-verified reconstruction (11/11). The VPS artifacts are operator-held: `NOT_RUN`, with an acquisition command. |
-| B | Cross-environment export differences | **Discharged.** The whole difference is one header field, the exporter's Lean version string (`4.37.0` vs `4.37.0-rc1`). Byte-exact and structural evidence, with the mechanism in Lean's build configuration. The VPS side is supported for Init and predicted for the ten RLT exports. |
+| A | Recover original exports; freeze VPS artifacts | **Partially discharged.** The original files were not recovered, and direct comparison of the original files is `NOT_RUN`. The content of all 11 is now known through hash-verified reconstruction (11/11) and unedited source-build regeneration (11/11). The VPS artifacts are operator-held: `NOT_RUN`, with an acquisition command. |
+| B | Cross-environment export differences | **Discharged.** The whole difference is one header field, the exporter's Lean version string (`4.37.0` vs `4.37.0-rc1`). Byte-exact and structural evidence, with the mechanism in Lean's build configuration. A registered prediction was confirmed by an unedited source-build regeneration (11/11). The VPS side is supported for Init and predicted for the ten RLT exports. |
 | C | Correspondence levels and canonicalization | **Discharged.** `rlt_rv.correspondence`: nine levels; two profiles registered with stated limitations; 21 tests. |
 | D | New manifests; pinned engines on the same bytes | **Discharged.** Corpus `rlt-oxi-002/corpus-rlt-lean-r2` (12,024 records): 0 kernel disagreements. Row by row identical to the RLT-OXI-001 R- rows, within a correspondence scope that C establishes. |
 | E | Init count | **Discharged.** 61,002 vs 67,292 is a constant-selection difference: 6,290 records, all internal-named constants. Reproduced 67,292 · 0 · 0 on upstream's documented selection with the pinned exporter and verifier. Bounded mutations behave as registered. The asserting gate is `NOT_RUN`: upstream's expected-replay inputs are unavailable. |
@@ -26,6 +26,8 @@ Producer: the RLT-OXI-002 developer session, an Anthropic cloud workspace (Linux
 - every `.ndjson` blob on rlt-rv `rlt-oxi-001`, `rlt-rv-005` and `rlt-sdk-preview-001`.
 
 The developer session's working files are not accessible. **Direct comparison of the original files: NOT_RUN.**
+
+**Regeneration.** A source build of the pinned Lean commit regenerates all 11 files byte-identically, without edits (`evidence/B/source-build.json`). The label is `REGENERATED_BYTE_IDENTICAL`.
 
 **Reconstruction.** B (below) reconstructs each developer export from the official-release export by changing one field of its first line. All 11 resulting SHA-256 digests equal the historical ones: the 10 entries of `corpus-rlt-lean.json` and Init `ca3ef1d8…`. Every record labels this `HASH_VERIFIED_RECONSTRUCTION`, never recovery. The bytes are thereby known exactly; the original file objects remain unrecovered.
 
@@ -56,13 +58,14 @@ Observations:
 2. In each official-release export, replacing only `"version":"4.37.0-rc1"` by `"version":"4.37.0"` in the `meta` line reproduces **all 11 developer digests**. Every byte after the first line is identical.
 3. `rlt_rv.correspondence` independently classifies each pair, reconstructed developer export against release export, as `META_HEADER_ONLY`: every constant is identical under the strict profile (`evidence/C/`).
 4. Mechanism, from Lean's `src/CMakeLists.txt` at `0b77e129` (lines 13–19): with `LEAN_VERSION_IS_RELEASE 1` and an empty `LEAN_SPECIAL_VERSION_DESC`, the version string is `4.37.0`. The release build adds the descriptor `rc1`. A source build configured here records `LEAN_VERSION_STRING "4.37.0"` in its `version.h`. LeanExport writes `Lean.versionString` into the `meta` line.
-5. The stage-1 `.olean` files of that source build differ from the release's. For 786 of 799, only the 88-byte header differs (version `4.37.0-pre`, the stage-0 compiler's githash); 13 also differ in size. Observation 2 shows this does not reach the exported Init content.
+5. **B-PREDICTION-001, confirmed.** It was registered at `4d0c161` before the exporter existed. This study then completed the source build of `0b77e129` (`cmake --preset release`, static libuv v1.51.0, about 85 min on 2 CPUs). That build reports `Lean (version 4.37.0, commit 0b77e129…)`, and its own `leanexport` writes the ten RLT exports and Init with **all 11 developer digests, without any edit** (`evidence/B/source-build.json`).
+6. The stage-1 `.olean` files of that source build differ from the release's. For 786 of 799, only the 88-byte header differs (version `4.37.0-pre`, the stage-0 compiler's githash); 13 also differ in size. Observations 2 and 5 show this does not reach the exported Init content.
 
 Hypotheses (`observations.json`):
 
 - **H-B1:** a plain source build on the developer side and a `-rc1` installation on the VPS. **Supported** for the developer side. The VPS side is supported for Init and **predicted** for the ten RLT exports. `replay.sh` step B and `exports.tsv` from the acquisition test that prediction.
 - **H-B2:** binder names depend on export order. **Not supported** on the tested sample: reversed order and subset exports both left every shared constant strict-identical.
-- **H-B3:** B-PREDICTION-001, that this commit's source-built `leanexport` reproduces the developer digests unedited. See `evidence/B/source-build.json`.
+- **H-B3:** B-PREDICTION-001, that this commit's source-built `leanexport` reproduces the developer digests unedited. **Confirmed**, 11/11.
 - **H-B4:** the VPS `oxilean-verify` digest. **Unresolved.** It needs the VPS binary and build log; no claim is made.
 
 Consequence: RLT-OXI-001's comparative harness refused the VPS exports at its strict digest gate, so the VPS produced no full matrix. That refusal was correct; the exports were different files. Their declaration content, however, is identical to the reference. No kernel disagreement was involved.
@@ -159,7 +162,7 @@ LEAN_PREFIX=<Lean v4.37.0-rc1 prefix> OXILEAN_VERIFY=<installed oxilean-verify> 
 RLT_CHECKOUT=<rlt @ 06763c72> rlt-oxi-002/replay.sh ~/rlt-oxi-002-replay ~/rlt-oxi-002-freeze
 ```
 
-The replay rebuilds neither Lean nor OxiLean nor Nanoda. It runs A through E and writes `steps.tsv` and `replay-summary.json`. Self-check in this workspace (not independent): every required step PASS in 8 min 49 s. Research predictions (B-r2-prediction, B-reconstruction, B-init) report NOTE rather than FAIL when they do not hold; they are findings.
+The replay rebuilds neither Lean nor OxiLean nor Nanoda. It runs A through E and writes `steps.tsv` and `replay-summary.json`. Self-check in this workspace (not independent): every required step PASS in about 9 min, including the optional source-build step (`LEAN_SOURCE_PREFIX`, 11/11). Research predictions (B-r2-prediction, B-reconstruction, B-init) report NOTE rather than FAIL when they do not hold; they are findings.
 
 ## Limitations and open items
 

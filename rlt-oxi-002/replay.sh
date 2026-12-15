@@ -6,7 +6,8 @@
 #
 # Builds nothing that already exists: LEAN_PREFIX is a Lean v4.37.0-rc1 installation (bin/lean,
 # bin/leanexport, bin/leanc, lib/lean/libLeanExport.a), OXILEAN_VERIFY the installed oxilean-verify,
-# NANODA the RLT-OXI-001 per-declaration Nanoda harness binary. Optional: RLT_CHECKOUT (thinkthoughts/rlt
+# NANODA the RLT-OXI-001 per-declaration Nanoda harness binary. Optional: LEAN_SOURCE_PREFIX (an existing
+# source build of 0b77e129, for B-PREDICTION-001), RLT_CHECKOUT (thinkthoughts/rlt
 # at 06763c72, else fetched), RV (thinkthoughts/rlt-rv at the rlt-oxi-002 commit recorded in
 # REPORT.md, else fetched), FREEZE_DIR (output of acquire_vps_artifacts.sh, obligation A).
 # Needs python3 >= 3.10 and git; no cargo, no network once RLT_CHECKOUT and RV are given. No AI model.
@@ -113,6 +114,21 @@ case $INIT in
   ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9) step B-init NOTE "Init export = developer source-build digest";;
   *) step B-init NOTE "Init export $INIT matches neither recorded digest";;
 esac
+
+if [ -n "${LEAN_SOURCE_PREFIX:-}" ]; then   # optional: an existing source build of 0b77e129 (B-PREDICTION-001)
+  bash "$OLD/lean/export_rlt_lean.sh" "$LEAN_SOURCE_PREFIX" "$RLT_CHECKOUT" "$OUT/B/source" $FILES > "$OUT/B/source.log" 2>&1
+  "$LEAN_SOURCE_PREFIX/bin/leanexport" --export-mdata Init > "$OUT/B/source/Init.ndjson"
+  n=$(python3 -c "
+import json, hashlib
+ref = {e['id']: e['sha256'] for e in json.load(open('$OLD/corpus/corpus-rlt-lean.json'))['entries']}
+got = json.load(open('$OUT/B/source/exports.json'))
+k = sum(got.get(i, {}).get('sha256') == s for i, s in ref.items())
+k += hashlib.sha256(open('$OUT/B/source/Init.ndjson', 'rb').read()).hexdigest() == 'ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9'
+print(k)")
+  [ "$n" = 11 ] && step B-source PASS "source build regenerates 11/11 developer digests unedited" || step B-source NOTE "$n/11 developer digests from the source build"
+else
+  step B-source NOT_RUN "LEAN_SOURCE_PREFIX unset (optional: an existing source build of 0b77e129; nothing is built here)"
+fi
 
 # ---- C ---------------------------------------------------------------------------------------
 (cd "$RV" && python3 -m unittest tests.test_declaration_correspondence) > "$OUT/C-tests.log" 2>&1 \

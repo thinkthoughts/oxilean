@@ -19,6 +19,11 @@
    "evidence": "evidence/B/reconstruction.json",
    "method": "official-release export with the meta field lean.version '4.37.0-rc1' replaced by '4.37.0'; nothing else changed",
    "meaning": "the content of each historical file is known exactly (SHA-256 equality); the original file objects are still not recovered, and the reconstruction is labelled so everywhere"
+  },
+  "regeneration": {
+   "status": "11/11 REGENERATED_BYTE_IDENTICAL",
+   "evidence": "evidence/B/source-build.json",
+   "meaning": "a source build of the pinned commit writes the same bytes; still regeneration, not recovery of the original objects"
   }
  },
  "vps_artifacts": {

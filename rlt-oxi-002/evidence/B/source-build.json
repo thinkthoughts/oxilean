@@ -1,0 +1,71 @@
+{
+ "prediction": "registered/B-PREDICTION-001.md (commit 4d0c161, before this observation)",
+ "outcome": "CONFIRMED: 11/11 developer digests regenerated without any edit",
+ "lean_source_build": {
+  "commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "reported": "Lean (version 4.37.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "configure": "cmake --preset release; static libuv v1.51.0 5152db2c via pkg-config; make -C build/release -j2 (about 85 min on 2 CPUs)",
+  "stage1/bin/lean": "471d2d7f1295500e5d51fadae937c7678604ee59353d6c9033545791fa987d38",
+  "stage1/bin/leanexport": "f43b925bb5a3da4d43f9ee8329f84cabc01443dedc9b38ff9abf722ed5818f3d",
+  "version_h": "LEAN_VERSION_IS_RELEASE 1, LEAN_SPECIAL_VERSION_DESC \"\", LEAN_VERSION_STRING \"4.37.0\""
+ },
+ "command": "rlt-oxi-001/lean/export_rlt_lean.sh STAGE1 RLT@06763c72 OUT <ten files>; leanexport --export-mdata Init",
+ "files": {
+  "R-Generated": {
+   "sha256": "dea0e990f3d8ead03ea66435917807983e53db7ab4c7e4d2544f6b2593575c20",
+   "developer_sha256": "dea0e990f3d8ead03ea66435917807983e53db7ab4c7e4d2544f6b2593575c20",
+   "equal": true
+  },
+  "R-M2Generated": {
+   "sha256": "ab460a82093ba1188e0c71e5980e5fb07a144794e40072a0e836b673b6fddf19",
+   "developer_sha256": "ab460a82093ba1188e0c71e5980e5fb07a144794e40072a0e836b673b6fddf19",
+   "equal": true
+  },
+  "R-M3aGenerated": {
+   "sha256": "19ffc220345d7cf468a72bd94e8438a6c6451e833d2183de5768bbee4a892f09",
+   "developer_sha256": "19ffc220345d7cf468a72bd94e8438a6c6451e833d2183de5768bbee4a892f09",
+   "equal": true
+  },
+  "R-M3dGenerated": {
+   "sha256": "ccff2ba6aa657bd9274d6eb27de9f186eaf0487495d038bea7c7750e79d9508d",
+   "developer_sha256": "ccff2ba6aa657bd9274d6eb27de9f186eaf0487495d038bea7c7750e79d9508d",
+   "equal": true
+  },
+  "R-ProverDefinitions": {
+   "sha256": "9865897e17856e3b615223103397273ca94fad4a7b2262bdeb713cd5731454aa",
+   "developer_sha256": "9865897e17856e3b615223103397273ca94fad4a7b2262bdeb713cd5731454aa",
+   "equal": true
+  },
+  "R-RLT001": {
+   "sha256": "bf90cf3b890ce78eb0572e8366b300cc1559a09f6809c91d0f2fbfaa01454aab",
+   "developer_sha256": "bf90cf3b890ce78eb0572e8366b300cc1559a09f6809c91d0f2fbfaa01454aab",
+   "equal": true
+  },
+  "R-RLT005Direct": {
+   "sha256": "7873e41cc1ee9ba4adda31f3df490ee67f9778169907ec3e9a82b639c5c176b8",
+   "developer_sha256": "7873e41cc1ee9ba4adda31f3df490ee67f9778169907ec3e9a82b639c5c176b8",
+   "equal": true
+  },
+  "R-RLT005Readings": {
+   "sha256": "a6af16ebef2eef34e69fffbe6ca972a3caca44ab2046c0e3a0eb162788b9a1db",
+   "developer_sha256": "a6af16ebef2eef34e69fffbe6ca972a3caca44ab2046c0e3a0eb162788b9a1db",
+   "equal": true
+  },
+  "R-RLT006BGP212": {
+   "sha256": "bcf947d1b5e1cbead2761b03e8e6635aeb35deb371b2cceaa67ce89300ab0522",
+   "developer_sha256": "bcf947d1b5e1cbead2761b03e8e6635aeb35deb371b2cceaa67ce89300ab0522",
+   "equal": true
+  },
+  "R-RLT007S3": {
+   "sha256": "e1fdd81fd5f158741344076af63be34f72e7fd0fbcf6b186db7de5fd5e482f3b",
+   "developer_sha256": "e1fdd81fd5f158741344076af63be34f72e7fd0fbcf6b186db7de5fd5e482f3b",
+   "equal": true
+  },
+  "Init": {
+   "sha256": "ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9",
+   "developer_sha256": "ca3ef1d8b44737f8e158534462946bedb2988a539cf8da886a0d4602acd971d9",
+   "equal": true
+  }
+ },
+ "status_label": "REGENERATED_BYTE_IDENTICAL (regeneration, not recovery of the original file objects; byte content equal by SHA-256)"
+}
