@@ -67,3 +67,14 @@ Falsification. H1 is falsified if S2 does not panic in native Nanoda, if the pan
 ## Boundaries
 
 There is no upstream issue or PR before independent acceptance and review. The installed SDK is not changed, no default branch is merged, and the RLT-OXI-001 and RLT-OXI-002 evidence is preserved. A "fork" correction is a patch file and a patched build inside this branch, because no thinkthoughts fork of nanoda_lib exists and this session cannot create one.
+
+## Amendment 1 (registered before any execution, 2026-12-14)
+
+The original RLT-OXI-001 configuration is the one `rlt_rv.backends.engines.run_nanoda` wrote, which ran the harness under `run_backend` with a 4096 MiB memory limit and a 900 s wall clock:
+
+```
+{"unsafe_permit_all_axioms": true, "unpermitted_axiom_hard_error": false, "nat_extension": true,
+ "string_extension": true, "num_threads": 1, "stack_size_bytes": 536870912, "print_success_message": false}
+```
+
+So the original checker-thread stack is **512 MiB**. 32 MiB is Nanoda's own default (`util.rs` `default_stack_size_bytes`), not the original configuration as written above. Corrected S3: stack sizes **8, 32 (Nanoda default), 256, 512 (RLT-OXI-001 original), 1024 MiB**. The expectation is unchanged: the same panic at the same location at every size. The native run S2 uses this exact configuration, with `print_success_message: true` added so that success, if it occurs, is visible.
